@@ -1,0 +1,56 @@
+:root{--fg:#1a1a1a;--muted:#666;--line:#e5e5e5;--accent:#2563eb;--bg:#fff}
+@media(prefers-color-scheme:dark){:root{--fg:#eee;--muted:#999;--line:#2a2a2a;--accent:#6ea8fe;--bg:#111}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.7 -apple-system,"PingFang SC","Microsoft YaHei",sans-serif}
+main{max-width:680px;margin:0 auto;padding:64px 24px}
+h1{font-size:clamp(1.8rem,5vw,2.4rem);margin:0 0 .4em}
+p{color:var(--muted);max-width:46ch}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+ul{list-style:none;padding:0;display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
+li{border:1px solid var(--line);border-radius:10px;padding:16px}
+li p{margin:.4em 0 0;font-size:.9rem}
+img{max-width:100%;height:auto;display:block}
+footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-size:.85rem;color:var(--muted)}
+
+/* 阅读页 */
+.prose{max-width:36em}
+.prose p{color:var(--fg);max-width:none;text-indent:2em;margin:0 0 1em;line-height:1.9}
+.prose h1{text-indent:0;line-height:1.35;margin-bottom:.2em}
+.prose h2{text-indent:0;margin:2.4em 0 1em;font-size:1.1rem}
+.prose .back{text-indent:0;margin-bottom:2.5em}
+.prose .byline{text-indent:0;color:var(--muted);font-size:.85rem;margin-bottom:2.5em}
+.prose section{scroll-margin-top:2em}
+
+/* 目录 */
+.toc{border:1px solid var(--line);border-radius:10px;padding:16px 20px;margin:0 0 3em;font-size:.92rem}
+.toc p{text-indent:0;margin:0 0 .6em;color:var(--muted);font-size:.82rem;letter-spacing:.08em}
+.toc ol{margin:0;padding-left:1.3em;color:var(--muted)}
+.toc li{margin:.35em 0;border:none;padding:0;display:list-item}
+.toc a{color:var(--accent)}
+
+/* 书架 */
+.back{text-indent:0;margin-bottom:2.5em}
+
+.shelf{list-style:none;padding:0;margin:2.4em 0 0;display:grid;gap:18px;grid-template-columns:repeat(auto-fill,minmax(200px,1fr))}
+
+.book{position:relative;margin:0;padding:0;border:1px solid var(--line);border-radius:12px;min-height:150px;display:flex;align-items:center;justify-content:center;transition:border-color .15s ease,background .15s ease}
+.book:hover{border-color:var(--spine,var(--accent));background:color-mix(in srgb,var(--spine,var(--accent)) 5%,transparent)}
+.book::before{content:"";position:absolute;left:0;top:14px;bottom:14px;width:4px;border-radius:0 3px 3px 0;background:var(--spine,var(--accent))}
+.book h2{margin:0;padding:18px 22px;font-size:1.15rem;font-weight:600;line-height:1.5;letter-spacing:.03em;text-align:center}
+.book h2 a{color:var(--fg)}
+.book h2 a:hover{color:var(--spine,var(--accent));text-decoration:none}
+
+/* 笔记列表 */
+.note-list{list-style:none;padding:0;margin:2.2em 0 0;display:block}
+.note-list li{display:flex;align-items:baseline;gap:14px;border:none;border-bottom:1px solid var(--line);border-radius:0;padding:15px 2px;margin:0}
+.note-list li:first-child{border-top:1px solid var(--line)}
+.note-list li a{flex:1;color:var(--fg);font-size:1.02rem}
+.note-list li a:hover{color:var(--accent);text-decoration:none}
+.note-list time{flex:none;color:var(--muted);font-size:.82rem;font-variant-numeric:tabular-nums}
+
+/* 行内代码 */
+.prose code{font-family:ui-monospace,"SF Mono",Menlo,monospace;font-size:.88em;background:color-mix(in srgb,var(--fg) 8%,transparent);padding:.12em .4em;border-radius:4px}
+
+/* 笔记条目右侧标记（PDF 等） */
+.note-list .meta{flex:none;color:var(--muted);font-size:.78rem;letter-spacing:.06em}
