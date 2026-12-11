@@ -54,3 +54,9 @@ footer{margin-top:56px;padding-top:24px;border-top:1px solid var(--line);font-si
 
 /* 笔记条目右侧标记（PDF 等） */
 .note-list .meta{flex:none;color:var(--muted);font-size:.78rem;letter-spacing:.06em}
+
+/* 首页项目卡片：整块可点 */
+.cards li{position:relative;transition:border-color .15s ease,background .15s ease}
+.cards li:hover{border-color:var(--accent);background:color-mix(in srgb,var(--accent) 4%,transparent)}
+.cards li a{font-weight:600}
+.cards li a::after{content:"";position:absolute;inset:0;border-radius:inherit}
