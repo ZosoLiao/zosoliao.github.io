@@ -8,14 +8,31 @@
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
+
+<header class="site-header">
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <img src="assets/haruhi.webp" alt="">
+      <span><strong>KojikaLiao</strong><small>个人主页</small></span>
+    </a>
+    <nav class="site-nav">
+      <a href="index.html">首页</a>
+      <a href="novel.html" aria-current="page">小说</a>
+      <a href="notes.html">笔记</a>
+    </nav>
+  </div>
+</header>
+
 <main>
 
-  <p class="back"><a href="index.html">← 返回</a></p>
   <h1>小说</h1>
 
   <ul class="shelf">
-    <li class="book" style="--spine:#c2703d">
-      <h2><a href="novels/yici-qiyu.html">一次奇遇</a></h2>
+    <li class="book" style="--spine:#b4552a">
+      <a href="novels/yici-qiyu.html">
+        <div class="cover"><span>一次奇遇</span></div>
+        <div class="bookmeta"><small>同人 · 4 节 · 1.0 万字</small></div>
+      </a>
     </li>
   </ul>
 
