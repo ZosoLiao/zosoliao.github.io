@@ -138,6 +138,8 @@ footer{
 .note-list li:hover{background:color-mix(in srgb,var(--fg) 3.5%,transparent);padding-left:12px}
 .note-list li a{flex:1;color:var(--fg);font-size:1rem}
 .note-list li a:hover{color:var(--accent);text-decoration:none}
+.note-list li.empty{color:var(--muted);font-size:.9rem}
+.note-list li.empty:hover{background:none;padding-left:6px}
 .note-list time,
 .note-list .meta{flex:none;color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums;letter-spacing:.04em}
 
