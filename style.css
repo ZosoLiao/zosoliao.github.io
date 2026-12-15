@@ -186,6 +186,7 @@ footer{
   .cards li{padding:20px 18px}
   .shelf{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px}
   .prose p{font-size:1rem;line-height:1.95}
+  .prose figure.photos.n3{grid-template-columns:repeat(2,1fr)}
 }
 
 /* 最近更新 */
@@ -203,3 +204,21 @@ footer{
   border:1px solid var(--line);border-radius:999px;padding:1px 9px;
 }
 .updates time{flex:none;color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums}
+
+/* 笔记配图 */
+.prose figure.photos{
+  display:grid;gap:10px;margin:1.6em 0;
+  grid-template-columns:repeat(2,1fr);
+  align-items:start;
+}
+.prose figure.photos.n3{grid-template-columns:repeat(3,1fr)}
+.prose figure.photos.n4,.prose figure.photos.n5{grid-template-columns:repeat(2,1fr)}
+.prose figure.photos + figure.photos{margin-top:-.2em}
+.prose figure.photos.single{grid-template-columns:1fr}
+.prose figure.photos a{display:block;line-height:0}
+.prose figure.photos img{
+  width:100%;height:auto;max-height:82vh;object-fit:contain;
+  border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,.10);
+  transition:transform .18s ease;
+}
+.prose figure.photos img:hover{transform:scale(1.012)}
