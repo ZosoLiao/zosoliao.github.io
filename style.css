@@ -192,7 +192,7 @@ footer{
   .math-grid{grid-template-columns:repeat(2,1fr);gap:16px}
 }
 
-@media (max-width:400px){
+@media (max-width:420px){
   .brand strong{display:none}
   .site-nav a{padding:6px 8px;font-size:.78rem}
   .prose p{font-size:.97rem}
