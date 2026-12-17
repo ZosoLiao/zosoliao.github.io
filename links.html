@@ -34,59 +34,23 @@
   </ul>
 
   <h2>本站信息</h2>
-  <pre class="me-json">{
+  <div class="me-card">
+    <div class="me-head">
+      <span>想加友链的话，复制这一段</span>
+      <button type="button" class="copy-btn" data-copy-target="me-json">复制</button>
+    </div>
+    <pre class="me-json" id="me-json">{
   "title": "KojikaLiao",
   "description": "学生一位",
   "avatarUrl": "https://zosoliao.github.io/assets/haruhi.webp",
   "link": "https://zosoliao.github.io/"
 }</pre>
+  </div>
 
   <footer>© 2026 KojikaLiao</footer>
 
 </main>
 
-<script>
-(async function () {
-  var list = document.getElementById('friends');
-  try {
-    var res = await fetch('links.json', {cache: 'no-cache'});
-    var data = await res.json();
-    if (!Array.isArray(data) || !data.length) throw new Error('empty');
-    list.innerHTML = '';
-    data.forEach(function (f) {
-      var li = document.createElement('li');
-      var a = document.createElement('a');
-      a.href = f.link || '#';
-      a.target = '_blank';
-      a.rel = 'noopener noreferrer';
-      if (f.avatarUrl) {
-        var img = document.createElement('img');
-        img.src = f.avatarUrl;
-        img.alt = '';
-        img.loading = 'lazy';
-        img.onerror = function () {
-          var fb = document.createElement('span');
-          fb.className = 'avatar-fallback';
-          fb.textContent = (f.title || '?').trim().charAt(0).toUpperCase();
-          img.replaceWith(fb);
-        };
-        a.appendChild(img);
-      }
-      var span = document.createElement('span');
-      var strong = document.createElement('strong');
-      strong.textContent = f.title || '';
-      var small = document.createElement('small');
-      small.textContent = f.description || '';
-      span.appendChild(strong);
-      span.appendChild(small);
-      a.appendChild(span);
-      li.appendChild(a);
-      list.appendChild(li);
-    });
-  } catch (e) {
-    list.innerHTML = '<li class="empty">还没有加好友的链接。</li>';
-  }
-})();
-</script>
+<script src="assets/links.js" defer></script>
 </body>
 </html>
