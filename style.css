@@ -144,7 +144,9 @@ footer{
 .note-list .meta{flex:none;color:var(--muted);font-size:.78rem;font-variant-numeric:tabular-nums;letter-spacing:.04em}
 
 /* ---------- 阅读页 ---------- */
-.prose{max-width:38em;margin:0 auto}
+.prose{width:100%;max-width:38em;margin:0 auto}
+@media (min-width:900px){.prose{max-width:46em}}
+@media (min-width:1400px){.prose{max-width:52em}}
 .prose p{color:var(--fg);text-indent:2em;margin:0 0 1.05em;line-height:2;font-size:1.02rem}
 .prose h1{text-indent:0;margin-bottom:.15em}
 .prose h2{
@@ -187,6 +189,13 @@ footer{
   .shelf{grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:20px}
   .prose p{font-size:1rem;line-height:1.95}
   .prose figure.photos.n3{grid-template-columns:repeat(2,1fr)}
+  .math-grid{grid-template-columns:repeat(2,1fr);gap:16px}
+}
+
+@media (max-width:400px){
+  .brand strong{display:none}
+  .site-nav a{padding:6px 8px;font-size:.78rem}
+  .prose p{font-size:.97rem}
 }
 
 /* 最近更新 */
