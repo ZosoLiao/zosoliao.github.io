@@ -29,20 +29,64 @@
 
   <h1>友链</h1>
 
-  <ul class="friends">
-    <li class="empty">还没有加好友的链接。</li>
+  <ul class="friends" id="friends">
+    <li class="empty">加载中…</li>
   </ul>
 
   <h2>本站信息</h2>
-  <dl class="me-info">
-    <dt>名称</dt><dd>KojikaLiao</dd>
-    <dt>网址</dt><dd>https://zosoliao.github.io/</dd>
-    <dt>描述</dt><dd>学生一位</dd>
-    <dt>头像</dt><dd>https://zosoliao.github.io/assets/haruhi.webp</dd>
-  </dl>
+  <pre class="me-json">{
+  "title": "KojikaLiao",
+  "description": "学生一位",
+  "avatarUrl": "https://zosoliao.github.io/assets/haruhi.webp",
+  "link": "https://zosoliao.github.io/"
+}</pre>
 
   <footer>© 2026 KojikaLiao</footer>
 
 </main>
+
+<script>
+(async function () {
+  var list = document.getElementById('friends');
+  try {
+    var res = await fetch('links.json', {cache: 'no-cache'});
+    var data = await res.json();
+    if (!Array.isArray(data) || !data.length) throw new Error('empty');
+    list.innerHTML = '';
+    data.forEach(function (f) {
+      var li = document.createElement('li');
+      var a = document.createElement('a');
+      a.href = f.link || '#';
+      a.target = '_blank';
+      a.rel = 'noopener noreferrer';
+      if (f.avatarUrl) {
+        var img = document.createElement('img');
+        img.src = f.avatarUrl;
+        img.alt = '';
+        img.loading = 'lazy';
+        img.onerror = function () {
+          var fb = document.createElement('span');
+          fb.className = 'avatar-fallback';
+          fb.textContent = (f.title || '?').trim().charAt(0).toUpperCase();
+          img.replaceWith(fb);
+        };
+        a.appendChild(img);
+      }
+      var span = document.createElement('span');
+      var strong = document.createElement('strong');
+      strong.textContent = f.title || '';
+      var small = document.createElement('small');
+      small.textContent = f.description || '';
+      span.appendChild(strong);
+      span.appendChild(small);
+      a.appendChild(span);
+      li.appendChild(a);
+      list.appendChild(li);
+    });
+  } catch (e) {
+    list.innerHTML = '<li class="empty">还没有加好友的链接。</li>';
+  }
+})();
+</script>
 </body>
 </html>
