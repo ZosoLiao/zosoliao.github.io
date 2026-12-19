@@ -288,3 +288,7 @@ footer{
 
 .math-card span{display:flex;flex-direction:column;align-items:center;gap:3px}
 .math-kind{font-size:.72rem;color:var(--muted);letter-spacing:.1em}
+
+/* 留言区（Giscus） */
+.comments{margin-top:3.2em;padding-top:2em;border-top:1px solid var(--line)}
+.comments:empty{display:none}
