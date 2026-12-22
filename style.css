@@ -292,3 +292,16 @@ footer{
 /* 留言区（Giscus） */
 .comments{margin-top:3.2em;padding-top:2em;border-top:1px solid var(--line)}
 .comments:empty{display:none}
+
+/* 首页卷首语 */
+.epigraph{
+  margin:28px 0 0;
+  padding:4px 0 4px 18px;
+  border-left:2px solid color-mix(in srgb,var(--accent) 65%,transparent);
+  color:var(--muted);
+  font-family:Georgia,"Times New Roman",serif;
+  font-style:italic;
+  font-size:.92rem;
+  line-height:1.95;
+}
+.epigraph p{margin:0;color:inherit}
