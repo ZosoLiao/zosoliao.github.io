@@ -285,6 +285,18 @@ footer{
 .pdf{width:100%;height:calc(100vh - 200px);min-height:70vh;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 8px 24px rgba(0,0,0,.06)}
 .reader-hint{margin:0;font-size:.82rem;color:var(--muted)}
 
+/* 笔记页随想 */
+.note-thought{
+  border-left:2px solid color-mix(in srgb,var(--accent) 55%,transparent);
+  padding:2px 0 2px 16px;
+  color:var(--muted);
+  font-size:.94rem;
+  line-height:1.85;
+}
+.note-thought:empty{display:none}
+.note-thought p{margin:0 0 .5em;color:inherit}
+.note-thought p:last-child{margin-bottom:0}
+
 .math-card span{display:flex;flex-direction:column;align-items:center;gap:3px}
 .math-kind{font-size:.72rem;color:var(--muted);letter-spacing:.1em}
 
