@@ -304,12 +304,18 @@ def convert_body(tex, pdf_name):
                     toc.append(('ch', aid, title_html))
                     out.append(f'<h2 class="math-ch" id="{aid}">{title_html}</h2>')
             elif kind == 'section':
-                sec_num += 1
-                sub_num = 0
-                aid = f'sec-{ch_num}-{sec_num}'
-                num = f'{ch_num}.{sec_num}' if ch_num else f'{sec_num}'
-                toc.append(('sec', aid, f'{num} {title_html}'))
-                out.append(f'<h3 class="math-sec" id="{aid}"><span class="sec-num">{num}</span>{title_html}</h3>')
+                if not starred:
+                    sec_num += 1
+                    sub_num = 0
+                    env_num = 0
+                    aid = f'sec-{ch_num}-{sec_num}'
+                    num = f'{ch_num}.{sec_num}' if ch_num else f'{sec_num}'
+                    toc.append(('sec', aid, f'{num} {title_html}'))
+                    out.append(f'<h3 class="math-sec" id="{aid}"><span class="sec-num">{num}</span>{title_html}</h3>')
+                else:
+                    aid = f'sec-star-{len(toc)}'
+                    toc.append(('sec', aid, title_html))
+                    out.append(f'<h3 class="math-sec" id="{aid}">{title_html}</h3>')
             elif kind == 'subsection':
                 sub_num += 1
                 aid = f'sub-{ch_num}-{sec_num}-{sub_num}'
@@ -331,11 +337,22 @@ def convert_body(tex, pdf_name):
                     aid = ''
                 else:
                     env_num += 1
-                    num = f'{ch_num}.{env_num}' if ch_num else f'{env_num}'
+                    if ch_num and sec_num:
+                        num = f'{ch_num}.{sec_num}.{env_num}'
+                        aid_key = f'env-{ch_num}-{sec_num}-{env_num}'
+                    elif ch_num:
+                        num = f'{ch_num}.{env_num}'
+                        aid_key = f'env-{ch_num}-{env_num}'
+                    elif sec_num:
+                        num = f'{sec_num}.{env_num}'
+                        aid_key = f'env-{sec_num}-{env_num}'
+                    else:
+                        num = f'{env_num}'
+                        aid_key = f'env-0-{env_num}'
                     head_text = f'{label} {num}'
-                    aid = f' id="env-{ch_num}-{env_num}"'
+                    aid = f' id="{aid_key}"'
                     if env == 'problem':
-                        toc_probs.append(('sec', f'env-{ch_num}-{env_num}', head_text))
+                        toc_probs.append(('sec', aid_key, head_text))
                 title_span = f'<span class="env-title">（{format_inline(opt_title.strip(), math_store, pdf_name)}）</span>' if opt_title else ''
                 out.append(f'<div class="math-env {cls}"{aid}><div class="math-env-head">{head_text}{title_span}</div>')
             elif env in ('ProofX', 'proof', 'solution'):

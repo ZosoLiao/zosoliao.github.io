@@ -96,8 +96,6 @@
 </details>
 
       <article class="math-body">
-<p>
-</p>
 <h2 class="math-ch" id="ch-star-0">一个简短的前言</h2>
 <p>主要参考了 Kyle Gannon 老师的课堂内容与 Richard Zach 的 <em>Incompleteness and Computability</em>。</p>
 <p>到了学期末我才意识到在大二就学数理逻辑是个错误的选择。不，不是课程的问题，而是处于初级阶段的学生
@@ -109,7 +107,7 @@
 <p>命题逻辑 (<em>propositional logic</em>) 由语法 (<em>syntax</em>) 和语义 (<em>semantics</em>) 构成。语法规定了语句的构成，
 而语义规定了指向的对象。</p>
 <p>正如我们老师第一节课所说：命题逻辑是一个 <em>Toy Logic</em>，它不告诉我们任何新的结论。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.1</div>
+<div class="math-env is-def" id="env-1-1-1"><div class="math-env-head">定义 1.1.1</div>
 <p>命题逻辑的一个语言 (<em>language</em>) 是一个符号集 $\Lang$，其中的元素称为原子命题。
   我们也称这个 $\Lang$ 为 <em>PL-language</em>。</p>
 </div>
@@ -122,7 +120,7 @@
 括号“$($”与“$)$”
 </li>
 </ol>
-<div class="math-env is-def"><div class="math-env-head">定义 1.2</div>
+<div class="math-env is-def" id="env-1-1-2"><div class="math-env-head">定义 1.1.2</div>
 <p>令 $\Lang$ 是 PL-language。一个 $\Lang$-$\textit{sentence}$ 递归地构造如下：</p>
 <ol>
 <li>
@@ -140,7 +138,7 @@
 </li>
 </ol>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.3</div>
+<div class="math-env is-thm" id="env-1-1-3"><div class="math-env-head">定理 1.1.3</div>
 <p>每个 $\Lang$-sentence $\varphi$ 恰取下列形式之一：</p>
 <ol>
 <li>
@@ -156,7 +154,7 @@ $\varphi:=(\psi\circ\theta)$，$\circ\in\{\wedge,\vee,\to\}$。
 <p>进一步的，2) 和 3) 中 $\varphi$ 的式子是唯一的。</p>
 </div>
 <h3 class="math-sec" id="sec-1-2"><span class="sec-num">1.2</span>命题模型</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 1.4</div>
+<div class="math-env is-def" id="env-1-2-1"><div class="math-env-head">定义 1.2.1</div>
 <p>一个 $\Lang$-<em>Model</em> $M$ 是 $\Lang$ 中原子命题的一个子集。也就是 $\Lang$ 中为真的那些原子命题。</p>
 </div>
 <p>对每个 $\Lang$-sentence $\varphi$，我们定义关系 $M\models\varphi$，称作“$\varphi$ 在 $M$ 中为真”：</p>
@@ -177,10 +175,10 @@ $M\models(\varphi\vee\theta)$ iff $M\models\varphi$ 或 $M\models\theta$；
 $M\models(\varphi\to\theta)$ iff $M\not\models\varphi$ 或 $M\models\theta$。
 </li>
 </ol>
-<div class="math-env is-def"><div class="math-env-head">定义 1.5</div>
+<div class="math-env is-def" id="env-1-2-2"><div class="math-env-head">定义 1.2.2</div>
 <p>对 $\Lang$-sentence $\varphi$，用 $A(\varphi)$ 表示 $\varphi$ 中出现的原子命题。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.6</div>
+<div class="math-env is-def" id="env-1-2-3"><div class="math-env-head">定义 1.2.3</div>
 <p>令 $B$ 是 $\Lang$ 中原子命题的集合：一个<em>真值指派</em>是函数
   \[
     g: B\to\{T,F\}.
@@ -209,7 +207,7 @@ $v_g((\varphi\to\theta))=T$ iff $v_g(\varphi)=F$ 或 $v_g(\theta)=T$。
 </ol>
 </div>
 <p>这两种（$M$ 与指派）对真值的描述是相同的。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.7</div>
+<div class="math-env is-def" id="env-1-2-4"><div class="math-env-head">定义 1.2.4</div>
 <p>令 $\varphi$ 是一个 $\Lang$-sentence。</p>
 <ol>
 <li>
@@ -225,10 +223,10 @@ $\varphi$ 是<em>不可满足的</em> (<em>unsatisfiable</em>)，若其在每个
 </div>
 <p>要判断一个 $\varphi$ 是否有效（或可满足），可以用列举真值表来解决。</p>
 <h3 class="math-sec" id="sec-1-3"><span class="sec-num">1.3</span>形式证明</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 1.8</div>
+<div class="math-env is-def" id="env-1-3-1"><div class="math-env-head">定义 1.3.1</div>
 <p>一个 $\Lang$-<em>theory</em> 是 $\Lang$-sentence 的一个集合。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.9</div>
+<div class="math-env is-def" id="env-1-3-2"><div class="math-env-head">定义 1.3.2</div>
 <p>令 $\Sigma$ 是一个 $\Lang$-theory，$\varphi$ 是一个 $\Lang$-sentence。一个从 $\Sigma$ 到 $\varphi$ 的
   <em>证明</em> (<em>proof</em>) 是一个有限序列 $\theta_1,\ldots,\theta_n$，$\theta_i$ 为 $\Lang$-sentence，
   s.t.\ $\theta_n=\varphi$，且对每个 $1\le m\le n$，至少有一个下列情况成立：</p>
@@ -247,38 +245,38 @@ $\theta_m$ 由 <em>modus ponens</em> 从之前的句子中得出：$\exists\,k,l
 <p>若这样一个证明存在，则我们记为 $\Sigma\vdash\varphi$，并称 $\Sigma$ 证明了 $\varphi$。</p>
 </div>
 <p>之后我都用 Valid 表示有效，因为我实在厘不清有效与 valid 在什么地方是相同的。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.10</div>
+<div class="math-env is-def" id="env-1-3-3"><div class="math-env-head">定义 1.3.3</div>
 <p>一个 $\Lang$-sentence $\varphi$ 被称为<em>同义反复</em> (<em>tautology</em>)，若 $\emptyset\vdash\varphi$；
   用 记作 $\vdash\varphi$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.11</div>
+<div class="math-env is-thm" id="env-1-3-4"><div class="math-env-head">命题 1.3.4</div>
 <p>一个 $\Lang$-sentence $\varphi$ 是 valid 的 iff $\vdash\varphi$。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.12</div>
+<div class="math-env is-def" id="env-1-3-5"><div class="math-env-head">定义 1.3.5</div>
 <p>一个 $\Lang$-theory $\Sigma$ 是<em>不一致的</em>，若 $\Sigma\vdash\varphi$ 对每个
   $\Lang$-sentence $\varphi$ 成立；不然 $\Sigma$ <em>一致</em>。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.13</div>
+<div class="math-env is-thm" id="env-1-3-6"><div class="math-env-head">命题 1.3.6</div>
 <p>令 $\Sigma$ 为一个 $\Lang$-theory，$\varphi$ 为一个 $\Lang$-sentence。
   若 $\Sigma\vdash(\varphi\wedge(\neg\varphi))$，则 $\Sigma$ 不一致。</p>
 </div>
 <h3 class="math-sec" id="sec-1-4"><span class="sec-num">1.4</span>完备性与紧性</h3>
 <p>对于 $\Lang$-model $M$ 与 $\Lang$-theory $\Sigma$，我们记 $M\models\Sigma$，若对每个 $\varphi\in\Sigma$，$M\models\varphi$。</p>
 <p>在这一章我们讨论 $\Lang$-theory 一致的条件。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.14<span class="env-title">（完备性定理）</span></div>
+<div class="math-env is-thm" id="env-1-4-1"><div class="math-env-head">定理 1.4.1<span class="env-title">（完备性定理）</span></div>
 <p>一个 $\Lang$-theory 一致 iff 存在一个 $\Lang$-model $M$ s.t.\ $M\models\Sigma$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.15<span class="env-title">（紧致性定理）</span></div>
+<div class="math-env is-thm" id="env-1-4-2"><div class="math-env-head">定理 1.4.2<span class="env-title">（紧致性定理）</span></div>
 <p>一个 $\Lang$-theory 有一个模型 iff $\Sigma$ 的每个有限子集都有模型。</p>
 </div>
 <p>为了证明定理 1.4.1 与定理 1.4.2，我们需要一些更多知识。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.16</div>
+<div class="math-env is-def" id="env-1-4-3"><div class="math-env-head">定义 1.4.3</div>
 <p>一个 $\Lang$-theory $\Sigma$ 的<em>演绎闭包</em>是一个 $\Lang$-theory
   \[
     D(\Sigma)=\{\varphi: \varphi \text{ 是一个 } \Lang\text{-sentence 且 } \Sigma\vdash\varphi\}.
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.17</div>
+<div class="math-env is-thm" id="env-1-4-4"><div class="math-env-head">命题 1.4.4</div>
 <p>若 $\Sigma$ 一致，则 $D(\Sigma)$ 一致。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -290,19 +288,19 @@ $\theta_m$ 由 <em>modus ponens</em> 从之前的句子中得出：$\exists\,k,l
 <p>则若 $D(\Sigma)$ 证明所有 $\Lang$-sentence $\Rightarrow$ $\Sigma$ 证明所有 $\Lang$-sentence，
   $\Rightarrow$ 不一致，矛盾。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.18</div>
+<div class="math-env is-def" id="env-1-4-5"><div class="math-env-head">定义 1.4.5</div>
 <p>一个 $\Lang$-theory $\Sigma$ 是<em>极大一致的</em>，若其一致且没有一个一致的真包含它的 $\Lang$-theory。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.19</div>
+<div class="math-env is-thm" id="env-1-4-6"><div class="math-env-head">命题 1.4.6</div>
 <p>若 $\Sigma$ 极大一致且 $\Sigma\vdash\varphi$，则 $\varphi\in\Sigma$。</p>
 </div>
 <p>证明是平凡的。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.20</div>
+<div class="math-env is-thm" id="env-1-4-7"><div class="math-env-head">命题 1.4.7</div>
 <p>令 $A$ 是 $\Lang$ 中一个原子命题，一个 $\Lang$-theory $\Sigma$ 不一致 iff
   $\Sigma\vdash(A\wedge(\neg A))$。</p>
 </div>
 <p>这是命题 1.3.6 的升级版，但同样证明并不是困难的。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.21<span class="env-title">（演绎定理）</span></div>
+<div class="math-env is-thm" id="env-1-4-8"><div class="math-env-head">命题 1.4.8<span class="env-title">（演绎定理）</span></div>
 <p>若 $\Sigma\cup\{\varphi\}\vdash\psi$，则 $\Sigma\vdash(\varphi\to\psi)$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -320,7 +318,7 @@ $\theta_m$ 由 <em>modus ponens</em> 从之前的句子中得出：$\exists\,k,l
 我们通过选择公理真的可以做到 <em>Something from nothing</em>。</p>
 <h4 class="math-subsec" id="sub-1-4-1"><span class="sec-num">1.4.1</span>Zorn's Lemma</h4>
 <p>我不加证明地使用 <em>Zorn's lemma</em>，虽然其证明是不困难的。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.22</div>
+<div class="math-env is-def" id="env-1-4-9"><div class="math-env-head">定义 1.4.9</div>
 <p>一个<em>偏序集</em>是一个对 $(P,\le)$，其中 $\le$ 是 $P$ 上的一个二元关系，满足如下关系：</p>
 <ol>
 <li>
@@ -335,7 +333,7 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
 </ol>
 <p>$\le$ 被称为 $P$ 上的一个偏序。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.23</div>
+<div class="math-env is-def" id="env-1-4-10"><div class="math-env-head">定义 1.4.10</div>
 <p>令 $(P,\le)$ 是一个偏序集。</p>
 <ol>
 <li>
@@ -351,10 +349,10 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
 </ol>
 </div>
 <p>虽然对于读者而言不用多加强调，但极大与最大并不是对等的概念。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 1.24<span class="env-title">（Zorn's Lemma）</span></div>
+<div class="math-env is-thm" id="env-1-4-11"><div class="math-env-head">引理 1.4.11<span class="env-title">（Zorn's Lemma）</span></div>
 <p>令 $(P,\le)$ 是一个非空偏序集，若 $P$ 中每条链均有上界，则 $P$ 有一个极大元。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.25<span class="env-title">（Lindenbaum's Theorem）</span></div>
+<div class="math-env is-thm" id="env-1-4-12"><div class="math-env-head">定理 1.4.12<span class="env-title">（Lindenbaum's Theorem）</span></div>
 <p>每一个一致的 $\Lang$-theory $\Sigma$ 都包含在某个极大的 $\Lang$-theory 中。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -378,7 +376,7 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
   a\to b \iff (\neg a\vee b) \iff \neg(a\wedge\neg b).
 \]</p>
 <h4 class="math-subsec" id="sub-1-4-2"><span class="sec-num">1.4.2</span>完备性与紧致性</h4>
-<div class="math-env is-thm"><div class="math-env-head">引理 1.26</div>
+<div class="math-env is-thm" id="env-1-4-13"><div class="math-env-head">引理 1.4.13</div>
 <p>令 $\Sigma$ 是一个 $\Lang$-theory，$\Sigma\vdash(\varphi_1\to\psi)$ 且 $\Sigma\vdash(\varphi_2\to\psi)$，则
   $\Sigma\vdash((\varphi_1\vee\varphi_2)\to\psi)$。</p>
 </div>
@@ -389,7 +387,7 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
   \]
   列真值表验证真值性即可。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.27</div>
+<div class="math-env is-thm" id="env-1-4-14"><div class="math-env-head">命题 1.4.14</div>
 <p>假设 $\Sigma$ 是极大一致的，则</p>
 <ol>
 <li>
@@ -426,12 +424,12 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
 </ol>
 <p>$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 1.28<span class="env-title">（Soundness（似乎是翻译作可靠？））</span></div>
+<div class="math-env is-thm" id="env-1-4-15"><div class="math-env-head">引理 1.4.15<span class="env-title">（Soundness（似乎是翻译作可靠？））</span></div>
 <p>假定 $M\models\Sigma$。若 $\Sigma\vdash\varphi$ 则 $M\models\varphi$。</p>
 </div>
 <p>证明自行解决。</p>
 <p>值得注意的是，我没证明 $M\models(\theta_k\to\theta_m)$ 且 $M\models\theta_k$ 则 $M\models\theta_m$。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.29<span class="env-title">（一致性定理）</span></div>
+<div class="math-env is-thm" id="env-1-4-16"><div class="math-env-head">定理 1.4.16<span class="env-title">（一致性定理）</span></div>
 <p>一个 $\Lang$-theory $\Sigma$ 是一致的 iff 其可满足，也就是有一个 $\Lang$-model $M$ s.t.\ $M\models\Sigma$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -450,12 +448,12 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
 <p>$\Rightarrow$ 则 $M_\Gamma\models\Gamma\Rightarrow M_\Gamma\models\Sigma$。$\square$</p>
 <span class="qed">□</span></div>
 <p>于是我们可以适当地改变一些「可满足性」的意义。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.30</div>
+<div class="math-env is-def" id="env-1-4-17"><div class="math-env-head">定义 1.4.17</div>
 <p>一个 $\Lang$-theory $\Sigma$ 称为<em>可满足的</em>，若存在 $\Lang$-model $M$，$M\models\Sigma$。
   称为<em>有限可满足的</em>，若对每个有限子集 $\Sigma_0\subseteq\Sigma$ 其有一个模型
   $M_0\models\Sigma_0$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.31<span class="env-title">（紧致性定理）</span></div>
+<div class="math-env is-thm" id="env-1-4-18"><div class="math-env-head">定理 1.4.18<span class="env-title">（紧致性定理）</span></div>
 <p>一个 $\Lang$-theory $\Sigma$ 可满足 iff 其有限可满足。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -472,7 +470,7 @@ $x\le x$ 对 $\forall x\in P$（自反性）；
 <em>Turing Machine</em> 都看起来可爱了。</p>
 <h2 class="math-ch" id="ch-2"><span class="ch-num">CHAPTER 2</span>Turing Machine（图灵机）</h2>
 <h3 class="math-sec" id="sec-2-1"><span class="sec-num">2.1</span>Turing Machines</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 2.1</div>
+<div class="math-env is-def" id="env-2-1-1"><div class="math-env-head">定义 2.1.1</div>
 <p>一个图灵机是一个七元组
   \[
     T=(Q,\ A,\ B,\ \delta,\ q_0,\ q_{\mathrm{accept}},\ q_{\mathrm{reject}})
@@ -507,7 +505,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
   \delta(q_i,a)=(q_j,c,D).
 \]</p>
 <p>对于图灵机，我们可以初步地探索其限度。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.2</div>
+<div class="math-env is-thm" id="env-2-1-2"><div class="math-env-head">命题 2.1.2</div>
 <p>存在一个图灵机，给定一个有限二元序列，替换其中所有 $0$ 为 $1$，所有 $1$ 为 $0$，
   并停在 $q_{\mathrm{accept}}$。</p>
 </div>
@@ -517,7 +515,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 </div>
 <p>该机器即满足条件。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.3</div>
+<div class="math-env is-thm" id="env-2-1-3"><div class="math-env-head">命题 2.1.3</div>
 <p>存在一个图灵机，给定一个有限二元序列，可确定其奇偶性；若奇停留在 $q_{\mathrm{accept}}$，
   若偶停留在 $q_{\mathrm{reject}}$。</p>
 </div>
@@ -527,7 +525,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 </div>
 <p>$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.4</div>
+<div class="math-env is-thm" id="env-2-1-4"><div class="math-env-head">命题 2.1.4</div>
 <p>存在一个图灵机，将一个有限二元链向右移动一格，并停在 $q_{\mathrm{accept}}$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -540,7 +538,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 <h3 class="math-sec" id="sec-2-2"><span class="sec-num">2.2</span>可判定性</h3>
 <p>本篇中我们用 $\{0,1\}^*$ 表示 $0,1$ 构成的有限序列。
 对有限序列 $w$，用 $|w|$ 表示序列 $w$ 的长度。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.5</div>
+<div class="math-env is-def" id="env-2-2-1"><div class="math-env-head">定义 2.2.1</div>
 <p>一个集合 $S\subseteq\{0,1\}^*$ 是<em>可判定的</em> (<em>decidable</em>)，如果存在一个图灵机 $T$
   在每个输入 $w$ 上停机，$w\in S$ 时接受，$w\notin S$ 时拒绝。</p>
 </div>
@@ -553,7 +551,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 <p>只含 $0,1$ 的机器在表达上未免过于复杂。比如我们想表示 $4$ 就得用 $100$ 表示；
 或者我们想记录状态，就得劈开一大块区域来存放它。如果字母表中元素可以更多就好了，
 至少在表达上可以更简洁。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.6</div>
+<div class="math-env is-thm" id="env-2-2-2"><div class="math-env-head">命题 2.2.2</div>
 <p>令 $T$ 是一个有带字母表 $\{0,1,\bar 0,\bar 1,b\}$ 的图灵机。则存在一个有带字母表
   $\{0,1,b\}$ 的图灵机 $S$，在带「编码」的输入上模拟 $T$。</p>
 </div>
@@ -585,7 +583,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 <p>则每个这样的操作都只需要有限个状态，故 $S$ 也只需有限个状态。即 $S$ 完全模拟了 $T$ 的动作。
   $\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.7</div>
+<div class="math-env is-thm" id="env-2-2-3"><div class="math-env-head">命题 2.2.3</div>
 <p>集合 $S=\{w\in\{0,1\}^*: w \text{ 中 } 0 \text{ 和 } 1 \text{ 的数目相同}\}$ 是可判定的。</p>
 </div>
 <p>证明留给读者。</p>
@@ -635,7 +633,7 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 <div class="math-center">
 <table class="math-table"><tr><td>符号</td><td>编码</td></tr><tr><td>$A_i$</td><td>$0001^i0$</td></tr><tr><td>$($</td><td>001</td></tr><tr><td>$)$</td><td>010</td></tr><tr><td>$\neg$</td><td>011</td></tr><tr><td>$\wedge$</td><td>100</td></tr><tr><td>$\vee$</td><td>101</td></tr><tr><td>$\to$</td><td>110</td></tr></table>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.8</div>
+<div class="math-env is-thm" id="env-2-2-4"><div class="math-env-head">命题 2.2.4</div>
 <p>集合
   \[
     \mathrm{VALID}=\{\langle\varphi\rangle:\varphi \text{ 是一个 valid } \Lang\text{-sentence}\}
@@ -654,10 +652,10 @@ $q_0,q_{\mathrm{accept}},q_{\mathrm{reject}}$ 是不同的状态，称为起始�
 <p>用 $q_1$ 表示 $q_{\mathrm{accept}}$，$q_2$ 表示 $q_{\mathrm{reject}}$。</p>
 <p>首先依次列举不停机状态 $q_0,q_1,\ldots,q_{n-1}$，对每个状态、按顺序写下其状态变化。
 $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.9</div>
+<div class="math-env is-def" id="env-2-2-5"><div class="math-env-head">定义 2.2.5</div>
 <p>$T$ 的 code 记为 $\langle T\rangle$，是 $1^{n+1}0$，后续跟着其状态转移编码，按上述顺序排列。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 2.10</div>
+<div class="math-env is-def" id="env-2-2-6"><div class="math-env-head">定义 2.2.6</div>
 <p>对一个 Turing machine $T$ 与二元链 $w$，定义
   \[
     \langle T,w\rangle=1^{|T|}0\langle T\rangle w .
@@ -671,7 +669,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
 \[
   \mathrm{HALT}^*=\{\langle T,\langle T\rangle\rangle : T \text{ 在 } \langle T\rangle \text{ 上停机}\}.
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 2.11</div>
+<div class="math-env is-thm" id="env-2-3-1"><div class="math-env-head">引理 2.3.1</div>
 <p>$\mathrm{HALT}^*$ 是 <em>undecidable</em> 的。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -696,7 +694,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
   若 $H$ 不接受，则 $D$ 停机，与 $D$ 在输入 $\langle D\rangle$ 上不停机矛盾！
   故不存在这样的 $H$。即 $\mathrm{HALT}^*$ 是 <em>undecidable</em>。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.12</div>
+<div class="math-env is-thm" id="env-2-3-2"><div class="math-env-head">定理 2.3.2</div>
 <p>集合
   \[
     \mathrm{HALT}=\{\langle T,w\rangle : T \text{ 在输入 } w \text{ 上停机}\}
@@ -706,12 +704,12 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>由引理 2.3.1 即证。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 2.13</div>
+<div class="math-env is-def" id="env-2-3-3"><div class="math-env-head">定义 2.3.3</div>
 <p>一个函数 $f:\mathbb N\to\mathbb N$ 是 <em>computable</em>，若有一个 <em>Turing Machine</em>
   在每个输入 $1^n$，停机并输出 $f(n)$。</p>
 </div>
 <p>并不难想象，一定有函数 $f$ <em>uncomputable</em>。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.14</div>
+<div class="math-env is-def" id="env-2-3-4"><div class="math-env-head">定义 2.3.4</div>
 <p>对 $n\ge1$ 一个忙碌海狸运行函数是
   \[
     S(n)=\max\bigl\{\mathrm{time}(T) : T \text{ 有 } n \text{ 个不停机状态，且 } T
@@ -723,7 +721,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
 <div class="math-center">
 <div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="mathematical-logic.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.15</div>
+<div class="math-env is-thm" id="env-2-3-5"><div class="math-env-head">定理 2.3.5</div>
 <p>$S(n)$ is not computable.</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -734,12 +732,12 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
   则运行 $T_w$ $S(r)$ 步，则若 $T_w$ 停机接受，不然拒绝。
   则 $S$ 决定了 $T$ 在 $w$ 上是否停机，矛盾！$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 2.16</div>
+<div class="math-env is-def" id="env-2-3-6"><div class="math-env-head">定义 2.3.6</div>
 <p>一个集合 $A\subseteq\mathbb N$ <em>可计算</em>，或<em>可判定</em> (<em>computable</em> /
   <em>decidable</em>)，如果存在一个 <em>Turing Machine</em> 在每个输入 $1^n$，停机并对
   $n\in A$ 接受，对 $n\notin A$ 拒绝。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 2.17</div>
+<div class="math-env is-def" id="env-2-3-7"><div class="math-env-head">定义 2.3.7</div>
 <p>一个集合 $A\subseteq\mathbb N$ 是<em>可计算枚举的</em> (<em>computably enumerable</em>)，
   如果存在一个 <em>Turing Machine</em> $T$ s.t.\ $\forall n\in\mathbb N$
   \[
@@ -758,7 +756,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
   p(a_1,\ldots,a_m)=0 .
 \]</p>
 <p>下一个定理，我们不加证明地使用。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.18<span class="env-title">（Davis–Putnam–Robinson–Matiyasevich）</span></div>
+<div class="math-env is-thm" id="env-2-3-8"><div class="math-env-head">定理 2.3.8<span class="env-title">（Davis–Putnam–Robinson–Matiyasevich）</span></div>
 <p>令 $A\subseteq\mathbb N$ <em>computably enumerable</em>。则存在 $m\ge1$ 与多项式
   \[
     p(t,Y_1,\ldots,Y_m)\in\mathbb Z[t,Y_1,\ldots,Y_m]\quad\text{s.t.}\quad
@@ -768,14 +766,14 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
     n\in A \iff \exists\,y_1,\ldots,y_m\in\mathbb Z\quad p(n,y_1,\ldots,y_m)=0 .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.19</div>
+<div class="math-env is-thm" id="env-2-3-9"><div class="math-env-head">定理 2.3.9</div>
 <p><em>Hilbert</em> 第十问题 <em>undecidable</em>。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>由定理 2.3.8 即得。$\square$</p>
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-2-4"><span class="sec-num">2.4</span>Turing 神谕机</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 2.20</div>
+<div class="math-env is-def" id="env-2-4-1"><div class="math-env-head">定义 2.4.1</div>
 <p>令 $A\subseteq\mathbb N$，并令
   \[
     \chi_A(n)=\begin{cases}1,&amp; n\in A,\\ 0,&amp; n\notin A.\end{cases}
@@ -793,7 +791,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
 </div>
 <p>乍一看一个神谕图灵机并未给我们多余的能力，但考虑 $A$ 可以 <em>not computable</em>，
 那么一个关于 $A$ 的神谕就可以直接判定 $\mathrm{HALT}$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.21</div>
+<div class="math-env is-def" id="env-2-4-2"><div class="math-env-head">定义 2.4.2</div>
 <p>令 $A,B\subseteq\mathbb N$，我们称 $A$ 是相对于 $B$ <em>Turing reducible</em> 的，
   记为 $A\le_T B$，若存在一个神谕 <em>Turing machine</em> $T$ s.t.\ $\forall n\in\mathbb N$
   \[
@@ -801,7 +799,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
   \]</p>
 </div>
 <p>记 $K=\{\langle T,w\rangle : T(w) \text{ 停机}\}$，记 $\Phi'=K$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.22</div>
+<div class="math-env is-def" id="env-2-4-3"><div class="math-env-head">定义 2.4.3</div>
 <p>相对于 $K$ 的停机问题是集合
   \[
     \mathrm{HALT}^K=\{\langle T,w\rangle : T^K(w) \text{ 停机}\}.
@@ -810,7 +808,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
     \Phi''=\mathrm{HALT}^K .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.23</div>
+<div class="math-env is-thm" id="env-2-4-4"><div class="math-env-head">定理 2.4.4</div>
 <p>$\Phi'\le_T\Phi''$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -861,7 +859,7 @@ $\delta_T(q_i,a)=(q_j,d,D)$ 为 $q_j,d,D$ 的编码连接。</p>
   \Lang=\{f_i:i\in I\}\cup\{R_j:j\in J\}\cup\{c_k:k\in K\}
 \]
 来表示一个语言。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.1</div>
+<div class="math-env is-def" id="env-3-1-1"><div class="math-env-head">定义 3.1.1</div>
 <p><em>Term</em> 与原子公式（我一直在想这个 <em>term</em> 怎么翻译）。
   令 $\Lang$ 是一个一阶逻辑语言。一个 $\Lang$-term 递归地构造：</p>
 <ol>
@@ -883,7 +881,7 @@ $R(t_1,\ldots,t_n)$，$R$ 为 $n$-变量关系，$t_1,\ldots,t_n$ 为 term。
 </li>
 </ol>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.2</div>
+<div class="math-env is-def" id="env-3-1-2"><div class="math-env-head">定义 3.1.2</div>
 <p>$\Lang$-formula 由下列递归地定义：</p>
 <ol>
 <li>
@@ -900,7 +898,7 @@ $R(t_1,\ldots,t_n)$，$R$ 为 $n$-变量关系，$t_1,\ldots,t_n$ 为 term。
 </ol>
 <p>同样，只有应用有限次上述操作的链称为 $\Lang$-formula。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.3</div>
+<div class="math-env is-def" id="env-3-1-3"><div class="math-env-head">定义 3.1.3</div>
 <p>自由变量。令 $\psi$ 为一个 $\Lang$-formula，$x$ 为一个变量，我们定义 $x$ 在 $\psi$ 中自由地出现：</p>
 <ol>
 <li>
@@ -920,11 +918,11 @@ $R(t_1,\ldots,t_n)$，$R$ 为 $n$-变量关系，$t_1,\ldots,t_n$ 为 term。
 </ol>
 <p>对 $\psi$ 中自由出现的变量，用 $F(\psi)$ 表示。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.4</div>
+<div class="math-env is-def" id="env-3-1-4"><div class="math-env-head">定义 3.1.4</div>
 <p>一个 $\Lang$-formula 是一个 <em>sentence</em> 若其没有自由变量。</p>
 </div>
 <h4 class="math-subsec" id="sub-3-1-2"><span class="sec-num">3.1.2</span>Model 与可满足性</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.5</div>
+<div class="math-env is-def" id="env-3-1-5"><div class="math-env-head">定义 3.1.5</div>
 <p>考虑一个 $\Lang=\{f_i:i\in I\}\cup\{R_j:j\in J\}\cup\{c_k:k\in K\}$，一个 $\Lang$-<em>structure</em>
   或 $\Lang$-<em>model</em> 是一个组
   \[
@@ -943,7 +941,7 @@ $R(t_1,\ldots,t_n)$，$R$ 为 $n$-变量关系，$t_1,\ldots,t_n$ 为 term。
 </li>
 </ol>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.6</div>
+<div class="math-env is-def" id="env-3-1-6"><div class="math-env-head">定义 3.1.6</div>
 <p>指派与 term 的翻译。令 $M$ 是一个 $\Lang$-structure，一个<em>指派</em> (<em>assignment</em>)
   是一个映射 $s:V\to A$，其延拓至一个映射 $\bar s:\Lang\text{-terms}\to A$ 按如下方式：</p>
 <ol>
@@ -967,7 +965,7 @@ $R(t_1,\ldots,t_n)$，$R$ 为 $n$-变量关系，$t_1,\ldots,t_n$ 为 term。
   即限制将 $x$ 指派到 $d$ 的指派。</p>
 </div>
 <p>我在这一页不小心将可乐倒在了纸上，但本子的纸质量意外地强。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.7</div>
+<div class="math-env is-def" id="env-3-1-7"><div class="math-env-head">定义 3.1.7</div>
 <p>可满足性 (<em>Satisfaction</em>)。令 $M:=\{A,\ldots\}$ 为一个 $\Lang$-model 且 $s:V\to A$
   为一个指派，我们定义 $M\models\psi[s]$，读作“$M$ 在 $s$ 下满足 $\psi$”
   （日语吗，还分音读训读）：</p>
@@ -998,7 +996,7 @@ $M\models(\exists x\psi)[s]$ iff 存在一个 $d\in A$，$M\models\psi[s(x|d)]$�
 </li>
 </ol>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.8</div>
+<div class="math-env is-thm" id="env-3-1-8"><div class="math-env-head">命题 3.1.8</div>
 <p>$M$ 为一 $\Lang$-structure，$s_1,s_2:V\to A$ 为指派，$\psi$ 一个 $\Lang$-formula。
   若 $s_1|_{F(\psi)}=s_2|_{F(\psi)}$，则
   \[
@@ -1007,7 +1005,7 @@ $M\models(\exists x\psi)[s]$ iff 存在一个 $d\in A$，$M\models\psi[s(x|d)]$�
 </div>
 <p>证明对 $\psi$ 结构归纳即可。</p>
 <p>下面，我们说明一个 $\Lang$-sentence 的可满足性与 $s$ 选取无关（不如直觉所告诉我们的）：</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 3.9</div>
+<div class="math-env is-thm" id="env-3-1-9"><div class="math-env-head">推论 3.1.9</div>
 <p>令 $\psi$ 一个 $\Lang$-sentence 与 $M=(A,\ldots)$ 一个 $\Lang$-structure，则恰一个下列陈述成立：</p>
 <ol>
 <li>
@@ -1022,20 +1020,20 @@ $M\not\models\psi[s]$ 对每个指派 $s:V\to A$ 不成立。
 <p>由命题 3.1.8 因 $F(\psi)=\emptyset$，则对 $s_1,s_2$，$M\models\psi[s_1]\iff M\models\psi[s_2]$。
   $\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.10</div>
+<div class="math-env is-def" id="env-3-1-10"><div class="math-env-head">定义 3.1.10</div>
 <p>若 $\psi$ 一个 $\Lang$-sentence 且 $M$ 一个 $\Lang$-structure，我们记
   \[
     M\models\psi
   \]
   若 $M\models\psi[s]$ 对某个 $s:V\to A$，或等价地，对所有 $s:V\to A$ 成立。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.11</div>
+<div class="math-env is-def" id="env-3-1-11"><div class="math-env-head">定义 3.1.11</div>
 <p>记 $\varphi(x_1,\ldots,x_n)$ 为有不同自由变量 $x_1,\ldots,x_n$ 的 $\Lang$-formula。
   令 $M=(A;\ldots)$ 为一个 $\Lang$-structure 与 $(a_1,\ldots,a_n)\in A^n$，我们记
   $M\models\varphi(a_1,\ldots,a_n)$，并称“$(a_1,\ldots,a_n)$ 在 $M$ 中满足 $\varphi$”，
   若 $M\models\varphi[s]$，其中 $s(x_i)=a_i$，$1\le i\le n$。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.12</div>
+<div class="math-env is-def" id="env-3-1-12"><div class="math-env-head">定义 3.1.12</div>
 <p>(<em>Definable sets</em>) 令 $M=(A;\ldots)$ 为一个 $\Lang$-structure 与 $D\subseteq A^n$，
   我们称 $D$ <em>definable</em>，若有一个 $\Lang$-formula $\varphi(x_1,\ldots,x_n)$ s.t.
   \[
@@ -1043,7 +1041,7 @@ $M\not\models\psi[s]$ 对每个指派 $s:V\to A$ 不成立。
   \]</p>
 </div>
 <h4 class="math-subsec" id="sub-3-1-3"><span class="sec-num">3.1.3</span>同构，等价性与 Definable sets</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.13</div>
+<div class="math-env is-def" id="env-3-1-13"><div class="math-env-head">定义 3.1.13</div>
 <p>考虑 $\Lang$-structure $M_1$ 与 $M_2$ 为 $\Lang$-structure。一个 $M_1$ 到 $M_2$ 的<em>同构</em>
   (<em>isomorphism</em>) 是一个双射 $G:A_1\to A_2$，满足以下条件：</p>
 <ol>
@@ -1065,7 +1063,7 @@ $M\not\models\psi[s]$ 对每个指派 $s:V\to A$ 不成立。
 </ol>
 <p>若这样双射存在，则称 $M_1,M_2$ 同构，记为 $M_1\cong M_2$。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.14</div>
+<div class="math-env is-def" id="env-3-1-14"><div class="math-env-head">定义 3.1.14</div>
 <p>两个 $\Lang$-structure $M_1$ 与 $M_2$ 称为初等等价，记为 $M_1\equiv M_2$，
   若 $\forall\varphi$ 为 $\Lang$-sentence 有
   \[
@@ -1073,11 +1071,11 @@ $M\not\models\psi[s]$ 对每个指派 $s:V\to A$ 不成立。
   \]</p>
 </div>
 <p>并不难以发现同构蕴含了初等等价，反之则不然。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.15<span class="env-title">（自同构）</span></div>
+<div class="math-env is-def" id="env-3-1-15"><div class="math-env-head">定义 3.1.15<span class="env-title">（自同构）</span></div>
 <p>令 $M=(A;\ldots)$ 为一个 $\Lang$-structure，一个自同构（<em>automorphism</em>）
   是一个 <em>isomorphism</em> $G:M\to M$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.16</div>
+<div class="math-env is-thm" id="env-3-1-16"><div class="math-env-head">命题 3.1.16</div>
 <p>令 $G:M\to M$ 为一自同构，$M$ 为 $\Lang$-structure $(A,\ldots)$，
   令 $D\subseteq A^n$ 为 <em>Definable</em>，则 $\forall(a_1,\ldots,a_n)\in A^n$，
   \[
@@ -1097,16 +1095,15 @@ $M\not\models\psi[s]$ 对每个指派 $s:V\to A$ 不成立。
   最后考虑定义 $D$ 的 $\Lang$-formula $\varphi$ 即得。$\square$</p>
 <span class="qed">□</span></div>
 <p>这个命题让我们得以辨别不可定义的集合。</p>
-<p>
-<strong>例</strong>&emsp;
+<p><strong>例</strong>&emsp;
 $(\mathbb Z,S)$，其中 $S(n)=n+1$，则 $\mathbb Z_+=\{n\in\mathbb Z:n&gt;0\}$ 是不可定义的。</p>
 <h4 class="math-subsec" id="sub-3-1-4"><span class="sec-num">3.1.4</span>理论与初等类</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.17</div>
+<div class="math-env is-def" id="env-3-1-17"><div class="math-env-head">定义 3.1.17</div>
 <p>一个 $\Lang$-theory 是一个 $\Lang$-sentences 的集合。
   对一个 $\Lang$-structure $M$ 与 $\Lang$-theory $\Sigma$，
   我们记 $M\models\Sigma$ 若 $\forall\varphi\in\Sigma$，$M\models\varphi$。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.18</div>
+<div class="math-env is-def" id="env-3-1-18"><div class="math-env-head">定义 3.1.18</div>
 <p>一个 $\Lang$-structure 的类 $\mathcal K$ 称为初等类，
   若有一个 $\Lang$-theory $\Sigma$ s.t.
   \[
@@ -1114,8 +1111,7 @@ $(\mathbb Z,S)$，其中 $S(n)=n+1$，则 $\mathbb Z_+=\{n\in\mathbb Z:n&gt;0\}$
   \]
   对 $\forall$ $\Lang$-structure $M$ 成立。</p>
 </div>
-<p>
-<strong>例</strong>&emsp;
+<p><strong>例</strong>&emsp;
 考虑一个 $\Lang=\emptyset$，则无穷 $\Lang$-structure 构成一个初等类。
 考虑
 \[
@@ -1127,19 +1123,19 @@ $(\mathbb Z,S)$，其中 $S(n)=n+1$，则 $\mathbb Z_+=\{n\in\mathbb Z:n&gt;0\}$
 然而在一阶逻辑中我们不能做到这一点。
 当然对某些 <em>valid</em> 语句，辨别它们并不构成困难。
 但以下定理告诉我们，我们无法在一阶逻辑找到所有 <em>valid sentence</em>。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.19<span class="env-title">（Church's undecidability theorem）</span></div>
+<div class="math-env is-thm" id="env-3-2-1"><div class="math-env-head">定理 3.2.1<span class="env-title">（Church's undecidability theorem）</span></div>
 <p>一阶有效性总体上不可判定：没有一个算法，在给定任一一阶语句时，
   总是停机并正确决定其 <em>valid</em> 与否。</p>
 </div>
 <h4 class="math-subsec" id="sub-3-2-1"><span class="sec-num">3.2.1</span>形式证明</h4>
 <p>我们用 $T$ 来表示一个固定语言 $\Lang$ 中的一阶理论。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.20</div>
+<div class="math-env is-def" id="env-3-2-2"><div class="math-env-head">定义 3.2.2</div>
 <p>令 $\varphi$ 为一个公式，$x$ 为一个变量，$t$ 为一个 <em>term</em>。
   记 $\varphi[t/x]$ 为将 $\varphi$ 中 $x$ 每次自由出现替换为 $t$ 后的结果。
   <em>term</em> $t$ 是对 $x$ 自由的，若这个替换不会限制 $t$ 中的变量。</p>
 </div>
 <p>这个定义规定了变量替换的限度。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.21<span class="env-title">（逻辑公理）</span></div>
+<div class="math-env is-def" id="env-3-2-3"><div class="math-env-head">定义 3.2.3<span class="env-title">（逻辑公理）</span></div>
 <p>一个逻辑公理是证明系统中供我们在无需任何前提下就调用的。
   从另一个角度看，这就是 <em>valid</em> 的一种称法。
   当然，<em>valid</em> 并不自动成为一个逻辑公理。</p>
@@ -1198,7 +1194,7 @@ $(\mathbb Z,S)$，其中 $S(n)=n+1$，则 $\mathbb Z_+=\{n\in\mathbb Z:n&gt;0\}$
   \qquad\text{其中 }x\text{ 不在任何未消去假设中自由出现。}
 \]
 我们取 $T$ 为 $\Lang$-sentence 集，这一点是自动的。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.22</div>
+<div class="math-env is-def" id="env-3-2-4"><div class="math-env-head">定义 3.2.4</div>
 <p>令 $T$ 为一个 $\Lang$-sentences 的集合且 $\varphi$ 为 $\Lang$-formula。
   一个从 $T$ 出发到 $\varphi$ 的证明是有限序列 $\theta_1,\ldots,\theta_n$，$\theta_n=\varphi$
   s.t.\ $\forall m\le n$ 至少一个成立：</p>
@@ -1219,27 +1215,27 @@ $\theta_m$ 是六种逻辑公理中的一个；
 <p>若证明成立，记 $T\vdash\varphi$；若 $T=\emptyset$ 则 $\vdash\varphi$。</p>
 </div>
 <h4 class="math-subsec" id="sub-3-2-2"><span class="sec-num">3.2.2</span>可靠性、完备性、验证证明、一致性</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.23</div>
+<div class="math-env is-def" id="env-3-2-5"><div class="math-env-head">定义 3.2.5</div>
 <p>对一个 <em>sentence</em> 的集合 $T$ 与 <em>formula</em> $\varphi$，
   记 $T\models\varphi$ 若对 $\forall$ $\Lang$-structure $M$ s.t.\ $M\models T$，则 $M\models\varphi$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.24<span class="env-title">（可靠性 (Soundness)）</span></div>
+<div class="math-env is-thm" id="env-3-2-6"><div class="math-env-head">定理 3.2.6<span class="env-title">（可靠性 (Soundness)）</span></div>
 <p>若 $T\vdash\varphi$，则 $T\models\varphi$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>对 $\varphi$ 的证明序列归纳。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.25</div>
+<div class="math-env is-def" id="env-3-2-7"><div class="math-env-head">定义 3.2.7</div>
 <p>一个一阶 theory $T$ 是<em>一致的</em>，若没有 sentence $\chi$ s.t.\ $T\vdash\chi$ 且 $T\vdash\neg\chi$；
   不然称其为<em>不一致</em>。</p>
 </div>
 <p>虽然我很讨厌写下一个定理然后声称我们在之后再证明它，但在这里恐怕的确无可奈何。当然从内容上它不足为奇。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.26<span class="env-title">（完备性定理）</span></div>
+<div class="math-env is-thm" id="env-3-2-8"><div class="math-env-head">定理 3.2.8<span class="env-title">（完备性定理）</span></div>
 <p>对每个一阶 theory $T$，$T$ 有一个模型 $\iff T$ 一致。</p>
 </div>
 <p>（请读者务必牢记这个定理，日后我们会证明它。）</p>
 <p>我们先假定定理 3.2.8 成立。</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 3.27</div>
+<div class="math-env is-thm" id="env-3-2-9"><div class="math-env-head">推论 3.2.9</div>
 <p>令 $T$ 为一个一阶 theory，$\varphi$ 为一 sentence，则 $\varphi$ 在每个 $T$ 的模型中成立
   iff $\varphi$ 可以被 $T$ 证明，即
   \[
@@ -1256,21 +1252,21 @@ $\theta_m$ 是六种逻辑公理中的一个；
 <p>（我们记 $\bot$ 为矛盾，在 PA 中也代表 $(0=1)$。）</p>
 <h4 class="math-subsec" id="sub-3-2-3"><span class="sec-num">3.2.3</span>完备性定理的应用</h4>
 <p>实际在讲义里这节叫紧致性定理的应用，但紧致性定理是完备性定理的推论，所以……</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.28</div>
+<div class="math-env is-def" id="env-3-2-10"><div class="math-env-head">定义 3.2.10</div>
 <p>一个 $\Lang$-theory $\Sigma$ 称为<em>可满足的</em>，若存在 $\Lang$-structure $M$ 满足 $\Sigma$；
   称为<em>有限可满足的</em>，若每个有限集 $\Sigma_0\subseteq\Sigma$ 是可满足的。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.29<span class="env-title">（紧致性定理）</span></div>
+<div class="math-env is-thm" id="env-3-2-11"><div class="math-env-head">定理 3.2.11<span class="env-title">（紧致性定理）</span></div>
 <p>一个 $\Lang$-theory $\Sigma$ 可满足 iff 其有限可满足。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>参考 prop-logic 中紧致性定理的证明。$\square$</p>
 <span class="qed">□</span></div>
 <p>一阶逻辑中的紧致性定理有着更强的效能，因为我们可以加入任意多的常量。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.30</div>
+<div class="math-env is-def" id="env-3-2-12"><div class="math-env-head">定义 3.2.12</div>
 <p>一个全序关系 $(L;\le)$ 是<em>良序的</em>，如果每个非空子集都有最小元。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.31</div>
+<div class="math-env is-thm" id="env-3-2-13"><div class="math-env-head">命题 3.2.13</div>
 <p>在 $\Lang=\{\le\}$ 中，良序全序构成的类不是初等类。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1288,10 +1284,9 @@ $\theta_m$ 是六种逻辑公理中的一个；
 <p>$\Rightarrow \Sigma'$ 可满足，记模型为 $M$，则 $M$ 是良序全序，但 $c_1,c_2,\ldots$ 无最小元，矛盾！
   故良序全序不构成初等类。$\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>Remark</strong>&emsp;
+<p><strong>Remark</strong>&emsp;
 第一次见这绝对是很令人费解，我直到写这篇才想通其中的道理。多看一些例子可能会帮助理解。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.32</div>
+<div class="math-env is-thm" id="env-3-2-14"><div class="math-env-head">命题 3.2.14</div>
 <p>在 $\Lang=\emptyset$ 中，有限结构不构成初等类。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1306,7 +1301,7 @@ $\theta_m$ 是六种逻辑公理中的一个；
   而对 $M\models\Sigma'$，其归约到 $\Lang$ 后满足 $\Sigma$，故 $M$ 为有限结构，
   但 $\{c_i^M:i\in\mathbb N\}$ 含无穷多个互异元素，矛盾！$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.33</div>
+<div class="math-env is-thm" id="env-3-2-15"><div class="math-env-head">命题 3.2.15</div>
 <p>在 $\Lang=\{E\}$，$E$ 为表示连接的二元关系，连通无向图不构成初等类。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1330,10 +1325,10 @@ $\theta_m$ 是六种逻辑公理中的一个；
 <h3 class="math-sec" id="sec-3-3"><span class="sec-num">3.3</span>完备性定理证明</h3>
 <p>这是一个跨度很长的证明，但等等，我好像看出点东西了。</p>
 <h4 class="math-subsec" id="sub-3-3-1"><span class="sec-num">3.3.1</span>一些前置</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.34</div>
+<div class="math-env is-def" id="env-3-3-1"><div class="math-env-head">定义 3.3.1</div>
 <p>一个 $\Lang$-theory $\Sigma$ 是<em>极大一致的</em>，若 $\Sigma$ 一致且任何 $\Sigma'\supsetneq\Sigma$ 不一致。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.35</div>
+<div class="math-env is-thm" id="env-3-3-2"><div class="math-env-head">引理 3.3.2</div>
 <p>假设 $\Sigma\vdash\varphi$，令 $c$ 为一个常符号在 $\Sigma$ 中每个句子中都不出现，
   则有一个变量 $y$ s.t.\ $\Sigma\vdash\forall y\,\varphi[c\mapsto y]$（$\varphi[c\mapsto y]$ 表示将 $c$ 的每个出现均替换为 $y$），
   进一步地，这个证明中 $c$ 不出现。
@@ -1345,7 +1340,7 @@ $\theta_m$ 是六种逻辑公理中的一个；
   即我们得到了 $\Sigma$ 对 $\varphi[c\mapsto y]$ 的证明。
   又 $\Sigma$ 由 sentences 构成 $\Rightarrow \Sigma\vdash\forall y\,\varphi[c\mapsto y]$（generalization）。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.36<span class="env-title">（演绎定理）</span></div>
+<div class="math-env is-thm" id="env-3-3-3"><div class="math-env-head">引理 3.3.3<span class="env-title">（演绎定理）</span></div>
 <p>令 $\Sigma$ 为一个 $\Lang$-theory，$\psi$ 为一 sentence，$\varphi$ 为一 formula。
   若 $\Sigma\cup\{\psi\}\vdash\varphi$，则 $\Sigma\vdash\psi\to\varphi$。</p>
 </div>
@@ -1354,14 +1349,14 @@ $\theta_m$ 是六种逻辑公理中的一个；
   则 $\Sigma\vdash\forall x(\psi\to\theta) \Rightarrow \Sigma\vdash\forall x\psi\to\forall x\theta \Rightarrow \Sigma\vdash\psi\to\forall x\theta$
   （因 $\psi$ 是 sentence，$x$ 不在 $\psi$ 中自由出现，由空量化得 $\psi\to\forall x\psi$）。即证。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.37</div>
+<div class="math-env is-thm" id="env-3-3-4"><div class="math-env-head">引理 3.3.4</div>
 <p>若 $\Sigma$ 一致，$\Sigma\cup\{\psi\}$ 不一致，$\psi$ 为 sentence，则 $\Sigma\vdash\neg\psi$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>因 $\Sigma\cup\{\psi\}$ 不一致，$\Sigma\cup\{\psi\}\vdash\bot \Rightarrow \Sigma\vdash\psi\to\bot$，
   又 $(\psi\to\bot)\to\neg\psi$ 为 tautology $\Rightarrow \Sigma\vdash\neg\psi$。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.38<span class="env-title">（Lindenbaum's thm）</span></div>
+<div class="math-env is-thm" id="env-3-3-5"><div class="math-env-head">引理 3.3.5<span class="env-title">（Lindenbaum's thm）</span></div>
 <p>每个一致的 theory $\Sigma$ 包含在一个极大一致的 $\Lang$-theory $\Gamma$ 中。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1386,7 +1381,7 @@ $\theta_m$ 是六种逻辑公理中的一个；
 </ol>
 <p>这个人究竟在说什么，大家一定会问。带着这样的疑问，我们先进行第一步。</p>
 <h4 class="math-subsec" id="sub-3-3-2"><span class="sec-num">3.3.2</span>添加见证 (Witnesses)</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.39</div>
+<div class="math-env is-def" id="env-3-3-6"><div class="math-env-head">定义 3.3.6</div>
 <p>令 $\Sigma$ 为一个 $\Lang$-theory，$C$ 为一个 $\Lang$ 中常量符号的集合，
   则我们称 $C$ 是 $\Sigma$ 的一个<em>见证</em>，若 $\forall\varphi$ 有至多一个自由变量 $x$，
   有一些 $c\in C$ s.t.
@@ -1396,7 +1391,7 @@ $\theta_m$ 是六种逻辑公理中的一个；
   （若 $\varphi$ 无自由变量，可以任取变量 $x$。）
   于是，我们可以用 $C$ 中元素去命名使某个性质成立的变量。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.40</div>
+<div class="math-env is-thm" id="env-3-3-7"><div class="math-env-head">引理 3.3.7</div>
 <p>令 $\Sigma$ 为一个 $\Lang$-theory，$\varphi$ 为一 $\Lang$-formula 至多一个自由变量 $x$，
   并令 $c$ 为一个新的常符号。若 $\Sigma\vdash\varphi[c/x]$，则 $\Sigma\vdash\forall x\,\varphi$。</p>
 </div>
@@ -1404,7 +1399,7 @@ $\theta_m$ 是六种逻辑公理中的一个；
 <p>考虑从 $\Sigma$ 对 $\varphi[c/x]$ 的一个证明，与变量 $y$ 不在该证明中出现。
   则得到 $\Sigma\vdash\forall y\,\varphi[y/x]$（by Lemma 3.3.2），即 $\Sigma\vdash\forall x\,\varphi$。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.41</div>
+<div class="math-env is-thm" id="env-3-3-8"><div class="math-env-head">引理 3.3.8</div>
 <p>令 $\Sigma$ 为一个一致的 $\Lang$-theory，$\varphi$ 至多一个自由变量 $x$，$c$ 为新常量符号，
   则 $\Sigma\cup\{\exists x\,\varphi\to\varphi[c/x]\}$ 一致。</p>
 </div>
@@ -1413,7 +1408,7 @@ $\theta_m$ 是六种逻辑公理中的一个；
   则 $\Sigma\vdash\exists x\,\varphi$ 且 $\Sigma\vdash\neg\varphi[c/x]$ $\Rightarrow \Sigma\vdash\forall x\,\neg\varphi$（by Lemma 3.3.7）
   $\Rightarrow \Sigma\vdash\neg\exists x\,\varphi$，与一致性矛盾。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.42</div>
+<div class="math-env is-thm" id="env-3-3-9"><div class="math-env-head">引理 3.3.9</div>
 <p>令 $\Sigma$ 为一致的 $\Lang$-theory 集合，令 $\kappa=\max\{|\Lang|,\aleph_0\}$，
   令 $C$ 为 $\kappa$ 个新常量符号，则在 $\overline{\Lang}=\Lang\cup C$ 中有个 $\overline{\Lang}$-theory $\overline{\Sigma}$ s.t.</p>
 <ol>
@@ -1471,7 +1466,7 @@ $C$ 是 $\overline{\Sigma}$ 的见证：任意含至多一个自由变量的 $\o
   极限步取并集并用“证明的有限性”保持一致性，结论完全相同。）$\square$</p>
 <span class="qed">□</span></div>
 <h4 class="math-subsec" id="sub-3-3-3"><span class="sec-num">3.3.3</span>等价类，运用见证来构造模型</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.43</div>
+<div class="math-env is-def" id="env-3-3-10"><div class="math-env-head">定义 3.3.10</div>
 <p>一个 $X$ 中的<em>等价关系</em>为 $\sim$ 满足：</p>
 <ol>
 <li>
@@ -1487,7 +1482,7 @@ $x\sim x$；
 <p>一个<em>等价类</em>为 $[x]=\{y\in X:x\sim y\}$，
   一个<em>商集</em>为 $X/{\sim}=\{[x]:x\in X\}$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">引理 3.44</div>
+<div class="math-env is-thm" id="env-3-3-11"><div class="math-env-head">引理 3.3.11</div>
 <p>令 $\Sigma$ 为一个一致的 $\Lang$-theory 且有见证 $C$，则 $\Sigma$ 有一个模型。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1583,7 +1578,7 @@ $x\sim x$；
 </ul>
 <p>特别地，对每个 $\varphi\in\Gamma$ 均有 $M\models\varphi$，即 $M\models\Gamma$（从而 $M\models\Sigma$）。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.45</div>
+<div class="math-env is-thm" id="env-3-3-12"><div class="math-env-head">定理 3.3.12</div>
 <p>每个一致的一阶逻辑 theory 有一个模型。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1593,7 +1588,7 @@ $x\sim x$；
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-3-4"><span class="sec-num">3.4</span>公理化结构</h3>
 <h4 class="math-subsec" id="sub-3-4-1"><span class="sec-num">3.4.1</span>初等子结构与 Löwenheim–Skolem</h4>
-<div class="math-env is-def"><div class="math-env-head">定义 3.46</div>
+<div class="math-env is-def" id="env-3-4-1"><div class="math-env-head">定义 3.4.1</div>
 <p>假设 $M=(A,\dots)$ 与 $N=(B,\dots)$ 为 $\Lang$-structures。我们称 $M\preceq N$，若</p>
 <ol>
 <li>
@@ -1607,7 +1602,7 @@ $A\subseteq B$；
 </li>
 </ol>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.47</div>
+<div class="math-env is-thm" id="env-3-4-2"><div class="math-env-head">命题 3.4.2</div>
 <p>假设 $M$ 是一个无穷 $\Lang$-structure，则存在某些 $\Lang$-structure $N$ s.t.\ $M\neq N$ 且 $M\prec N$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1625,7 +1620,7 @@ $A\subseteq B$；
 <p>由紧致性定理，$T$ 有一个模型 $N'$。考虑 $N'$ 在 $\Lang$ 上的限制 $N=N'|_{\Lang}$。显然 $M\prec N$（为什么？因为由 $N'\models\operatorname{ElDiag}(M)$ 可将 $M$ 初等嵌入为 $N$ 的子结构），而因为对 $\forall a\in M$ 有 $N'\models d\neq c_a$，则 $d^{N'}\in N$ 不在 $M$ 中，故 $M\subsetneq N$。即得 $M$ 有一个真初等扩张。$\square$</p>
 <span class="qed">□</span></div>
 <p>（为什么 $M$ 有限不对？因为对有限的 structure $M$，设 $|M|=n$，则可用 $\Lang$-句子刻画 $M$ 恰好有 $n$ 个元素，显然 $M$ 没有真初等扩张。）</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.48<span class="env-title">（Tarski–Vaught 测试）</span></div>
+<div class="math-env is-thm" id="env-3-4-3"><div class="math-env-head">定理 3.4.3<span class="env-title">（Tarski–Vaught 测试）</span></div>
 <p>令 $M=(A,\dots)$ 与 $N=(B,\dots)$ 为 $\Lang$-structure，$A\subseteq B$。则 $M\preceq N$ iff 对 $\forall$ $\Lang$-formula $\varphi(x,y_1,\dots,y_n)$ 与 $a_1,\dots,a_n\in A$，若 $\exists\,c\in B$ s.t.\ $N\models\varphi(c,a_1,\dots,a_n)$，则存在 $d\in A$ s.t.\ $N\models\varphi(d,a_1,\dots,a_n)$。</p>
 </div>
 <p>在证明之前我是真想吐槽一下这过度复杂的表述，我不想相信有人能第一眼就看懂这个定理在说什么。</p>
@@ -1663,7 +1658,7 @@ M\models R(t_1(\bar a),\dots,t_k(\bar a))
 </ol>
 <p>故结论对每个 $\Lang$-formula 成立，即得 $M\preceq N$。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.49</div>
+<div class="math-env is-thm" id="env-3-4-4"><div class="math-env-head">命题 3.4.4</div>
 <p>假设 $M,N$ 为 $\Lang$-structure 且 $M\preceq N$，则：</p>
 <ol>
 <li>
@@ -1677,11 +1672,11 @@ $\forall$ 常量符号 $c$，$c^M=c^N$。
 </li>
 </ol>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.50</div>
+<div class="math-env is-thm" id="env-3-4-5"><div class="math-env-head">命题 3.4.5</div>
 <p>若 $M=(\mathbb{N},\le)$ 且 $N\preceq M$，则 $N=M$。若 $M=(\mathbb{Q},\le)$，$N=(\mathbb{R},\le)$，则 $M\preceq N$。</p>
 </div>
 <p>当然比起向上的扩张，我更想找到一个初等子结构，或至少探寻其存在性。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.51</div>
+<div class="math-env is-thm" id="env-3-4-6"><div class="math-env-head">命题 3.4.6</div>
 <p>假设 $|\Lang|\le\aleph_0$，$|M|=\kappa$，$\kappa&gt;\aleph_0$。则存在一个模型 $N$ s.t.</p>
 <ol>
 <li>
@@ -1713,7 +1708,7 @@ $|N|=\aleph_0$。
 <p>我们声称（claim）$N\preceq M$。应用 Tarski–Vaught test：令 $\varphi(x,y_1,\dots,y_n)$ 为任意 $\Lang$-formula，$a_1,\dots,a_n\in N$，$d\in M$。若 $M\models\varphi(d,a_1,\dots,a_n)$，则 $M\models\exists x\,\varphi(x,a_1,\dots,a_n)$，故 $(a_1,\dots,a_n)$ 在 $f_\varphi$ 定义域内。因存在某个 $k$ 使 $a_1,\dots,a_n\in F^k(B)$，故 $f_\varphi(a_1,\dots,a_n)\in F^{k+1}(B)\subseteq N$，且 $M\models\varphi(f_\varphi(a_1,\dots,a_n),a_1,\dots,a_n)$。</p>
 <p>最后取 $|B|\le\aleph_0$（且 $B$ 为可数无穷集合），因 $|\Lang|\le\aleph_0$，则 $|F(B)|\le\aleph_0$，从而 $|F^\omega(B)|\le\aleph_0$，故 $|N|=\aleph_0$。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.52<span class="env-title">（Löwenheim–Skolem 定理）</span></div>
+<div class="math-env is-thm" id="env-3-4-7"><div class="math-env-head">定理 3.4.7<span class="env-title">（Löwenheim–Skolem 定理）</span></div>
 <p>令 $\Lang$ 为一个语言，$M$ 为一个 $\Lang$-structure。假设 $|\Lang|=\kappa$，$|M|=\lambda$，其中 $\kappa,\lambda$ 为无穷基数。</p>
 <ol>
 <li>
@@ -1743,11 +1738,10 @@ $|N|=\aleph_0$。
   即可（由紧致性得到模型 $N'$，满足 $M\preceq N'$ 且 $|N'|\ge\mu$；若 $|N'|&gt;\mu$，再由 (2) 对 $A_0=M$（扩充到基数 $\mu$）向下裁剪出基数为 $\mu$ 的初等子结构 $N$）。$\square$</p>
 <span class="qed">□</span></div>
 <h4 class="math-subsec" id="sub-3-4-2"><span class="sec-num">3.4.2</span>公理化、完备理论与范畴</h4>
-<p> </p>
 <p>我不太懂范畴论，也不知道这个范畴是不是那么范畴。</p>
 <p>我们想用一个结构中的理论来理解一个理论。当然 $\operatorname{Th}_\Lang(M)=\{\varphi:\varphi\text{ 为 }\Lang\text{-sentence},\;M\models\varphi\}$ 是 $M$ 在 $\Lang$ 中的理论，可以完全描述 $M$，但这样太多了（就像我们定义加法不会列举加法表）。</p>
 <p>首先，我们承认语义与语法的等价性。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.53</div>
+<div class="math-env is-thm" id="env-3-4-8"><div class="math-env-head">命题 3.4.8</div>
 <p>令 $T$ 为一个一致的 $\Lang$-theory，$T_0\subseteq T$。下列的说法等价（TFAE）：</p>
 <ol>
 <li>
@@ -1758,7 +1752,7 @@ $|N|=\aleph_0$。
 </li>
 </ol>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.54</div>
+<div class="math-env is-def" id="env-3-4-9"><div class="math-env-head">定义 3.4.9</div>
 <p>令 $T$ 为一个一致的 $\Lang$-theory。我们称 $T_0\subseteq T$ 是 $T$ 的一个<strong>公理化</strong>，若下列两者中的一个成立：</p>
 <ol>
 <li>
@@ -1769,14 +1763,14 @@ $\forall$ $\Lang$-structure $M$，$M\models T_0$ 表明 $M\models T$。
 </li>
 </ol>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.55</div>
+<div class="math-env is-def" id="env-3-4-10"><div class="math-env-head">定义 3.4.10</div>
 <p>令 $T$ 是一致的 $\Lang$-theory。我们称 $T$ 是<strong>完备的</strong>，若对 $\forall$ $\Lang$-sentence $\varphi$，
   \[
     T\vdash\varphi \quad\text{或}\quad T\vdash\neg\varphi.
   \]
   记 $\operatorname{ded}(T)=\{\varphi:\varphi\text{ 为 }\Lang\text{-sentence},\;T\vdash\varphi\}$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.56</div>
+<div class="math-env is-thm" id="env-3-4-11"><div class="math-env-head">命题 3.4.11</div>
 <p>令 $T$ 为一致的 $\Lang$-theory。则 $T$ 完备 iff 有一个 $\Lang$-structure $M$ s.t.
   \[
     \operatorname{ded}(T)=\operatorname{Th}_\Lang(M).
@@ -1788,10 +1782,10 @@ $\forall$ $\Lang$-structure $M$，$M\models T_0$ 表明 $M\models T$。
 <span class="qed">□</span></div>
 <p>这是 $\operatorname{ded}$，我认为是 <em>deduction</em> 的缩写。</p>
 <p>我们的问题聚焦在找到一个公理化上，我们先考虑一个语义上的方法。在讨论中，我们假定 $|\Lang|\le\aleph_0$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.57</div>
+<div class="math-env is-def" id="env-3-4-12"><div class="math-env-head">定义 3.4.12</div>
 <p>令 $T$ 为一个 theory，$\kappa$ 为无穷基数，则称 $T$ 是<strong>$\kappa$-范畴的</strong>（$\kappa$-categorical），若 $T$ 在同构意义下恰有一个大小为 $\kappa$ 的模型。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.58<span class="env-title">（Morley）</span></div>
+<div class="math-env is-thm" id="env-3-4-13"><div class="math-env-head">定理 3.4.13<span class="env-title">（Morley）</span></div>
 <p>令 $T$ 是一个可数语言中的完备理论，令 $\kappa$ 为不可数基数，则 $T$ 是 $\kappa$-范畴的 iff 它是 $\aleph_1$-范畴的。</p>
 </div>
 <p>这个定理现有的知识无法得到证明，至少我现在的知识无法证明。当然它已经被证明了，不然就会被称为一个猜想。</p>
@@ -1806,7 +1800,7 @@ $E$ 是等价关系；
 </li>
 </ol>
 <p>则 $T$ 是 $\aleph_0$-范畴的，却不是 $\aleph_1$-范畴的。（考虑等价类的大小！）</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.59</div>
+<div class="math-env is-def" id="env-3-4-14"><div class="math-env-head">定义 3.4.14</div>
 <p>令 $T$ 为一致理论，用 $I(T,\kappa)$ 表示 $T$ 大小为 $\kappa$ 的同构意义下模型个数。</p>
 </div>
 <p><strong>例</strong>&emsp; 考虑 $\mathbb{Q}$ 与语言 $\Lang=\{+,0,(\lambda_q)_{q\in\mathbb{Q}}\}$，则 $T_{\mathrm{vector}}$ 包含以下公理：</p>
@@ -1839,16 +1833,15 @@ $\lambda_a(\lambda_b(x))=\lambda_{ab}(x)$（也就是说 $\lambda$ 是数乘算�
     1, &amp; \kappa&gt;\aleph_0.
   \end{cases}
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.60<span class="env-title">（{Ł}o\'s–Vaught 测试）</span></div>
+<div class="math-env is-thm" id="env-3-4-15"><div class="math-env-head">定理 3.4.15<span class="env-title">（{Ł}o\'s–Vaught 测试）</span></div>
 <p>假设 $|\Lang|\le\aleph_0$，$T$ 为一致的 $\Lang$-theory，且没有有限模型。则若对某个无穷基数 $\kappa$（$\kappa\ge\aleph_0$），$T$ 是 $\kappa$-范畴的，则 $T$ 完备。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>不然，$\exists\,\varphi$ 使 $T\cup\{\varphi\}$ 与 $T\cup\{\neg\varphi\}$ 均一致。则有 $N_1\models T\cup\{\varphi\}$，$N_2\models T\cup\{\neg\varphi\}$。因 $T$ 无有限模型，故 $|N_1|,|N_2|\ge\aleph_0$。由 Löwenheim–Skolem 定理，存在 $N_1'\models T\cup\{\varphi\}$ 与 $N_2'\models T\cup\{\neg\varphi\}$ 满足 $|N_1'|=|N_2'|=\kappa$。由 $\kappa$-范畴性，$N_1'$ 与 $N_2'$ 同构，故 $N_1'\equiv N_2'$，矛盾！$\square$</p>
 <span class="qed">□</span></div>
 <h4 class="math-subsec" id="sub-3-4-3"><span class="sec-num">3.4.3</span>可计算可枚举理论</h4>
-<p> </p>
 <p>（这里“可计算”是副词，“可枚举”是形容词。）</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.61</div>
+<div class="math-env is-def" id="env-3-4-16"><div class="math-env-head">定义 3.4.16</div>
 <p>对一个固定的有限语言 $\Lang$ 与一个对 sentence 的有效编码 $\varphi\mapsto\ulcorner\varphi\urcorner$，一个句子的集合 $T$ 是<strong>可计算可枚举的</strong>（c.e.），若有一个 Turing machine $A$ s.t.
   \[
     A(\ulcorner\varphi\urcorner)\text{ accepts}\iff\varphi\in T.
@@ -1856,7 +1849,7 @@ $\lambda_a(\lambda_b(x))=\lambda_{ab}(x)$（也就是说 $\lambda$ 是数乘算�
 </div>
 <p>（我们老师在讲完 Turing Machine 后说之后再也不会提到了，很明显他撒了个小谎。）</p>
 <p>如果 $T$ 是 c.e.，我们可以列举每个 $T$ 中的 sentence。（想想怎么办？）</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.62</div>
+<div class="math-env is-thm" id="env-3-4-17"><div class="math-env-head">命题 3.4.17</div>
 <p>假设 $T$ 是 c.e.，则 $\operatorname{ded}(T)$ 是 c.e.。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1913,19 +1906,18 @@ $\forall x\,(x\neq 0\to\exists y\,(S(y)=x))$。
 </li>
 </ol>
 <p>则 $T_S$ 不是 $\aleph_0$-范畴的：显然 $\mathbb{N}=\{0,1,2,\dots\}$ 是一个模型，但考虑 $\mathbb{Z}=\{\dots,-2,-1,0',1',\dots\}$，则 $\mathbb{N}\sqcup\mathbb{Z}$ 也是一个模型，且 $\mathbb{N}$ 与 $\mathbb{N}\sqcup\mathbb{Z}$ 不同构。但对更大的基数 $\kappa$，$T_S$ 是 $\kappa$-范畴的。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.63</div>
+<div class="math-env is-def" id="env-3-4-18"><div class="math-env-head">定义 3.4.18</div>
 <p>在一个 $M\models T_S$ 中，一个<strong>$\mathbb{Z}$-链</strong>是一个与 $0$-链不相交的后继链，即一个 $M$ 的极大子集 $Z$，与 $0$-链不交，且 $\forall a,b\in Z,\;\exists n\in\mathbb{N}$ 使 $S^n(a)=b$ 或 $S^n(b)=a$。这条链与 $(\mathbb{Z};n\mapsto n+1)$ 同构。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.64</div>
+<div class="math-env is-thm" id="env-3-4-19"><div class="math-env-head">命题 3.4.19</div>
 <p>$T_S$ 是 $\aleph_1$-范畴的。</p>
 </div>
 <p><em>提示</em>：考虑 $\mathbb{Z}$-链的数量（有 $\aleph_1$ 个）。</p>
 <h4 class="math-subsec" id="sub-3-4-4"><span class="sec-num">3.4.4</span>Gödel 不完备定理</h4>
-<p> </p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.65<span class="env-title">（Gödel 第一不完备定理）</span></div>
+<div class="math-env is-thm" id="env-3-4-20"><div class="math-env-head">定理 3.4.20<span class="env-title">（Gödel 第一不完备定理）</span></div>
 <p>令 $T$ 为一个一致、可计算可枚举的理论，蕴含 Peano 公理，则 $T$ 不完备。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.66<span class="env-title">（Gödel 第二不完备定理）</span></div>
+<div class="math-env is-thm" id="env-3-4-21"><div class="math-env-head">定理 3.4.21<span class="env-title">（Gödel 第二不完备定理）</span></div>
 <p>令 $T$ 是一个一致、可计算可枚举的 Peano 公理的公理扩张，则 $T$ 无法证明其一致性。</p>
 </div>
 <p>这里，一个算术上形容一致性的句子为
@@ -1939,7 +1931,7 @@ $\forall x\,(x\neq 0\to\exists y\,(S(y)=x))$。
 真算术是 $\mathrm{TA} = \operatorname{Th}(\mathbb{N}; 0, S, +, \times, &lt;)$。</p>
 <p>我们在初学数学分析时一定学习过 Peano 公理（高等数学会不会讲这个我还真不知道），但其实这么强大的公理系统大部分时候都不是必要的。</p>
 <h3 class="math-sec" id="sec-4-1"><span class="sec-num">4.1</span>算术与递归函数</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 4.1<span class="env-title">（Robinson's $Q$）</span></div>
+<div class="math-env is-def" id="env-4-1-1"><div class="math-env-head">定义 4.1.1<span class="env-title">（Robinson's $Q$）</span></div>
 <p>Robinson's $Q$ 为以下 $\Lang_A$-sentences（即下列公式的全称闭包）构成的理论：
   $$\begin{aligned}
 &amp;S(x) = S(y) \to x = y, &amp;&amp; S(x) \neq 0, \\
@@ -1955,7 +1947,7 @@ $\forall x\,(x\neq 0\to\exists y\,(S(y)=x))$。
 则（作为演绎闭包）有 $Q \subseteq \mathrm{PA} \subseteq \mathrm{TA}$，且 $\mathrm{PA}$ 的公理集是可计算可枚举的。</p>
 <p>当然，$Q$ 是很弱的一个算术，它甚至不能证明 $x \neq S(x)$，或者任何一般的性质；它甚至不能证明 $0 + x = x$（本质上是因为缺乏归纳法，无法排除非标准元素，也因此无法证明加法交换律）。
 但是，$Q$ 确实可以证明所有具体的算术事实，因此 $Q$ 可以表示所有的原始递归函数（乃至所有全递归函数）。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.2<span class="env-title">（可表示性）</span></div>
+<div class="math-env is-def" id="env-4-1-2"><div class="math-env-head">定义 4.1.2<span class="env-title">（可表示性）</span></div>
 <p>令 $T$ 为包含 $\Lang_A$ 的理论。一个全函数 $f : \mathbb{N}^k \to \mathbb{N}$ 在 $T$ 中由 $\Lang_A$-formula $\psi(\vec{x}, y)$ <strong>表示</strong>，若对所有 $(n_1, \dots, n_k) \in \mathbb{N}^k$ 与 $m \in \mathbb{N}$，当 $f(n_1, \dots, n_k) = m$ 时，有
   \[
     T \vdash \psi(\overline{n}_1, \dots, \overline{n}_k, \overline{m})
@@ -1969,7 +1961,7 @@ R(n_1, \dots, n_k) &amp;\implies T \vdash \varphi(\overline{n}_1, \dots, \overli
     \neg R(n_1, \dots, n_k) &amp;\implies T \vdash \neg\varphi(\overline{n}_1, \dots, \overline{n}_k).
 \end{aligned}$$</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.3</div>
+<div class="math-env is-thm" id="env-4-1-3"><div class="math-env-head">命题 4.1.3</div>
 <p>设语言 $\Lang$ 可计算枚举（且含有数码 $\overline{n}$）。一个一致的 $\Lang$-theory $T$ 如果能表示所有 $\mathbb{N}$ 的可计算子集，那么 $T$ 是不可判定的（undecidable）。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1991,10 +1983,9 @@ R(n_1, \dots, n_k) &amp;\implies T \vdash \varphi(\overline{n}_1, \dots, \overli
 <p>因此，如果 $Q$ 可以表示所有可计算（递归）集合/函数，则 $Q$ 的一切一致的扩张都不可判定。
 特殊地，这样的扩张不可能同时可计算可枚举又完备（因为任何可计算可枚举且完备的理论必可判定）。</p>
 <h4 class="math-subsec" id="sub-4-1-1"><span class="sec-num">4.1.1</span>原始递归函数</h4>
-<p> </p>
 <p>我们的手头在 $\Lang_A$ 中只有 $0, S, +, \times$ 等基本符号；当然投影函数 $P_i^n(x_0, \dots, x_{n-1}) = x_i$ 和零函数 $\mathrm{zero}(x) = 0$ 在一阶逻辑中也是无需 $Q$ 即可直接写出的。
 对于原始递归函数，我们有如下递归定义（当然应该这样）。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.4<span class="env-title">（原始递归）</span></div>
+<div class="math-env is-def" id="env-4-1-4"><div class="math-env-head">定义 4.1.4<span class="env-title">（原始递归）</span></div>
 <p>假设 $f$ 是 $k$ 元函数，$g$ 是 $k+2$ 元函数，则一个 $k+1$ 元函数 $h$ 称为由 $f$ 和 $g$ 通过<strong>原始递归</strong>得到，若
   $$\begin{aligned}
 h(x_0, \dots, x_{k-1}, 0) &amp;= f(x_0, \dots, x_{k-1}), \\
@@ -2002,14 +1993,14 @@ h(x_0, \dots, x_{k-1}, 0) &amp;= f(x_0, \dots, x_{k-1}), \\
 \end{aligned}$$
   （当 $k = 0$ 时，约定 $h(0) = c$ 为常数，$h(y+1) = g(y, h(y))$。）</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 4.5<span class="env-title">（复合）</span></div>
+<div class="math-env is-def" id="env-4-1-5"><div class="math-env-head">定义 4.1.5<span class="env-title">（复合）</span></div>
 <p>假设 $f$ 是 $k$ 元函数，$g_0, \dots, g_{k-1}$ 是 $k$ 个 $n$ 元函数，则 $h$ 称为 $f$ 与 $g_0, \dots, g_{k-1}$ 的<strong>复合</strong>，若 $h$ 为 $n$ 元函数且
   \[
     h(x_0, \dots, x_{n-1}) = f\bigl(g_0(x_0, \dots, x_{n-1}), \dots, g_{k-1}(x_0, \dots, x_{n-1})\bigr).
   \]</p>
 </div>
 <p>当然，$P_i^n(x_0, \dots, x_{n-1}) = x_i$ 与 $\mathrm{zero}(x) = 0$ 在 $Q$ 中也是可表示的。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.6<span class="env-title">（原始递归函数）</span></div>
+<div class="math-env is-def" id="env-4-1-6"><div class="math-env-head">定义 4.1.6<span class="env-title">（原始递归函数）</span></div>
 <p><strong>原始递归函数</strong>的集合是形如 $\mathbb{N}^n \to \mathbb{N}$ 的函数集合中的<strong>最小</strong>集合，满足以下条件：</p>
 <ol>
 <li>
@@ -2034,7 +2025,7 @@ $$\begin{aligned}
 x + 0 &amp;= x, &amp; x + (y+1) &amp;= \mathrm{succ}(x + y), \\
   x \times 0 &amp;= 0, &amp; x \times (y+1) &amp;= (x \times y) + x.
 \end{aligned}$$</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.7</div>
+<div class="math-env is-thm" id="env-4-1-7"><div class="math-env-head">命题 4.1.7</div>
 <p>每个原始递归函数都是全函数且可计算。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2063,7 +2054,7 @@ $|x - y| = (x \mathbin{\dot{-}} y) + (y \mathbin{\dot{-}} x)$；
 $\max(x, y)$ 与 $\min(x, y)$。
 </li>
 </ul>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.8</div>
+<div class="math-env is-thm" id="env-4-1-8"><div class="math-env-head">命题 4.1.8</div>
 <p>对原始递归函数 $f(\vec{x}, z)$，有限和与有限积
   \[
     g(\vec{x}, y) = \sum_{z=0}^{y} f(\vec{x}, z), \qquad
@@ -2072,18 +2063,17 @@ $\max(x, y)$ 与 $\min(x, y)$。
   都是原始递归的。（对严格上界 $\sum_{z&lt;y}$、$\prod_{z&lt;y}$ 同理，约定空和为 $0$、空积为 $1$。）</p>
 </div>
 <h4 class="math-subsec" id="sub-4-1-2"><span class="sec-num">4.1.2</span>原始递归关系</h4>
-<p> </p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.9</div>
+<div class="math-env is-def" id="env-4-1-9"><div class="math-env-head">定义 4.1.9</div>
 <p>一个关系 $R \subseteq \mathbb{N}^k$ 称为<strong>原始递归的</strong>，若其特征函数 $\chi_R$ 原始递归，即
   \[
     \chi_R(\vec{x}) = \begin{cases} 1, &amp; R(\vec{x}), \\ 0, &amp; \neg R(\vec{x}). \end{cases}
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.10</div>
+<div class="math-env is-thm" id="env-4-1-10"><div class="math-env-head">命题 4.1.10</div>
 <p>若 $P, Q$ 为（同元）原始递归关系，则 $P \wedge Q$、$P \vee Q$、$\neg P$、$P \to Q$ 也原始递归。
   若 $R(\vec{x}, z)$ 为原始递归关系，则 $(\forall z &lt; y)\,R(\vec{x}, z)$ 与 $(\exists z &lt; y)\,R(\vec{x}, z)$ 也原始递归，二者均称之为<strong>有界量词</strong>（bounded quantification）。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.11<span class="env-title">（分段定义）</span></div>
+<div class="math-env is-thm" id="env-4-1-11"><div class="math-env-head">命题 4.1.11<span class="env-title">（分段定义）</span></div>
 <p>对原始递归函数 $g_0(\vec{x}), \dots, g_m(\vec{x})$ 与<strong>两两互斥</strong>的原始递归关系 $R_0(\vec{x}), \dots, R_{m-1}(\vec{x})$，如下定义的 $f$ 原始递归：
   \[
     f(\vec{x}) = \begin{cases}
@@ -2095,7 +2085,7 @@ $\max(x, y)$ 与 $\min(x, y)$。
   \]
   （注：若不要求互斥而约定“取首个成立的条件”，可将 $R_i$ 替换为 $R_i \wedge \bigwedge_{j&lt;i} \neg R_j$，结论不变。）</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.12<span class="env-title">（有界极小化）</span></div>
+<div class="math-env is-thm" id="env-4-1-12"><div class="math-env-head">命题 4.1.12<span class="env-title">（有界极小化）</span></div>
 <p>若 $R(\vec{x}, z)$ 是原始递归<strong>关系</strong>，则
   \[
     m_R(\vec{x}, y) = \begin{cases}
@@ -2107,14 +2097,14 @@ $\max(x, y)$ 与 $\min(x, y)$。
 </div>
 <p>很快我们会发现有界极小化其实是个有界的 $\mu$ 算子。
 通过有界极小化，我们可以判断整除性与素数性质，进一步地，可以原始递归地列举素数 $p_0, p_1, \dots$（$p_0 = 2, p_1 = 3, \dots$）。再通过算术基本定理，我们就可以编码有限序列。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.13<span class="env-title">（有限序列编码）</span></div>
+<div class="math-env is-def" id="env-4-1-13"><div class="math-env-head">定义 4.1.13<span class="env-title">（有限序列编码）</span></div>
 <p>我们以如下规则编码有限序列：
   \[
     \langle a_0, a_1, \dots, a_{k-1} \rangle = \prod_{i&lt;k} p_i^{a_i + 1}, \qquad \langle\,\rangle = 1.
   \]
   这里的幂次用 $a_i + 1$，是因为我们想保证比如 $\langle 1, 2 \rangle$ 与 $\langle 1, 2, 0, 0 \rangle$ 不同。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.14</div>
+<div class="math-env is-thm" id="env-4-1-14"><div class="math-env-head">命题 4.1.14</div>
 <p>下列关系与函数也原始递归（对非法输入，如 $s$ 不是合法序列编码或下标越界，可统一约定输出 $0$）：</p>
 <ol>
 <li>
@@ -2138,7 +2128,6 @@ $\mathrm{subseq}(s, i, n)$：从第 $i$ 个元素起的长度为 $n$ 的子序�
 </ol>
 </div>
 <h4 class="math-subsec" id="sub-4-1-3"><span class="sec-num">4.1.3</span>部分递归与无界最小化</h4>
-<p> </p>
 <p>所有原始递归函数都是可计算的全函数，反之则不然。</p>
 <p><strong>例（Ackermann function）</strong>&emsp; 考虑如下定义的函数：
 $$\begin{aligned}
@@ -2153,14 +2142,14 @@ A(0, n) &amp;= n + 1, \\
 \]
 对足够大的 $n$ 成立。于是 $A$ 不是原始递归的（否则 $g(n) = A(n, n)$ 亦原始递归，存在 $m$ 使充分大的 $n$ 有 $A(n, n) &lt; A(m, n)$，与 $n &gt; m$ 时 $A$ 对第一变量单调递增矛盾）。</p>
 <p>对于原始递归函数，我们无法用它穷尽所有的可计算函数。于是我们想要找到一个无界迭代的方法。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.15<span class="env-title">（无界最小化）</span></div>
+<div class="math-env is-def" id="env-4-1-15"><div class="math-env-head">定义 4.1.15<span class="env-title">（无界最小化）</span></div>
 <p>对全函数 $g(\vec{x}, t)$ 满足 $\forall\vec{x}\,\exists t\,(g(\vec{x}, t) = 0)$，定义其常规最小化算子为
   \[
     f(\vec{x}) = \mu t\,[g(\vec{x}, t) = 0] = \min\{t \in \mathbb{N} : g(\vec{x}, t) = 0\},
   \]
   此称为<strong>无界最小化</strong>。对于一般的<strong>偏函数</strong> $g(\vec{x}, t)$，约定 $\mu t\,[g(\vec{x}, t) = 0]$ 等于最小的 $t \in \mathbb{N}$ 使得 $g(\vec{x}, t) = 0$ <em>且对所有 $s &lt; t$，$g(\vec{x}, s)$ 均有定义且 $\neq 0$</em>；若不存在这样的 $t$，则无定义。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 4.16<span class="env-title">（偏递归函数）</span></div>
+<div class="math-env is-def" id="env-4-1-16"><div class="math-env-head">定义 4.1.16<span class="env-title">（偏递归函数）</span></div>
 <p><strong>偏递归函数</strong>是最小的偏函数集合，使得：</p>
 <ol>
 <li>
@@ -2172,7 +2161,7 @@ A(0, n) &amp;= n + 1, \\
 </ol>
 <p>（若一个偏递归函数恰好是全函数，则称其为<strong>全递归函数</strong>，或简称递归函数。）</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.17</div>
+<div class="math-env is-thm" id="env-4-1-17"><div class="math-env-head">定理 4.1.17</div>
 <p>一个全函数是 Turing 可计算的 iff 其全递归；一个偏函数是 Turing 可计算的 iff 其为偏递归函数。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2184,7 +2173,7 @@ A(0, n) &amp;= n + 1, \\
 <p>证明比我说的当然要复杂，但理论是这个理，剩下都是 mechanical work。</p>
 <span class="qed">□</span></div>
 <p>下面一个定理是之前结论的直接推论。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.18<span class="env-title">（Kleene 一般形式定理）</span></div>
+<div class="math-env is-thm" id="env-4-1-18"><div class="math-env-head">定理 4.1.18<span class="env-title">（Kleene 一般形式定理）</span></div>
 <p>存在一个<strong>原始递归</strong>关系 $T(e, x, s)$ 与<strong>原始递归</strong>函数 $U(s)$，具有下列性质：若 $f$ 是一元偏递归函数，则对某个 $e \in \mathbb{N}$，
   \[
     f(x) \simeq U\bigl(\mu s\,[T(e, x, s)]\bigr)
@@ -2193,7 +2182,6 @@ A(0, n) &amp;= n + 1, \\
 </div>
 <p>这告诉我们 $Q$ 确实可以表示所有递归函数（结合 $Q$ 能表示原始递归函数与 $\mu$ 算子的事实），这也呼应了我们最初的表述。</p>
 <h3 class="math-sec" id="sec-4-2"><span class="sec-num">4.2</span>语法的算术化</h3>
-<p> </p>
 <p>我们考虑对符号的编号（Gödel 编号）：</p>
 <ul>
 <li>
@@ -2256,7 +2244,7 @@ $$\begin{aligned}
 \]
 当然，这不代表我们可以确定是否有一个证明。</p>
 <p>考虑 $M_0, M_1, \dots$ 作为对图灵机的一个有效列举。令 $H(e, n, s)$ 表示 $s$ 编码了一个 $M_e$ 在输入 $n$ 上的停机计算过程，则 $H$ 是原始递归的。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.19</div>
+<div class="math-env is-thm" id="env-4-2-1"><div class="math-env-head">定理 4.2.1</div>
 <p>不存在一个算法 s.t.\ 给定一个算术语句 $\varphi$，决定是否 $Q \vdash \varphi$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2278,7 +2266,7 @@ $$\begin{aligned}
   \overline{c}_\varphi = \mathrm{Succ}^{2^{42}}(0) = \underbrace{S(S(\cdots(0)\cdots))}_{2^{42}\text{ 个}}.
 \]
 这是为了让 $\overline{c}_\varphi$ 在参与到逻辑语句中时不出现语法错误。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 4.20<span class="env-title">（对角化引理）</span></div>
+<div class="math-env is-thm" id="env-4-3-1"><div class="math-env-head">引理 4.3.1<span class="env-title">（对角化引理）</span></div>
 <p>对每个算术公式 $\varphi(x)$（其中 $x$ 是唯一的自由变量），有一个 sentence $G$ s.t.
   \[
     Q \vdash G \leftrightarrow \varphi(\overline{c}_G).
@@ -2310,7 +2298,7 @@ $$\begin{aligned}
 \end{array}
 \]
 那么 $d$ 就是取对角元素，$\beta(x)$ 表示：对角线上第 $x$ 个格子满足条件 $\varphi$。那么 $G$ 就是在对角线上的第 $b$ 格上，而其意指为：对角线上第 $b$ 格元素满足 $\varphi$，也就是 $\overline{c}_G$ 满足 $\varphi$。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.21<span class="env-title">（Tarski）</span></div>
+<div class="math-env is-thm" id="env-4-3-2"><div class="math-env-head">定理 4.3.2<span class="env-title">（Tarski）</span></div>
 <p>没有一个算术公式 $\mathrm{Tr}(x)$ s.t.\ 对 $\forall$ 算术语句 $\sigma$，
   \[
     \mathbb{N} \models \mathrm{Tr}(\overline{c}_\sigma) \iff \mathbb{N} \models \sigma.
@@ -2325,7 +2313,6 @@ $$\begin{aligned}
 <span class="qed">□</span></div>
 <p>这说明，不存在一个公式来判别所有的 sentence。</p>
 <h4 class="math-subsec" id="sub-4-3-1"><span class="sec-num">4.3.1</span>Gödel 第一不完备定理</h4>
-<p> </p>
 <p>考虑 $T$ 为 $Q$ 的一个可列（c.e.，且可由原始递归方式公理化）扩张。令 $\mathrm{Prf}_T(p, y)$ 为之前提到的证明关系（在 $Q$ 中的表示公式），
 \[
   \mathrm{Pr}_T(y) := \exists p\,\mathrm{Prf}_T(p, y).
@@ -2334,13 +2321,13 @@ $$\begin{aligned}
 \[
   Q \vdash G_T \leftrightarrow \neg\mathrm{Pr}_T(\overline{c}_{G_T}).
 \]</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.22</div>
+<div class="math-env is-def" id="env-4-3-3"><div class="math-env-head">定义 4.3.3</div>
 <p>$T$ 是<strong>$\omega$-一致的</strong>，若对 $\forall$ 公式 $A(x)$，
   \[
     \bigl(T \vdash \neg A(\overline{n})\text{ 对 }\forall n \in \mathbb{N}\bigr) \implies T \not\vdash \exists x\,A(x).
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.23<span class="env-title">（Gödel）</span></div>
+<div class="math-env is-thm" id="env-4-3-4"><div class="math-env-head">定理 4.3.4<span class="env-title">（Gödel）</span></div>
 <p>若 $T$ 一致，则 $T \not\vdash G_T$；若 $T$ $\omega$-一致，则 $T$ 不证明 $G_T$ 和 $\neg G_T$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2364,7 +2351,7 @@ Q \vdash R_T &amp;\leftrightarrow \neg\mathrm{RPr}_T(\overline{c}_{R_T}) \\
   &amp;\leftrightarrow \forall p\,\bigl(\neg P(p) \vee \exists q &lt; p\,F(q)\bigr) \\
   &amp;\leftrightarrow \forall p\,\bigl(P(p) \to \exists q &lt; p\,F(q)\bigr).
 \end{aligned}$$</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.24<span class="env-title">（Rosser）</span></div>
+<div class="math-env is-thm" id="env-4-3-5"><div class="math-env-head">定理 4.3.5<span class="env-title">（Rosser）</span></div>
 <p>若 $T$ 一致，则 $T \not\vdash R_T$ 且 $T \not\vdash \neg R_T$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2373,14 +2360,13 @@ Q \vdash R_T &amp;\leftrightarrow \neg\mathrm{RPr}_T(\overline{c}_{R_T}) \\
 <p>若 $T \vdash \neg R_T$，设 $n$ 编码 $\neg R_T$ 的证明，则 $Q \vdash F(\overline{n})$。又由 $T$ 一致，$T \not\vdash R_T$，故对 $\forall k \le n$ 有 $Q \vdash \neg P(\overline{k})$。从而在 $Q$ 中对满足 $P(p)$ 的任意 $p$ 必有 $\overline{n} &lt; p$，且 $\overline{n}$ 见证了 $\exists q &lt; p\,F(q)$，于是 $Q \vdash R_T$，又一个矛盾！$\square$</p>
 <span class="qed">□</span></div>
 <h4 class="math-subsec" id="sub-4-3-2"><span class="sec-num">4.3.2</span>模型与第二不完备定理、Löb 定理</h4>
-<p> </p>
 <p><strong>例</strong>&emsp; 考虑 $Q + \neg G_Q$（$G_Q$ 为 $Q$ 的 Gödel 语句）。则显然 $Q + \neg G_Q$ 一致，故有一个模型 $M$。则
 \[
   M \models \neg G_Q \implies M \models \mathrm{Prf}_Q(a, \overline{c}_{G_Q})\text{ 对某些 }a \in M\text{ 成立。}
 \]
 但对 $\forall n \in \mathbb{N}$，$n$ 无法验证（编码）$Q$ 对 $G_Q$ 的证明，故 $a \neq \overline{n}^M$ 对 $\forall n \in \mathbb{N}$ 成立。这也表示，$Q + \neg G_Q$ 是 $\omega$-不一致的。</p>
 <p>现在我们考虑更强大的 Peano 算术，终于我们不用处理一致与 $\omega$-一致有什么区别了。为了简写，我们记 $\square A := \mathrm{Pr}_{\mathrm{PA}}(\overline{c}_A)$。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.25<span class="env-title">（Hilbert–Bernays–Löb 可证性条件）</span></div>
+<div class="math-env is-thm" id="env-4-3-6"><div class="math-env-head">命题 4.3.6<span class="env-title">（Hilbert–Bernays–Löb 可证性条件）</span></div>
 <p>对 sentence $A, B$：</p>
 <ol>
 <li><strong>\normalfont(P1)</strong> 
@@ -2394,7 +2380,7 @@ $\mathrm{PA} \vdash \square A \to \square\square A$。
 </li>
 </ol>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.26<span class="env-title">（Gödel 第二不完备定理）</span></div>
+<div class="math-env is-thm" id="env-4-3-7"><div class="math-env-head">定理 4.3.7<span class="env-title">（Gödel 第二不完备定理）</span></div>
 <p>用 $\bot := (0 = 1)$，$\operatorname{Con}(\mathrm{PA}) := \neg\square\bot$。若 $\mathrm{PA}$ 一致，则 $\mathrm{PA} \not\vdash \operatorname{Con}(\mathrm{PA})$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2408,7 +2394,7 @@ $\mathrm{PA} \vdash \square A \to \square\square A$。
 <span class="qed">□</span></div>
 <p>当然，还有一个更响亮的表述：一个蕴含 Peano 公理的一致（且可计算可公理化）理论本身不能证明其一致性。</p>
 <p>令 $T$ 为 $\mathrm{PA}$ 的一个可计算可公理化的扩张，记 $\square A := \mathrm{Pr}_T(\overline{c}_A)$，s.t.\ (P1)–(P3) 在 $T$ 中满足。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.27<span class="env-title">（Löb）</span></div>
+<div class="math-env is-thm" id="env-4-3-8"><div class="math-env-head">定理 4.3.8<span class="env-title">（Löb）</span></div>
 <p>（这个读 <em>Lvbe</em>。）对每个算术语句 $A$，若 $T \vdash \square A \to A$，则 $T \vdash A$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2428,7 +2414,7 @@ $\mathrm{PA} \vdash \square A \to \square\square A$。
 <p>他的意思是：如果 $T$ 证明了“$A$ 可证则 $A$ 为真”，那么 $A$ 一定已经被证明了（当然在观念世界中）。这说明 $T$ 很谦虚：只有我证出来的，我才说“如果我能证明，那么就是对的”。如果人也可以这么谦虚就好了。</p>
 <h2 class="math-ch" id="ch-5"><span class="ch-num">CHAPTER 5</span>模型</h2>
 <h3 class="math-sec" id="sec-5-1"><span class="sec-num">5.1</span>超滤子</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 5.1</div>
+<div class="math-env is-def" id="env-5-1-1"><div class="math-env-head">定义 5.1.1</div>
 <p>令 $I$ 为一个指标集，$\mathcal{P}(I)$ 为 $I$ 的幂集。则一个 $I$ 上的<strong>滤子</strong>（filter）$\mathcal{F}$ 是 $\mathcal{P}(I)$ 的一个非空子集，满足：</p>
 <ol>
 <li>
@@ -2443,11 +2429,11 @@ $\emptyset \notin \mathcal{F}$；
 </ol>
 </div>
 <p>则显然，$I$ 与有限交均在一个滤子中。若仔细考虑其定义，会发现滤子是个挺形象的称呼：一个超滤子的作用就是取出比较“大”的那些集合。当然，我们可以发现 $\mathcal{F}$ 的大小一定有上界。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 5.2</div>
+<div class="math-env is-def" id="env-5-1-2"><div class="math-env-head">定义 5.1.2</div>
 <p>令 $I$ 为指标集，$\mathcal{F}$ 为 $I$ 上的一个滤子，则称 $\mathcal{F}$ 是一个 $I$ 上的<strong>超滤子</strong>（ultrafilter），若对 $\forall X \subseteq I$，要么 $X \in \mathcal{F}$，要么 $I \setminus X \in \mathcal{F}$。</p>
 </div>
 <p>不难发现，一个超滤子一定是极大的。当然，这两个定义是等价的。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 5.3</div>
+<div class="math-env is-thm" id="env-5-1-3"><div class="math-env-head">命题 5.1.3</div>
 <p>考虑 $\mathcal{F}$ 是 $I$ 上的一个滤子，假设有 $A \subseteq I$ s.t.\ $A \notin \mathcal{F}$ 且 $I \setminus A \notin \mathcal{F}$。令
   \[
     \mathcal{F}_A = \{B \cap A : B \in \mathcal{F}\}, \qquad
@@ -2480,7 +2466,7 @@ $\overline{\mathcal{F}}_A$ 是 $I$ 上一个滤子。
 <p>故 $\overline{\mathcal{F}}_A$ 是 $I$ 上的一个滤子。$\square$</p>
 <span class="qed">□</span></div>
 <p>这个命题给了我们一个不断扩张滤子的方法。（也告诉我们极大的滤子即超滤子。）</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.4</div>
+<div class="math-env is-thm" id="env-5-1-4"><div class="math-env-head">定理 5.1.4</div>
 <p>令 $I$ 是一个指标集，$\mathcal{F}$ 是 $I$ 上的一个滤子，则存在一个超滤子 $D$ s.t.\ $\mathcal{F} \subseteq D$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2502,24 +2488,24 @@ $\emptyset \notin H$（因对每个 $D \in C$ 有 $\emptyset \notin D$）；
 </ol>
 <p>故 $H \in \mathcal{G}$ 是链 $C$ 的上界。由 Zorn 引理，$\mathcal{G}$ 中有极大元 $K$，满足 $\mathcal{F} \subseteq K$；由之前的推导（命题 5.1.3），$K$ 为超滤子。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 5.5</div>
+<div class="math-env is-def" id="env-5-1-5"><div class="math-env-head">定义 5.1.5</div>
 <p>令 $I$ 为一个指标集，$D$ 为 $I$ 上的超滤子，则称 $D$ 为<strong>主超滤子</strong>（principal ultrafilter），若存在 $i \in I$ s.t.
   \[
     D = D_i := \{X \subseteq I : i \in X\};
   \]
   不然，称 $D$ 为<strong>非主的</strong>（non-principal）。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 5.6</div>
+<div class="math-env is-thm" id="env-5-1-6"><div class="math-env-head">命题 5.1.6</div>
 <p>对有限的 $I$，所有超滤子都是主超滤子。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 5.7</div>
+<div class="math-env is-thm" id="env-5-1-7"><div class="math-env-head">命题 5.1.7</div>
 <p>对无限的 $I$，存在一个非主的超滤子 $D$。进一步地，若 $D$ 是非主超滤子，则 $D$ 包含所有余有限子集，即
   \[
     \forall X \subseteq I \text{ s.t. } |I \setminus X| &lt; \aleph_0, \quad X \in D.
   \]</p>
 </div>
 <h3 class="math-sec" id="sec-5-2"><span class="sec-num">5.2</span>超积</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 5.8</div>
+<div class="math-env is-def" id="env-5-2-1"><div class="math-env-head">定义 5.2.1</div>
 <p>令 $I$ 为指标集，$(M_i)_{i \in I}$ 为一族 $\Lang$-structure。考虑 $\prod_{i \in I} M_i$，每个元素可由函数 $f : I \to \bigcup_{i \in I} M_i$（其中 $f(i) \in M_i$）表示。令 $D$ 为 $I$ 上的一个滤子，则 $\prod_{i \in I} M_i$ 上的关系 $\sim_D$ 定义为
   \[
     f \sim_D g \iff \{i \in I : f(i) = g(i)\} \in D.
@@ -2527,7 +2513,7 @@ $\emptyset \notin H$（因对每个 $D \in C$ 有 $\emptyset \notin D$）；
   则 $\sim_D$ 是一个等价关系。</p>
 </div>
 <p>之前我不太理解超滤子中有限交的条件，在超积中其面目便清晰了起来：有限交保证了 $\sim_D$ 是等价关系（传递性正是用到了交封闭）。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 5.9</div>
+<div class="math-env is-def" id="env-5-2-2"><div class="math-env-head">定义 5.2.2</div>
 <p>令 $I$ 为指标集，$(M_i)_{i \in I}$ 为一族 $\Lang$-structure，$D$ 为 $I$ 上的超滤子。记
   \[
     N = \prod_D M_i := \Bigl(\prod_{i \in I} M_i\Bigr) \Big/ {\sim_D},
@@ -2556,14 +2542,14 @@ $n$ 元函数符号 $G$：
 </div>
 <p>当然，其良定性就留给读者去验证了。（并不困难。）</p>
 <p>则 $\prod_D M_i$ 被称为一个<strong>超积</strong>（ultraproduct；注意这里 $D$ 是超滤子）。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.10<span class="env-title">（{Ł}o\'s's Thm）</span></div>
+<div class="math-env is-thm" id="env-5-2-3"><div class="math-env-head">定理 5.2.3<span class="env-title">（{Ł}o\'s's Thm）</span></div>
 <p>（这个读作 <em>wash</em>，可能是西欧的语言——其实是波兰语。）令 $I$ 为指标集，$D$ 为 $I$ 上超滤子，$(M_i)_{i \in I}$ 为一族 $\Lang$-structure，$f_1, \dots, f_n \in \prod_{i \in I} M_i$。则对任意 $\Lang$-formula $\varphi(x_1, \dots, x_n)$，
   \[
     \prod_D M_i \models \varphi([f_1]_D, \dots, [f_n]_D) \iff \{i \in I : M_i \models \varphi(f_1(i), \dots, f_n(i))\} \in D.
   \]</p>
 </div>
 <p>证明自行完成。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 5.11</div>
+<div class="math-env is-def" id="env-5-2-4"><div class="math-env-head">定义 5.2.4</div>
 <p>令 $I$ 为指标集，$M_i = M$ 对 $\forall i \in I$ 成立，$D$ 为 $I$ 上超滤子，则 $\prod_D M_i$（记作 $\prod_D M$ 或 $M^I / D$）称为一个<strong>超幂</strong>（ultrapower），且有一个自然映射
   \[
     \Delta : M \to \prod_D M, \qquad \Delta(a) := [(a, a, \dots)]_D.
@@ -2589,7 +2575,7 @@ $\prod_D M_i$ 没有最大元（因 $\{i \in I : M_i \models \forall x\,\exists 
 $\prod_D M_i$ 并不良序（所有非标准元素构成的集合没有最小元）。
 </li>
 </ol>
-<div class="math-env is-thm"><div class="math-env-head">引理 5.12</div>
+<div class="math-env is-thm" id="env-5-2-5"><div class="math-env-head">引理 5.2.5</div>
 <p>令 $T$ 为一个理论，$I$ 为 $T$ 中有限子集的集合。若对 $\forall i \in I$，$\exists M_i$ s.t.\ $M_i \models i$，则存在 $I$ 上的超滤子 $D$ s.t.
   \[
     \prod_D M_i \models T.
@@ -2597,9 +2583,8 @@ $\prod_D M_i$ 并不良序（所有非标准元素构成的集合没有最小元
 </div>
 <p>（这个引理可以直接证明紧致性定理！）</p>
 <h4 class="math-subsec" id="sub-5-2-1"><span class="sec-num">5.2.1</span>伪有限性</h4>
-<p> </p>
 <p>超积给出了一种把一族有限结构“取极限”得到无穷结构的方法，而这种无穷结构在一阶性质上依然处处表现得像有限结构——这正是<strong>伪有限性</strong>（pseudofiniteness）的核心思想。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 5.13<span class="env-title">（伪有限结构与伪有限理论）</span></div>
+<div class="math-env is-def" id="env-5-2-6"><div class="math-env-head">定义 5.2.6<span class="env-title">（伪有限结构与伪有限理论）</span></div>
 <p>下面给出伪有限结构与伪有限理论的定义：</p>
 <ol>
 <li>
@@ -2622,7 +2607,7 @@ $\prod_D M_i$ 并不良序（所有非标准元素构成的集合没有最小元
 <strong>反例</strong>：$(\mathbb{N}, &lt;)$ <strong>不是</strong>伪有限的。因为句子 $\varphi := \text{“$&lt;$ 是严格全序”} \wedge \forall x\,\exists y\,(x &lt; y)$ 在 $(\mathbb{N}, &lt;)$ 中为真，但任何有限全序必有最大元，故 $\varphi$ 没有有限模型。
 </li>
 </ol>
-<div class="math-env is-thm"><div class="math-env-head">推论 5.14</div>
+<div class="math-env is-thm" id="env-5-2-7"><div class="math-env-head">推论 5.2.7</div>
 <p>令 $T$ 为一个 $\Lang$-theory，则 $T$ 是 pseudofinite 的 iff 存在一个指标集 $I$、一族<strong>有限</strong> $\Lang$-structure $(M_i)_{i \in I}$ 与 $I$ 上超滤子 $D$ s.t.\ $\prod_D M_i \models T$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
