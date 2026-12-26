@@ -18,7 +18,9 @@
     var url = new URL(a.href, location.href);
     if (url.origin !== location.origin) return true;
     if (/\.pdf($|[?#])/i.test(url.pathname)) return true;
-    if (url.pathname === location.pathname && url.search === location.search && url.hash) return true;
+    var samePage = url.pathname === location.pathname ||
+      (/^\/(index\.html)?$/i.test(url.pathname) && /^\/(index\.html)?$/i.test(location.pathname));
+    if (samePage && url.search === location.search && url.hash) return true;
     return !/\.html?$|\/$/i.test(url.pathname);
   }
 
@@ -42,6 +44,28 @@
     });
   }
 
+  function normalizeHeaderLinks() {
+    var header = document.querySelector('.site-header');
+    if (!header) return;
+    header.querySelectorAll('[src]').forEach(function (el) {
+      var v = el.getAttribute('src');
+      if (v) el.setAttribute('src', resolveUrl(v, location.href));
+    });
+    var brand = header.querySelector('.brand');
+    if (brand) {
+      brand.setAttribute('href', new URL('index.html#home', siteBase).href);
+    }
+    header.querySelectorAll('.site-nav a').forEach(function (a) {
+      var tab = a.getAttribute('data-tab-link');
+      if (tab) {
+        a.setAttribute('href', new URL('index.html#' + tab, siteBase).href);
+      } else {
+        var v = a.getAttribute('href');
+        if (v) a.setAttribute('href', resolveUrl(v, location.href));
+      }
+    });
+  }
+
   function updateHeader(nextDoc, targetUrl) {
     var nextNav = nextDoc.querySelector('.site-nav');
     var curNav = document.querySelector('.site-nav');
@@ -54,11 +78,17 @@
         activeHref = new URL(a.getAttribute('href'), targetUrl).pathname;
       }
     });
-    var targetHash = new URL(targetUrl, location.href).hash;
+    var targetObj = new URL(targetUrl, location.href);
+    var targetHash = targetObj.hash;
+    var targetTab = targetHash ? targetHash.replace(/^#/, '').toLowerCase() : '';
+    var onIndex = /(^|\/)(index\.html)?$/i.test(targetObj.pathname);
     curLinks.forEach(function (a) {
       var u = new URL(a.href, location.href);
-      var matchHash = targetHash && u.pathname === new URL(targetUrl, location.href).pathname && u.hash === targetHash;
-      if (matchHash || (!targetHash && activeHref && u.pathname === activeHref)) {
+      var linkTab = (a.getAttribute('data-tab-link') || u.hash.replace(/^#/, '')).toLowerCase();
+      var match = onIndex && targetTab
+        ? linkTab === targetTab
+        : (activeHref && u.pathname === activeHref && !targetTab);
+      if (match) {
         a.setAttribute('aria-current', 'page');
       } else {
         a.removeAttribute('aria-current');
@@ -133,9 +163,8 @@
     updateHeader(doc, targetUrl);
     curMain.replaceWith(nextMain);
 
-    // 规范化顶栏链接，避免跨目录切换后相对路径偏移
-    var header = document.querySelector('.site-header');
-    if (header) rewriteRelativeAttrs(header, location.href);
+    // 规范化顶栏链接为绝对的 index.html#<tab>，避免在详情页点击 #hash 失效
+    normalizeHeaderLinks();
 
     if (pushState) {
       history.pushState({ spa: true }, '', targetUrl);
@@ -206,7 +235,6 @@
     navigate(location.href, false);
   });
 
-  // 初始化时先把当前页顶栏链接固化为绝对 URL，方便在任意深度目录间切换
-  var initHeader = document.querySelector('.site-header');
-  if (initHeader) rewriteRelativeAttrs(initHeader, location.href);
+  // 初始化时先把当前页顶栏链接固化为绝对的 index.html#<tab> URL
+  normalizeHeaderLinks();
 })();
