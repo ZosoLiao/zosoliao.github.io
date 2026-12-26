@@ -233,11 +233,27 @@ footer{
 .page-banner-inner{
   max-width:920px;
   margin:0 auto;
-  padding:80px 24px 70px;
+  padding:46px 24px 40px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:28px;
+}
+.page-banner-text{
   display:flex;
   align-items:baseline;
   gap:14px;
   flex-wrap:wrap;
+  min-width:0;
+}
+.page-banner-avatar{
+  width:152px;
+  height:152px;
+  border-radius:50%;
+  object-fit:cover;
+  flex:none;
+  -webkit-mask-image:radial-gradient(circle,#000 54%,rgba(0,0,0,.85) 70%,transparent 100%);
+  mask-image:radial-gradient(circle,#000 54%,rgba(0,0,0,.85) 70%,transparent 100%);
 }
 .page-banner h1{
   margin:0;
@@ -257,7 +273,12 @@ footer{
     margin-bottom:24px;
   }
   .page-banner-inner{
-    padding:54px 18px 46px;
+    padding:34px 18px 28px;
+    gap:16px;
+  }
+  .page-banner-avatar{
+    width:104px;
+    height:104px;
   }
 }
 
