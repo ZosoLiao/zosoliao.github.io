@@ -126,16 +126,11 @@
 </details>
 
       <article class="math-body">
-<p>
-</p>
-<p></p>
 <div class="math-center">
-<p>
-该笔记为 2026 秋复变函数课程笔记。<br>
+<p>该笔记为 2026 秋复变函数课程笔记。<br>
 主要参考了李智强老师的课程内容，以及<br>
 John B.&nbsp;Conway 的 <em>Functions of One Complex Variable I</em>。</p>
 </div>
-<p></p>
 <h2 class="math-ch" id="ch-star-0">一些基础的定义</h2>
 <p>这些定义并没有特殊的意义，只是出于严谨性的必要。
 \[
@@ -163,8 +158,7 @@ John B.&nbsp;Conway 的 <em>Functions of One Complex Variable I</em>。</p>
 </div>
 <p>复平面：这一部分在我看来都是些细碎的小表示，在此按下不表。
 读者在后续阅读中会自己见到或推出这些内容。</p>
-<p>
-<em>de Moivre's formula</em>
+<p><em>de Moivre's formula</em>
 \[
   (\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta.
 \]</p>
@@ -190,7 +184,7 @@ $B(z,r)=\{y\in X : d(z,y)&lt;r\}$ 称为开球，<br>
 <h2 class="math-ch" id="ch-1"><span class="ch-num">CHAPTER 1</span>解析函数</h2>
 <h3 class="math-sec" id="sec-1-1"><span class="sec-num">1.1</span>连续性</h3>
 <p>这实际上也是一个拓扑概念，然而我的 ghost 告诉我将其移至本章节首肯定没错。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.1</div>
+<div class="math-env is-def" id="env-1-1"><div class="math-env-head">定义 1.1</div>
 <p>令 $(X,d)$ 与 $(\Omega,\rho)$ 为度量空间，且 $f:X\to\Omega$ 为函数。
   若 $a\in X$ 与 $w\in\Omega$，则称 $\lim_{x\to a}f(x)=w$
   <em>iff</em> for every $\eps&gt;0$ 都有 $\exists\,\delta&gt;0$ 使得
@@ -198,7 +192,7 @@ $B(z,r)=\{y\in X : d(z,y)&lt;r\}$ 称为开球，<br>
   $f$ 在点 $a$ 处连续，若 $\lim_{x\to a}f(x)=f(a)$。
   若 $f$ 是在 $X$ 上每一点处连续的，则称 $f$ 是 $X\to\Omega$ 的一个连续函数。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.2</div>
+<div class="math-env is-def" id="env-1-2"><div class="math-env-head">定义 1.2</div>
 <p>一个函数 $f:(X,d)\to(\Omega,\rho)$ 一致连续，若对 $\forall\eps&gt;0$，$\exists\,\delta&gt;0$
   s.t.\ $\rho(f(x),f(y))&lt;\eps$ 对所有 $d(x,y)&lt;\delta$ 成立。</p>
 <p>称 $f$ 为 <em>Lipschitz function</em>，若存在常数 $M$
@@ -221,12 +215,12 @@ s.t.\ $\rho(f(x),f_n(x))&lt;\eps$ 对所有 $x\in X$，$n\ge N$ 成立。
 \[
   \sup\{\rho(f(x),f_n(x)) : x\in X\}\le\eps,\qquad n\ge N.
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.3<span class="env-title">（Weierstrass M-Test）</span></div>
+<div class="math-env is-thm" id="env-1-3"><div class="math-env-head">定理 1.3<span class="env-title">（Weierstrass M-Test）</span></div>
 <p>令 $u_n:X\to\C$ 是一个函数 s.t.\ $|u_n(x)|\le M_n$ 对 $\forall x\in X$ 成立。
   若 $\sum_{n=1}^{\infty}M_n&lt;\infty$，则 $\sum_{n=1}^{\infty}u_n$ 一致收敛。</p>
 </div>
 <h3 class="math-sec" id="sec-1-3"><span class="sec-num">1.3</span>解析函数</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 1.4</div>
+<div class="math-env is-def" id="env-1-4"><div class="math-env-head">定义 1.4</div>
 <p>若 $G$ 是一个开集，$G\subset\C$ 与 $f:G\to\C$，则 $f$ 在 $G$ 中某 $a$ 处可微
   （<em>differentiable</em>），若
   \[
@@ -238,13 +232,13 @@ s.t.\ $\rho(f(x),f_n(x))&lt;\eps$ 对所有 $x\in X$，$n\ge N$ 成立。
 <p>当然我们也有其他称呼：
 若 $f'(a)$ 连续，则称 $f$ 连续可微；
 $f'(a)$ 可微，则称 $f$ 二阶可微，etc.</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.5</div>
+<div class="math-env is-def" id="env-1-5"><div class="math-env-head">定义 1.5</div>
 <p>$f:G\to\C$ 称为解析的，若 $f$ 是 $G$ 上连续可微的。</p>
 </div>
 <p>对于复空间 $\C$，其上面的函数的特性是相对于实函数而言十分固定的，
 但至少到现在这些定义似乎与之前在数学分析中学的没什么两样。</p>
 <p>我都默认读者已经熟悉幂级数的相关运算。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.6</div>
+<div class="math-env is-thm" id="env-1-6"><div class="math-env-head">命题 1.6</div>
 <p>令 $f(z):=\sum_{n=0}^{\infty}a_n(z-a)^n$ 有一个收敛半径 $R&gt;0$，则</p>
 <p>a). 对每个 $k\ge 1$，
   $$\sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)\,a_n\,(z-a)^{n-k}
@@ -303,7 +297,7 @@ $f'(a)$ 可微，则称 $f$ 二阶可微，etc.</p>
 <span class="qed">□</span></div>
 <p>于是我们得到幂级数都是解析的。
 接下来的推论略显突兀，但是必要的。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.7</div>
+<div class="math-env is-thm" id="env-1-7"><div class="math-env-head">命题 1.7</div>
 <p>$G$ 开且连通，且 $f:G\to\C$ 可微，$f'(z)=0$ 对 $\forall z\in G$ 成立，
   则 $f$ 是常值函数。</p>
 </div>
@@ -329,15 +323,14 @@ $f'(a)$ 可微，则称 $f$ 二阶可微，etc.</p>
   z=|z|e^{i\theta},\qquad \theta=\arg(z).
 \]
 （不难发现 $e^{i\theta}$，$\theta\in[0,2\pi]$ 即为单位圆周。）</p>
-<p>
-一个函数称为有周期 $c$ 的，若 $f(z+c)=f(z)$ 对 $\forall z\in\C$ 成立。
+<p>一个函数称为有周期 $c$ 的，若 $f(z+c)=f(z)$ 对 $\forall z\in\C$ 成立。
 则若 $e^c=1$，显然 $e^z$ 有周期 $c$。（显然，$c=2k\pi i$！）</p>
 <div class="math-center">
 <div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
 </div>
 <p>则若我们用 $\Imag(z)=(2k+1)\pi$，$k\in\mathbb Z$ 分割平面，
 则每条条带中间 $e^z$ 的表现都是相同。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.8</div>
+<div class="math-env is-def" id="env-1-8"><div class="math-env-head">定义 1.8</div>
 <p>若 $G$ 是一个连通开集，$G\subset\C$，且 $f:G\to\C$ 是连续函数，s.t.\ $z=\exp(f(z))$，
   则称 $f$ 是一个对数分支。</p>
 </div>
@@ -386,13 +379,13 @@ $$\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0
 满足 (1.10) 的实函数被称为是调和的。</p>
 <p>$u,v$ 满足 $f=u+iv$ 解析 $\Rightarrow$ 一定满足 Cauchy-Riemann 方程。
 但反之也是成立的（为什么是“但”？）。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.9</div>
+<div class="math-env is-thm" id="env-1-9"><div class="math-env-head">定理 1.9</div>
 <p>令 $u,v$ 为区域 $G$ 上的实值函数，且 $u,v$ 有连续偏导数。
   则 $f:G\to\C$ 由 $f(z)=u(z)+iv(z)$ 定义时，$f$ 解析 iff $u,v$ 满足 Cauchy-Riemann 方程。</p>
 </div>
 <p>若对一个 $u$ 为实值函数，$\exists v$ s.t.\ $f=u+iv$ 解析，
 则称 $v$ 为 $u$ 的调和共轭；则 $u$ 存在调和共轭 $\Rightarrow$ $u$ 调和。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.10</div>
+<div class="math-env is-thm" id="env-1-10"><div class="math-env-head">定理 1.10</div>
 <p>令 $G$ 是个单连通区域，则若 $u:G\to\R$ 调和，则 $u$ 存在调和共轭。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -420,8 +413,7 @@ $$\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0
 <p><strong>第三步：$v$ 调和。</strong> $v$ 是解析函数的虚部，由 (1.10) 它满足 Laplace 方程，
   即 $v$ 调和。故 $v$ 是 $u$ 的调和共轭。$\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>Remark</strong>&emsp;
+<p><strong>Remark</strong>&emsp;
 单连通的条件是必须的。取 $G=\C\setminus\{0\}$，$u(z)=\log|z|$ 在 $G$ 上调和，
 但它在 $G$ 上没有调和共轭。</p>
 <p>若存在 $v$，则 $v_x=-u_y$、$v_y=u_x$，即
@@ -437,7 +429,7 @@ $\oint\mathrm dv=v\bigl(z(2\pi)\bigr)-v\bigl(z(0)\bigr)=0$。矛盾。</p>
 <p>直观上，$\log|z|$ 的“共轭”就是辐角 $\theta$，绕原点转一圈 $\theta$ 会多出 $2\pi$，
 不是单值函数；单连通排除了这种“绕洞”的情形。</p>
 <h3 class="math-sec" id="sec-1-4"><span class="sec-num">1.4</span>路径，曲线与共形映射</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 1.11</div>
+<div class="math-env is-def" id="env-1-11"><div class="math-env-head">定义 1.11</div>
 <p>考虑 $\gamma:[a,b]\to\C$，$\gamma(t)=(x(t),y(t))$，$a,b\in\R$。
   若 $\gamma\in C^0$ 则称 $\gamma$ 是连续曲线。</p>
 <p>$\gamma\in C^1$ 且 $\gamma'(t)=(x'(t),y'(t))\neq(0,0)$，则称为 <em>smooth path</em>。</p>
@@ -468,14 +460,14 @@ $\oint\mathrm dv=v\bigl(z(2\pi)\bigr)-v\bigl(z(0)\bigr)=0$。矛盾。</p>
   \arg\sigma'(t_0)=\arg f'(z_0)+\arg\gamma'(t_0).
 \]</p>
 <p>现在我们考虑 $f$ 同时在 $\gamma_1$ 与 $\gamma_2$ 上的作用。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.12</div>
+<div class="math-env is-thm" id="env-1-12"><div class="math-env-head">定理 1.12</div>
 <p>若 $f:G\to\C$ 是解析函数，则 $f$ 在每个 $z_0$ 处保持角度，
   其中 $z_0\in G$ 且 $f'(z_0)\neq0$。</p>
 </div>
 <p>一个映射 $f:G\to\C$ 若保持角度，且 $\lim_{z\to a}\frac{|f(z)-f(a)|}{|z-a|}$ 存在，
 被称为共形映射。</p>
 <p>我们考虑一类映射。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.13</div>
+<div class="math-env is-def" id="env-1-13"><div class="math-env-head">定义 1.13</div>
 <p>一个形如 $S(z)=\frac{az+b}{cz+d}$ 的映射被称为线性分式变换。
   若 $a,b,c,d$ 满足 $ad-bc\neq0$，则 $S(z)$ 称为 <em>Möbius transformation</em>。</p>
 <p>$S(z)=z+a$ 被称为平移（<em>translation</em>）；
@@ -483,11 +475,11 @@ $\oint\mathrm dv=v\bigl(z(2\pi)\bigr)-v\bigl(z(0)\bigr)=0$。矛盾。</p>
   $S(z)=e^{i\theta}z$ 被称为旋转（<em>rotation</em>）；
   $S(z)=\frac{1}{z}$ 被称为反演（<em>inversion</em>）。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 1.14</div>
+<div class="math-env is-thm" id="env-1-14"><div class="math-env-head">命题 1.14</div>
 <p>若 $S$ 是 <em>Möbius transformation</em>，则 $S$ 是 <em>translation</em>、
   <em>dilation</em>、<em>rotation</em>、<em>inversion</em> 的复合。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.15</div>
+<div class="math-env is-def" id="env-1-15"><div class="math-env-head">定义 1.15</div>
 <p>对 $z_1\in\C_\infty$，$(z_1,z_2,z_3,z_4)$ 称为其交比，是 $z_1$ 在
   <em>Möbius transformation</em> $\varphi$ 下的像，其中
   $\varphi(z_2)=1$，$\varphi(z_3)=0$，$\varphi(z_4)=\infty$。</p>
@@ -511,10 +503,10 @@ $T$ 保持交比，即 $(z_1,z_2,z_3,z_4)=(Tz_1,Tz_2,Tz_3,Tz_4)$；
         $(z_1,z_2,z_3,z_4)\in\R$ iff $z_1,z_2,z_3,z_4$ 在一个圆上。
 </li>
 </ol>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.16</div>
+<div class="math-env is-thm" id="env-1-16"><div class="math-env-head">定理 1.16</div>
 <p><em>Möbius transformation</em> 将圆映射到圆。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 1.17</div>
+<div class="math-env is-def" id="env-1-17"><div class="math-env-head">定义 1.17</div>
 <p>令 $\Gamma$ 是穿过 $z_2,z_3,z_4$ 的圆，则 $z,z^*\in\C_\infty$ 被称为关于 $\Gamma$ 对称，若
   \[
     (z,z_2,z_3,z_4)=\overline{(z^*,z_2,z_3,z_4)} .
@@ -522,8 +514,7 @@ $T$ 保持交比，即 $(z_1,z_2,z_3,z_4)=(Tz_1,Tz_2,Tz_3,Tz_4)$；
 </div>
 <p>对称性不依赖 $z_2,z_3,z_4$ 的证明留给读者。
 我们将 $\Gamma$ 上有序点对 $(z,z^*)$ 称为 $\Gamma$ 的一个定向。</p>
-<p>
-<strong>1.20（对称性原理）</strong>&emsp;
+<p><strong>1.20（对称性原理）</strong>&emsp;
 若 <em>Möbius transformation</em> $T$ 将 $\Gamma_1\to\Gamma_2$，
 则 $T$ 将关于 $\Gamma_1$ 对称的点对映射到关于 $\Gamma_2$ 对称的点对。</p>
 <p>我们称 $z$ 在定向 $(z_1,z_2,z_3)$ 下的圆 $\Gamma$ 右侧，若
@@ -534,19 +525,18 @@ $T$ 保持交比，即 $(z_1,z_2,z_3,z_4)=(Tz_1,Tz_2,Tz_3,Tz_4)$；
 \[
   \{z:\Imag(z,z_1,z_2,z_3)&lt;0\}.
 \]</p>
-<p>
-<strong>1.21（定向原理）</strong>&emsp;
+<p><strong>1.21（定向原理）</strong>&emsp;
 令 $\Gamma_1,\Gamma_2$ 是 $\C_\infty$ 中的两个圆，
 且 $T$ 为 <em>Möbius transformation</em> s.t.\ $T(\Gamma_1)=\Gamma_2$。
 令 $(z_1,z_2,z_3)$ 是 $\Gamma_1$ 的一个定向，
 则 $(Tz_1,Tz_2,Tz_3)$ 为 $\Gamma_2$ 的一个定向，且 $T$ 将 $\Gamma_1$ 左侧映射到
 $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
 <p>最后为下一章作一点铺垫。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 1.18</div>
+<div class="math-env is-def" id="env-1-18"><div class="math-env-head">定义 1.18</div>
 <p>一个 <em>Jordan curve</em> $\gamma:[0,1]\to\C$ 是一条连续曲线，
   且 $\gamma(0)=\gamma(1)$，$\forall\,0&lt;s&lt;t\le1$，$\gamma(t)\neq\gamma(s)$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 1.19<span class="env-title">（Jordan 曲线定理）</span></div>
+<div class="math-env is-thm" id="env-1-19"><div class="math-env-head">定理 1.19<span class="env-title">（Jordan 曲线定理）</span></div>
 <p>令 $\gamma$ 为平面 $\C$ 上的一条 <em>Jordan curve</em>。那么 $\gamma$ 的像的补集
   由两个不同的连通分支组成。其中一个分支是有界的，另外一个是无界的。
   $\gamma$ 的像就是任何一个分支的边界。</p>
@@ -555,7 +545,7 @@ $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
 <h2 class="math-ch" id="ch-2"><span class="ch-num">CHAPTER 2</span>复积分</h2>
 <p>这一章我们终于要接触一些有意思的事情了。</p>
 <h3 class="math-sec" id="sec-2-1"><span class="sec-num">2.1</span>Riemann–Stieltjes 积分</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 2.1</div>
+<div class="math-env is-def" id="env-2-1"><div class="math-env-head">定义 2.1</div>
 <p>一个函数 $\gamma:[a,b]\to\C$（$[a,b]\subset\R$）称为有界变差，
   如果存在常数 $M&gt;0$ s.t.\ 对 $\forall$ 划分 $P:\ a=t_0&lt;t_1&lt;\cdots&lt;t_m=b$ 有
   \[
@@ -567,13 +557,13 @@ $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
   \]
   显然，$V(\gamma)\le M&lt;\infty$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.2</div>
+<div class="math-env is-thm" id="env-2-2"><div class="math-env-head">命题 2.2</div>
 <p>若 $\gamma:[a,b]\to\C$ 是 <em>piecewise smooth</em> 的，则 $\gamma$ 有界变差，且
   \[
     V(\gamma)=\int_a^b|\gamma'(t)|\,\mathrm dt .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.3</div>
+<div class="math-env is-thm" id="env-2-3"><div class="math-env-head">定理 2.3</div>
 <p>令 $\gamma:[a,b]\to\C$ 有界变差，且 $f:[a,b]\to\C$ 连续，则有一个复数 $I$
   s.t.\ $\forall\eps&gt;0$，$\exists\,\delta&gt;0$ s.t.\ 当 $P=\{t_0&lt;t_1&lt;\cdots&lt;t_m\}$ 是
   $[a,b]$ 的一个划分、且 $\|P\|=\max\{|t_k-t_{k-1}|:1\le k\le m\}&lt;\delta$ 时，
@@ -611,14 +601,14 @@ $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
   \]
   即证。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.4</div>
+<div class="math-env is-thm" id="env-2-4"><div class="math-env-head">定理 2.4</div>
 <p>若 $\gamma$ 是 <em>piecewise smooth</em> 且 $f:[a,b]\to\C$ 连续，则
   \[
     \int_a^b f\,\mathrm d\gamma=\int_a^b f(t)\,\gamma'(t)\,\mathrm dt .
   \]</p>
 </div>
 <p>从上一章我们已知 $f\circ\gamma$ 为 $[a,b]\to\C$ 上的一个连续函数。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.5</div>
+<div class="math-env is-def" id="env-2-5"><div class="math-env-head">定义 2.5</div>
 <p>若 $\gamma:[a,b]\to\C$ 可求长，且 $f$ 是定义在 $\gamma$ 上的连续函数，
   则 $f$ 沿 $\gamma$ 的积分是
   \[
@@ -631,7 +621,7 @@ $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
 </div>
 <p>对于这个定义，似乎并不是十分令人满意：若 $\gamma_1$ 和 $\gamma_2$ 共享一样的路径，
 但表达式并不同。是否有 $\int_{\gamma_1}f(z)\,\mathrm dz=\int_{\gamma_2}f(z)\,\mathrm dz$？</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.6</div>
+<div class="math-env is-thm" id="env-2-6"><div class="math-env-head">命题 2.6</div>
 <p>若 $\gamma:[a,b]\to\C$ 可求长，$\varphi:[c,d]\to[a,b]$ 连续不减，
   $\varphi(c)=a$，$\varphi(d)=b$，则对任意 $f$ 在 $\gamma$ 上连续，
   \[
@@ -640,7 +630,7 @@ $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
 </div>
 <p>在 Conway 的书中将 <em>curve</em> 与 <em>path</em> 作了一个区分，即 <em>curve</em>
 是一个 <em>path</em> 的等价类。但在使用中我们大可不必经过这样复杂的考虑。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 2.7<span class="env-title">（多边形逼近）</span></div>
+<div class="math-env is-thm" id="env-2-7"><div class="math-env-head">引理 2.7<span class="env-title">（多边形逼近）</span></div>
 <p>设 $\gamma:[a,b]\to\C$ 可求长，$f$ 在 $\gamma$ 上连续。则存在一列折线（因而是分段光滑的曲线）
   $\{\gamma_n\}$，使得
   \[
@@ -671,7 +661,7 @@ $\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
 因为并非所有函数都有原函数。</p>
 <h3 class="math-sec" id="sec-2-2"><span class="sec-num">2.2</span>幂级数展开</h3>
 <p>令人惊讶的是，到这里课程已经过半。而我好像什么都还没学。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.8</div>
+<div class="math-env is-thm" id="env-2-8"><div class="math-env-head">命题 2.8</div>
 <p>令 $\varphi:[a,b]\times[c,d]\to\C$ 为一个连续函数，并定义
   \[
     g(t):=\int_a^b\varphi(s,t)\,\mathrm ds,\qquad t\in[c,d].
@@ -694,7 +684,7 @@ $g(0)=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}}\,\mathrm ds=2\pi$，且
 而 $\dfrac{e^{is}\cdot z}{(e^{is}-tz)^2}=i\Bigl(\dfrac{z}{e^{is}-tz}\Bigr)'$，
 $\Rightarrow$ $g'(t)=0$ 对 $\forall t\in[0,d]$ 成立
 $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mathrm ds$。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.9</div>
+<div class="math-env is-thm" id="env-2-9"><div class="math-env-head">命题 2.9</div>
 <p>令 $f:G\to\C$ 解析，且 $\ol B(a,r)\subset G$（$r&gt;0$），若
   $\gamma(t):=a+re^{it}$（$0\le t\le2\pi$），则
   \[
@@ -730,7 +720,7 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
   \]
   原式即证。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 2.10</div>
+<div class="math-env is-thm" id="env-2-10"><div class="math-env-head">引理 2.10</div>
 <p>令 $\gamma$ 是可求长曲线，$\gamma\subset\C$，$F_n,F$ 为 $\gamma$ 的像上的连续函数，
   若 $F=u\text{-}\lim F_n$，则
   \[
@@ -738,7 +728,7 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
   \]</p>
 </div>
 <p>有了以上知识，我们最后可以推出 $f$ 的幂级数展开。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.11</div>
+<div class="math-env is-thm" id="env-2-11"><div class="math-env-head">定理 2.11</div>
 <p>令 $f$ 在 $B(a,R)$ 中解析，则
   \[
     f(z)=\sum_{n=0}^{\infty}a_n(z-a)^n\qquad(z\in B(a,R))
@@ -777,22 +767,22 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
 <p>经过简单运算，$a_n=\dfrac{1}{n!}f^{(n)}(a)$，且 $\forall r&lt;R$ 级数均收敛。
   $\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.12</div>
+<div class="math-env is-thm" id="env-2-12"><div class="math-env-head">推论 2.12</div>
 <p>若 $f:G\to\C$ 解析，则 $f$ 无穷阶可导。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.13</div>
+<div class="math-env is-thm" id="env-2-13"><div class="math-env-head">推论 2.13</div>
 <p>若 $f:G\to\C$ 解析，且 $\ol B(a,r)\subset G$，则
   \[
     f^{(n)}(a)=\frac{n!}{2\pi i}\int_\gamma\frac{f(w)}{(w-a)^{n+1}}\,\mathrm dw .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.14<span class="env-title">（Cauchy 估计）</span></div>
+<div class="math-env is-thm" id="env-2-14"><div class="math-env-head">推论 2.14<span class="env-title">（Cauchy 估计）</span></div>
 <p>令 $f$ 在 $B(a,R)$ 上解析，且 $|f(z)|\le M$ 对 $\forall z\in B(a,R)$ 成立，则
   \[
     |f^{(n)}(a)|\le\frac{n!\,M}{R^n}.
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.15</div>
+<div class="math-env is-thm" id="env-2-15"><div class="math-env-head">命题 2.15</div>
 <p>若 $f$ 是 $B(a,R)$ 上的解析函数，$\gamma$ 为 $B(a,R)$ 中一闭曲线，则 $f$ 有原函数，
   且
   \[
@@ -802,36 +792,35 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
 <h3 class="math-sec" id="sec-2-3"><span class="sec-num">2.3</span>解析函数的零点</h3>
 <p>如果我的记忆还清晰，那么李老师先讲了 Cauchy 积分公式，再讲了零点，
 但我感觉零点这章先讲比较好。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.16</div>
+<div class="math-env is-def" id="env-2-16"><div class="math-env-head">定义 2.16</div>
 <p>若 $f:G\to\C$ 解析，且 $a\in G$ 满足 $f(a)=0$，则 $a$ 是 $f$ 的一个 $m$ 阶零点
   （$m\ge1$），若有一个 $g:G\to\C$ s.t.
   \[
     f(z)=(z-a)^m g(z),\qquad g(a)\neq0 .
   \]</p>
 </div>
-<p>
-如果读者还碰巧记得代数基本定理的话，它告诉我们：任何无零点的多项式是常数。
+<p>如果读者还碰巧记得代数基本定理的话，它告诉我们：任何无零点的多项式是常数。
 那么，如果我们能对一个多项式进行拆分，就得到了代数基本定理的另一种说法。
 但在这之前，我们先回到零点的讨论。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.17</div>
+<div class="math-env is-def" id="env-2-17"><div class="math-env-head">定义 2.17</div>
 <p>一个整函数（<em>entire function</em>）是一个在整个 $\C$ 上有定义且解析的函数 $f$。</p>
 </div>
 <p>我个人会更偏向叫它 <em>entire function</em>。整函数听起来就像 $f(z)\in\mathbb Z$ 一样。</p>
 <p>则由定理 2.2.4，</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.18</div>
+<div class="math-env is-thm" id="env-2-18"><div class="math-env-head">命题 2.18</div>
 <p>若 $f$ 是一个 <em>entire function</em>，那么 $f$ 有幂级数展开，其收敛半径为 $\infty$：
   \[
     f(z)=\sum_{n=0}^{\infty}a_n z^n .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.19<span class="env-title">（Liouville's Theorem）</span></div>
+<div class="math-env is-thm" id="env-2-19"><div class="math-env-head">定理 2.19<span class="env-title">（Liouville's Theorem）</span></div>
 <p>若 $f$ 是有界 <em>entire function</em>，那么 $f$ 是常值函数。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>由 Cauchy 估计（取 $n=1$），$|f'(z)|\le\dfrac{M}{R}$；由 $R$ 的任意性，
   $f'(z)=0$，$\Rightarrow$ $f$ 为常数。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.20<span class="env-title">（代数基本定理）</span></div>
+<div class="math-env is-thm" id="env-2-20"><div class="math-env-head">定理 2.20<span class="env-title">（代数基本定理）</span></div>
 <p>若 $p(z)$ 是个非常数多项式，则 $\exists\,a\in\C$ s.t.\ $p(a)=0$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -841,7 +830,7 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
   矛盾！$\square$</p>
 <span class="qed">□</span></div>
 <p>推论 2.3.6 是使用多次代数基本定理的直接推论：</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.21</div>
+<div class="math-env is-thm" id="env-2-21"><div class="math-env-head">推论 2.21</div>
 <p>设 $p(z)$ 为多项式，$a_1,\ldots,a_m$ 为其零点，$a_j$ 为 $k_j$ 阶零点，则
   \[
     p(z)=c(z-a_1)^{k_1}\cdots(z-a_m)^{k_m},\qquad k_1+\cdots+k_m=\deg(p)
@@ -849,7 +838,7 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
   （$c$ 为常数）。</p>
 </div>
 <p>接下来我们会给出解析函数零点分布的一些性质。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.22</div>
+<div class="math-env is-thm" id="env-2-22"><div class="math-env-head">定理 2.22</div>
 <p>令 $G$ 是连通开集，令 $f:G\to\C$ 解析，则 TFAE：</p>
 <ol>
 <li>
@@ -886,12 +875,12 @@ $\{z\in G: f(z)=0\}$ 在 $G$ 中有一个聚点。
   $f(z)=0$ 对 $\forall z\in B(a,R)$ 成立，$\Rightarrow$ $A$ 是开集。</p>
 <p>$\Rightarrow$ $A$ 在 $G$ 中既开又闭，由 $G$ 的连通性，$A=G$，即 $f\equiv0$。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.23</div>
+<div class="math-env is-thm" id="env-2-23"><div class="math-env-head">推论 2.23</div>
 <p>$f,g$ 是区域 $G$ 上解析函数，则 $f\equiv g$ iff
   $\{z\in G: f(z)=g(z)\}$ 在 $G$ 中有极限点。</p>
 </div>
 <p>我们用最大模定理结束这一节。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.24<span class="env-title">（Maximum Modulus Theorem）</span></div>
+<div class="math-env is-thm" id="env-2-24"><div class="math-env-head">定理 2.24<span class="env-title">（Maximum Modulus Theorem）</span></div>
 <p>若 $G$ 是一个区域，$f:G\to\C$ 解析，且存在一个 $a\in G$ 满足
   $|f(a)|\ge|f(z)|$ 对 $\forall z\in G$ 成立，则 $f$ 是常数。</p>
 </div>
@@ -913,8 +902,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
   由下面的注，$f$ 在 $\ol B(a,r)$ 上为常数；再由 $G$ 连通，$f$ 在 $G$ 上为常数。
   $\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>注</strong>&emsp;
+<p><strong>注</strong>&emsp;
 上面用到「模为常数的解析函数是常数」。设 $|f|^2\equiv c$。若 $c=0$ 则 $f\equiv0$；
 若 $c\neq0$，把 $u=\Real f$、$v=\Imag f$ 代入 $|f|^2$ 的两个偏导数为零的等式，得
 \[
@@ -924,7 +912,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 故 $u_x=v_x=0$；再由 Cauchy–Riemann 方程 $u_y=v_y=0$，从而 $f'\equiv0$。</p>
 <h3 class="math-sec" id="sec-2-4"><span class="sec-num">2.4</span>闭曲线与 Index</h3>
 <p>对于 <em>Index</em>，有人翻译为绕卷数，其原意为指针，在此我就先使用 <em>index</em> 来表示。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 2.25</div>
+<div class="math-env is-thm" id="env-2-25"><div class="math-env-head">命题 2.25</div>
 <p>若 $\gamma:[0,1]\to\C$ 是闭可求长曲线，且 $a\notin\gamma([0,1])$，则
   \[
     \frac{1}{2\pi i}\int_\gamma\frac{\mathrm dz}{z-a}
@@ -952,7 +940,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
   而 $\gamma(t)-a\neq0$，$\Rightarrow$ $e^{-g(1)}=1$，$\Rightarrow$ $g(1)=2\pi ik$
   对某个整数 $k$ 成立。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 2.26</div>
+<div class="math-env is-def" id="env-2-26"><div class="math-env-head">定义 2.26</div>
 <p>对闭可求长曲线 $\gamma\subset\C$ 与 $a\notin\gamma$，称
   \[
     n(\gamma;a):=\frac{1}{2\pi i}\int_\gamma\frac{1}{z-a}\,\mathrm dz
@@ -961,7 +949,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 </div>
 <p>对闭可求长曲线 $\gamma$，下一定理说明 $\gamma$ 将 $\C$ 分为若干个连通分支，
 有且仅有一个无界。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.27</div>
+<div class="math-env is-thm" id="env-2-27"><div class="math-env-head">定理 2.27</div>
 <p>令 $\gamma$ 是一个闭可求长曲线（$\gamma\subset\C$），则 $n(\gamma;a)$ 在
   $\C\setminus\gamma$ 的每个连通分支中为常数，且 $n(\gamma;a)=0$ 对 $a$ 属于
   $\C\setminus\gamma$ 的无界分支成立。</p>
@@ -983,7 +971,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-2-5"><span class="sec-num">2.5</span>Cauchy 定理 &amp;amp; 积分公式</h3>
 <p>在这一章开始我们从一个引理开始。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 2.28</div>
+<div class="math-env is-thm" id="env-2-28"><div class="math-env-head">引理 2.28</div>
 <p>令 $\gamma$ 是一可求长曲线，$\varphi$ 是定义在 $\gamma$ 上的连续函数。
   则对每个 $m\ge1$ 定义
   \[
@@ -1013,15 +1001,14 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
     F_m'(a)=mF_{m+1}(a).
   \]$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.29<span class="env-title">（Cauchy 积分公式（一形式））</span></div>
+<div class="math-env is-thm" id="env-2-29"><div class="math-env-head">定理 2.29<span class="env-title">（Cauchy 积分公式（一形式））</span></div>
 <p>令 $G$ 为 $\C$ 的开子集，$f:G\to\C$ 解析。则对 $\gamma$ 是 $G$ 中的闭可求长曲线
   s.t.\ $n(\gamma;w)=0$ 对 $\forall w\notin G$ 成立，则对 $\forall a\in G\setminus\gamma$
   \[
     n(\gamma;a)f(a)=\frac{1}{2\pi i}\int_\gamma\frac{f(z)}{z-a}\,\mathrm dz .
   \]</p>
 </div>
-<p>
-<strong>Remark</strong>&emsp;
+<p><strong>Remark</strong>&emsp;
 我们之前运用了圆盘的情况，不妨就称呼那为第零形式；当然再之后还会有二形式以及同伦形式，
 就请读者拭目以待吧。</p>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1048,7 +1035,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
   故 $g$ 有界。$\Rightarrow$ 由 Liouville 定理：$g$ 为常值 $0$。则 $g(a)=0$，定理即证。
   $\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.30<span class="env-title">（Cauchy 积分公式（二形式））</span></div>
+<div class="math-env is-thm" id="env-2-30"><div class="math-env-head">定理 2.30<span class="env-title">（Cauchy 积分公式（二形式））</span></div>
 <p>令 $G$ 为 $\C$ 的开子集，$f:G\to\C$ 解析，令 $\gamma_1,\ldots,\gamma_m$ 为闭可求长曲线，
   且 $\sum_{k=1}^{m}n(\gamma_k,w)=0$ 对 $\forall w\in\C\setminus G$ 成立，
   则对 $G-\bigcup\{{\gamma_k}\}$ 中 $a$ 有
@@ -1060,13 +1047,13 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 <p>与 定理 2.5.2 的证明类似。$\square$</p>
 <span class="qed">□</span></div>
 <p>进行一些小代换，以下两个定理是显然的。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.31<span class="env-title">（Cauchy 定理（一形式））</span></div>
+<div class="math-env is-thm" id="env-2-31"><div class="math-env-head">定理 2.31<span class="env-title">（Cauchy 定理（一形式））</span></div>
 <p>$G,f,\gamma_1,\ldots,\gamma_m$ 与 定理 2.5.3 中相同，则
   \[
     \sum_{k=1}^{m}\int_{\gamma_k}f(z)\,\mathrm dz=0 .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.32</div>
+<div class="math-env is-thm" id="env-2-32"><div class="math-env-head">定理 2.32</div>
 <p>$G,f,\gamma_1,\ldots,\gamma_m$ 与 定理 2.5.3 中定义相同，则对 $a\in G-\bigcup\{{\gamma_k}\}$，
   $n\ge1$，
   \[
@@ -1078,7 +1065,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 这是个自然想法，那就是反过来是否也成立。</p>
 <p>当然，我们惊喜地发现（到底惊喜在哪？）我们只需要一个弱得多的条件就可以保证 $f$ 的解析性：
 我们称 $T$ 是三角形，若它是多边形且有三条边（闭路径）。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.33<span class="env-title">（Morera 定理）</span></div>
+<div class="math-env is-thm" id="env-2-33"><div class="math-env-head">定理 2.33<span class="env-title">（Morera 定理）</span></div>
 <p>令 $G$ 是个区域，且 $f:G\to\C$ 连续 s.t.\ $\int_T f=0$ 对每个三角形 $T\subset G$ 成立，
   则 $f$ 在 $G$ 中解析。</p>
 </div>
@@ -1099,12 +1086,11 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
   $\Rightarrow$ $F'(z)=f(z)$ 在 $G$ 中解析。$\square$</p>
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-2-6"><span class="sec-num">2.6</span>同伦版本的 Cauchy 积分公式与单连通性</h3>
-<p>
-我们回想一下二形式柯西积分公式的条件：凭什么 $\sum_{k=1}^{m}n(\gamma_k;a)=0$？</p>
+<p>我们回想一下二形式柯西积分公式的条件：凭什么 $\sum_{k=1}^{m}n(\gamma_k;a)=0$？</p>
 <p>当 $m=1$ 时这并不难理解：$\gamma$ 围出的区域整个都包含在 $G$ 中。
 但对于更多的曲线，似乎内外就不是个严谨的令人满意的说法了。
 我们引入同伦的概念来描述这种「包含」的情况。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.34</div>
+<div class="math-env is-def" id="env-2-34"><div class="math-env-head">定义 2.34</div>
 <p>令 $\gamma_0,\gamma_1:[0,1]\to G$ 为 $G$ 的一个区域中的两条闭曲线。
   则 $\gamma_0$ 同伦于 $\gamma_1$（<em>homotopic to</em>）在 $G$ 中，如果有一个连续函数
   \[
@@ -1119,7 +1105,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 <p>其中的意义通过画一张图便可理解。</p>
 <p>同伦描述了一种连续的变化。而若对 $\gamma_0$ 与 $\gamma_1$ 两者可连续地变化为对方，那么，显然
 （并不是那么显然），两者之间不存在一个被取出的点。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.35</div>
+<div class="math-env is-def" id="env-2-35"><div class="math-env-head">定义 2.35</div>
 <p>一个集合 $G$ 称为凸的（<em>convex</em>），若取任意两点 $a,b\in G$，连接 $a,b$ 的线段
   $[a,b]$ 完全在 $G$ 中。$G$ 称为星形的（<em>star shaped</em>），若有一个点 $a\in G$
   s.t.\ $\forall z\in G$，$[a,z]$ 完全在 $G$ 中。</p>
@@ -1127,7 +1113,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 <p>对星形的 $G$，我们称其为 $a$-星形的。</p>
 <p>我们观察一个 $a$-星形的 $G$，因为我们可以比较好地给出一个同伦，将 $G$ 中任一条闭曲线映射到常数曲线；
 对于更异形的曲线，就不是那么地容易写出。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.36</div>
+<div class="math-env is-def" id="env-2-36"><div class="math-env-head">定义 2.36</div>
 <p>若 $\gamma$ 是一个闭可求长曲线 $\subseteq G$，则 $\gamma$ 同伦于 $0$，若 $\gamma$
   同伦于一条常数曲线。</p>
 </div>
@@ -1136,7 +1122,7 @@ f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
 <p>我们可以注意到一点：在之前的定义中 $\gamma_0$ 与 $\gamma_1$ 可求长是写明的，但是
 $\gamma_t$ 是否可求长并未作要求。当然，直观的观察，就可以认为 $\gamma_t$ 可求长且光滑。
 这对物理学生似乎绰绰有余，但是出于严谨性我们需要更认真地对待这个问题。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.37</div>
+<div class="math-env is-thm" id="env-2-37"><div class="math-env-head">定理 2.37</div>
 <p>若 $\gamma_0$ 与 $\gamma_1\subseteq G$ 为两条闭可求长曲线，且 $\gamma_0\sim\gamma_1$，则
   \[
     \int_{\gamma_0}f=\int_{\gamma_1}f
@@ -1162,10 +1148,9 @@ $\gamma_t$ 是否可求长并未作要求。当然，直观的观察，就可以
   通过这些网格，我们构造了一层梯子从 $\gamma_0\to\gamma_1$。剩下证明的补全留给读者。
   $\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>Remark</strong>&emsp;
+<p><strong>Remark</strong>&emsp;
 这里 $r$ 的作用是什么？为了保证每个小多边形都在 $G$ 中。</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.38</div>
+<div class="math-env is-thm" id="env-2-38"><div class="math-env-head">推论 2.38</div>
 <p>若 $\gamma$ 是闭可求长曲线 $\subseteq G$，s.t.\ $\gamma\sim0$，则 $n(\gamma,w)=0$
   对 $\forall w\in\C-G$ 成立。</p>
 </div>
@@ -1175,7 +1160,7 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
 <div class="math-center">
 <p><img class="math-fig" src="fig_corr237.png" alt="示意图" loading="lazy"></p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 2.39</div>
+<div class="math-env is-def" id="env-2-39"><div class="math-env-head">定义 2.39</div>
 <p>若 $\gamma_0,\gamma_1:[0,1]\to G$ 为 $G$ 上两条可求长曲线 s.t.\
   $\gamma_0(0)=\gamma_1(0)=a$，$\gamma_0(1)=\gamma_1(1)=b$，且 $\gamma_0\sim\gamma_1$，
   $H:I^2\to G$ 满足
@@ -1187,7 +1172,7 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
   \]
   则称 $\gamma_0,\gamma_1$ <em>Fix-end homotopic</em>（FEP）。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.40</div>
+<div class="math-env is-thm" id="env-2-40"><div class="math-env-head">定理 2.40</div>
 <p>若 $\gamma_0,\gamma_1$ 可求长 $\subseteq G$ 且 $\gamma_0$ 与 $\gamma_1$ FEP，则
   \[
     \int_{\gamma_0}f=\int_{\gamma_1}f
@@ -1195,17 +1180,17 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
   对任意解析 $f$ 在 $G$ 上定义成立。</p>
 </div>
 <p>这帮助我们确定了原函数的存在性。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.41</div>
+<div class="math-env is-def" id="env-2-41"><div class="math-env-head">定义 2.41</div>
 <p>一个开集单连通，若 $G$ 连通且每个 $G$ 中闭曲线均同伦于 $0$。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.42<span class="env-title">（Cauchy 定理（Ver 4）（到底有几版？））</span></div>
+<div class="math-env is-thm" id="env-2-42"><div class="math-env-head">定理 2.42<span class="env-title">（Cauchy 定理（Ver 4）（到底有几版？））</span></div>
 <p>若 $G$ 单连通，则 $\int_\gamma f=0$ 对任意闭可求长曲线 $\gamma$ 和解析函数 $f$ 成立。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.43</div>
+<div class="math-env is-thm" id="env-2-43"><div class="math-env-head">推论 2.43</div>
 <p>若 $G$ 单连通，$f:G\to\C$ 解析，则 $f$ 在 $G$ 中有原函数。</p>
 </div>
 <p>单连通性给出的性质远多于「原函数存在」这一条。比如它帮助我们在整个集合上定义对数。</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 2.44</div>
+<div class="math-env is-thm" id="env-2-44"><div class="math-env-head">推论 2.44</div>
 <p>令 $G$ 单连通，$f:G\to\C$ 解析，$f(z)\neq0$ 对 $\forall z\in G$ 成立。
   则有一个解析的 $g$ s.t.\ $f(z)=\exp(g(z))$。若 $z_0\in G$ 且 $e^{w_0}=f(z_0)$，
   我们可以选取 $g(z_0)=w_0$。</p>
@@ -1215,8 +1200,7 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
   可以选取常数 $c$ s.t.\ $g_1+c$ 满足所求；至于 $g(z_0)=w_0$，
   取 $g=g_1+c+2\pi ik$ 即可。$\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>Remark（平方根与 $n$ 次根）</strong>&emsp;
+<p><strong>Remark（平方根与 $n$ 次根）</strong>&emsp;
 单连通还能给出更多：若 $f$ 在 $G$ 上解析且处处非零，由推论 2.6.11 有对数分支 $g$
 （$f=e^g$），于是对任意正整数 $n$
 \[
@@ -1234,7 +1218,7 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
 <p>（$n$ 次根的障碍来自 $n$ 重分支覆盖 $w\mapsto w^n$ 在 $0$（及 $\infty$）处的分支点；
 单连通时绕数恒为 $0$，障碍自动消失。）</p>
 <p>这一招以后证 Riemann 映射定理时还会用到：把不含 $0$ 的区域开平方，可以把像压到半个平面里。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 2.45</div>
+<div class="math-env is-def" id="env-2-45"><div class="math-env-head">定义 2.45</div>
 <p>若 $G$ 开，则 $\gamma$ 同调于 $0$（<em>homologous to</em>），表示为 $\gamma\approx 0$，
   若对 $\forall w\in\C-G$，$n(\gamma;w)=0$。</p>
 </div>
@@ -1248,7 +1232,7 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
   \qquad z\neq a_1,a_2,\ldots,a_m ,
 \]
 则对两边使用 Cauchy 积分公式。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.46</div>
+<div class="math-env is-thm" id="env-2-46"><div class="math-env-head">定理 2.46</div>
 <p>令 $G$ 是一个区域，$f$ 为 $G$ 上一个解析函数，有零点 $a_1,\ldots,a_m$（可重数，数量与阶数相同）。
   则对 $\gamma\subset G$ 为闭可求长曲线，
   \[
@@ -1258,12 +1242,11 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>由前面的式子是显然的。$\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>Remark</strong>&emsp;
+<p><strong>Remark</strong>&emsp;
 对于 $f$ 在 $G$ 中，$f$ 可能有无穷多零点；但如果就有无穷多零点，由之前所说，其所有聚点都在 $\partial G$ 上
 （当然，$f$ 若是常数则式子显然为 $0$），则满足 $n(\gamma,a_k)\neq0$ 的 $a_k$ 只有有限个。</p>
 <p>对于一个 $\xi$，我们称 $z$ 为 $f(z)=\xi$ 的单零点，如果其阶数为 $1$。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.47</div>
+<div class="math-env is-thm" id="env-2-47"><div class="math-env-head">定理 2.47</div>
 <p>假设 $f$ 在 $B(a,R)$ 上解析，并令 $\alpha=f(a)$。若 $f(z)-\alpha$ 有一个 $m$ 阶零点在 $z=a$ 处。
   则 $\exists\,\varepsilon&gt;0$、$\delta&gt;0$ s.t.\ 对 $0&lt;|\xi-\alpha|&lt;\delta$，
   $f(z)=\xi$ 有恰 $m$ 个单根在 $B(a,\varepsilon)$ 中。</p>
@@ -1281,8 +1264,7 @@ $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
 <p>而 $n(\gamma;\cdot)$ 只能为 $0$ 或 $1$，故恰有 $m$ 个根 $z_1,\ldots,z_m$，$f(z_i)=\xi$。
   而因 $f'(z_i)\neq0$，所有 $f(z_i)=\xi$ 的 $z_i$ 均为单根。$\square$</p>
 <span class="qed">□</span></div>
-<p>
-<strong>Remark</strong>&emsp;
+<p><strong>Remark</strong>&emsp;
 $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 \[
   n(\sigma;\alpha)=\frac{1}{2\pi i}\int_\sigma\frac{\mathrm dw}{w-\alpha}
@@ -1290,7 +1272,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
   =\sum n(\gamma;a_k),\qquad f(a_k)=\alpha .
 \]
 这一点我应该写在前面的。（这个定理帮助我们无视多阶零点这个略复杂的问题，对于想要作小展开的人是十分方便的。）</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.48<span class="env-title">（开映射定理）</span></div>
+<div class="math-env is-thm" id="env-2-48"><div class="math-env-head">定理 2.48<span class="env-title">（开映射定理）</span></div>
 <p>令 $G$ 为一区域，$f$ 是 $G$ 上的一个非常数解析函数。则对 $G$ 中开集 $U$，$f(U)$ 开。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1300,7 +1282,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
   即 $f(B(a,\varepsilon))\supseteq B(f(a),\delta)$，即 $f(U)$ 开。</p>
 <p>对将所有的开集映到开集的 $f$，称这样的 $f$ 为开映射。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 2.49<span class="env-title">（Goursat's Thm）</span></div>
+<div class="math-env is-thm" id="env-2-49"><div class="math-env-head">定理 2.49<span class="env-title">（Goursat's Thm）</span></div>
 <p>令 $G$ 开集，$f:G\to\C$ 可微。则 $f$ 在 $G$ 上解析。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1340,7 +1322,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 <span class="qed">□</span></div>
 <h2 class="math-ch" id="ch-3"><span class="ch-num">CHAPTER 3</span>奇点 / Singularity</h2>
 <h3 class="math-sec" id="sec-3-1"><span class="sec-num">3.1</span>分类奇点</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 3.1</div>
+<div class="math-env is-def" id="env-3-1"><div class="math-env-head">定义 3.1</div>
 <p>一个函数 $f$ 有一个<em>孤立奇点</em> (<em>isolated singularity</em>) 在 $z=a$ 处，若有一个 $R&gt;0$
   s.t.\ $f$ 在 $B(a,R)\setminus\{a\}$ 中定义且解析，但不在 $B(a,R)$ 中如此。
   点 $a$ 被称为<em>可去奇点</em>，若有一个解析函数 $g:B(a,R)\to\C$ s.t.\
@@ -1349,7 +1331,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 <p>一个可去奇点似乎没什么特殊的意义。我指的是，这和一个解析函数直接挖去一个点有什么区别呢？</p>
 <p>但话又说回来，通常来说我们认为一个点 $a$ 可去，应满足 $\lim\limits_{z\to a}f(z)$ 存在。
 实际上不用那么强的条件。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.2</div>
+<div class="math-env is-thm" id="env-3-2"><div class="math-env-head">定理 3.2</div>
 <p>若 $f$ 有一个孤立奇点为 $a$，则 $z=a$ 是可去奇点 iff
   \[
     \lim_{z\to a}(z-a)f(z)=0 .
@@ -1382,7 +1364,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 <span class="qed">□</span></div>
 <p>这告诉我们，如果我们想要一个不可去的零点 (<em>honest singularity</em>)，那么要么，$|f(z)|$
 在 $a$ 附近趋向无穷（但速率不能小于 $|z-a|^{-1}$）；要么，$f(z)$ 在 $a$ 处没有极限。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.3</div>
+<div class="math-env is-def" id="env-3-3"><div class="math-env-head">定义 3.3</div>
 <p>若 $z=a$ 是 $f$ 的一个孤立奇点，则 $a$ 是 $f$ 的一个 <em>pole</em> 若
   $\lim\limits_{z\to a}f(z)=\infty$。
   若一个孤立奇点既不是可去奇点，又不是 pole，那就称其为一个<em>本性奇点</em>。</p>
@@ -1393,14 +1375,14 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 \]
 对某些 $R&gt;0$ 在 $B(a,R)$ 中解析。则 $h(z)=(z-a)^m h_1(z)$，$h_1(a)\ne0$；
 则 $(z-a)^mf(z)=[h_1(z)]^{-1}$ 在 $z=a$ 处有一个可去奇点。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.4</div>
+<div class="math-env is-thm" id="env-3-4"><div class="math-env-head">命题 3.4</div>
 <p>若 $G$ 是一个区域，$a\in G$，$f$ 在 $G-\{a\}$ 上解析，在 $z=a$ 处有一个 pole。
   则有一个自然数 $m$ 与解析函数 $g:G\to\C$ s.t.\
   \[
     f(z)=\frac{g(z)}{(z-a)^m}.
   \]</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 3.5</div>
+<div class="math-env is-def" id="env-3-5"><div class="math-env-head">定义 3.5</div>
 <p>若 $f$ 在 $z=a$ 处有一个 pole 且 $m$ 是最小的自然数 s.t.\ $f(z)(z-a)^m$ 在 $z=a$ 处有可去奇点，
   则 $f$ 在 $z=a$ 处有个 $m$ 阶 pole。</p>
 </div>
@@ -1413,7 +1395,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
   \Rightarrow\quad
   f(z)=\frac{A_m}{(z-a)^m}+\cdots+\frac{A_1}{z-a}+\sum_{k=0}^{\infty}a_k(z-a)^k .
 \]</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.6</div>
+<div class="math-env is-def" id="env-3-6"><div class="math-env-head">定义 3.6</div>
 <p>若 $f$ 有一个 $m$ 阶 pole 在 $z=a$ 且
   \[
     f(z)=A_m(z-a)^{-m}+\cdots+A_1(z-a)^{-1}+g(z),\qquad g(z)\text{ 在 }B(a,R)\text{ 中解析},
@@ -1423,7 +1405,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 <p>我每次看到奇异二字都心生不解，究竟是什么人会用「奇异」去形容一个对象，进一步说，
 这到底奇异在哪？</p>
 <p>为了对奇点附近也能有合适的幂级数展开，我们引入双无穷序列。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.7</div>
+<div class="math-env is-def" id="env-3-7"><div class="math-env-head">定义 3.7</div>
 <p>若 $\{z_n:n=0,\pm1,\pm2,\ldots\}$ 是一双无穷序列，$\sum_{n=-\infty}^{+\infty}z_n$
   绝对收敛若 $\sum_{n=0}^{\infty}z_n+\sum_{n=0}^{\infty}z_{-n}$ 均绝对收敛；
   在这种情况下
@@ -1438,7 +1420,7 @@ $f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
 \[
   \mathrm{ann}(a;R_1,R_2)=\{z:R_1&lt;|z-a|&lt;R_2\}.
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.8<span class="env-title">（Laurent 级数展开）</span></div>
+<div class="math-env is-thm" id="env-3-8"><div class="math-env-head">定理 3.8<span class="env-title">（Laurent 级数展开）</span></div>
 <p>令 $f$ 在 $\mathrm{ann}(a;R_1,R_2)$ 中解析。则
   \[
     f(z)=\sum_{n=-\infty}^{\infty}a_n(z-a)^n
@@ -1517,7 +1499,7 @@ f(z)&amp;=\frac{1}{2\pi i}\int_\tau\frac{f(w)}{w-z}\,\mathrm dw\\
   即证。$\square$</p>
 <span class="qed">□</span></div>
 <p>通过观察 Laurent 级数的形态，我们可以分类所有奇点。</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 3.9</div>
+<div class="math-env is-thm" id="env-3-9"><div class="math-env-head">推论 3.9</div>
 <p>令 $z=a$ 是一个孤立奇点，令 $f(z)=\sum_{n=-\infty}^{\infty}a_n(z-a)^n$ 为其在
   $\mathrm{ann}(a;0,R)$ 上的 Laurent 展开。则</p>
 <ol>
@@ -1536,7 +1518,7 @@ $z=a$ 是本性奇点 iff 对无穷多数 $n$，$a_n\ne0$。
 $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了整数阶上。</p>
 <p>对于可去奇点与 pole，我们都可以很好地刻画其局部性质：他们在局部都是某种意义上有界的。
 但对于本性奇点，其局部就复杂得多。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.10<span class="env-title">（Casorati–Weierstrass Thm）</span></div>
+<div class="math-env is-thm" id="env-3-10"><div class="math-env-head">定理 3.10<span class="env-title">（Casorati–Weierstrass Thm）</span></div>
 <p>若 $f$ 在 $z=a$ 处有一个本性奇点，则对 $\forall\delta&gt;0$
   \[
     \overline{f\bigl(\mathrm{ann}(a;0,\delta)\bigr)}=\C .
@@ -1555,7 +1537,7 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
 <span class="qed">□</span></div>
 <p>这个定理告诉我们本性奇点局部上覆盖了整个平面。</p>
 <p><em>Picard</em> 大定理（还是大 <em>Picard</em> 定理）给出了一个更强的结论：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.11<span class="env-title">（Picard 大定理）</span></div>
+<div class="math-env is-thm" id="env-3-11"><div class="math-env-head">定理 3.11<span class="env-title">（Picard 大定理）</span></div>
 <p>设 $f$ 有本性奇点 $a$，则 $a$ 的任何邻域，$f$ 可以取到任意复数值任意多次，
   除了 $1$ 个可能的例外值。</p>
 </div>
@@ -1565,7 +1547,7 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
 当然我们知道 $\int_\gamma f=0$ 对 $\gamma\approx0$ 之类的公式；但对于 $\gamma\not\approx0$，该如何考虑？
 当然，若奇点可去，$\int_\gamma f=0$ 是毋庸置疑的。对于 pole 和本性奇点，现有的知识似乎就不足以解决了。
 （要是我早点知道也不至于半期考试计算题做错了……）</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.12</div>
+<div class="math-env is-def" id="env-3-12"><div class="math-env-head">定义 3.12</div>
 <p>对于 $f$ 在 $z=a$ 处有一个孤立奇点，记
   \[
     f(z)=\sum_{n=-\infty}^{\infty}a_n(z-a)^n
@@ -1575,7 +1557,7 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
     \operatorname{Res}(f;a)=a_{-1}.
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.13</div>
+<div class="math-env is-thm" id="env-3-13"><div class="math-env-head">定理 3.13</div>
 <p>令 $f$ 在 $G$ 中除了孤立奇点 $a_1,\ldots,a_m$ 处解析，若 $\gamma$ 是一个 $G$ 中闭可求长曲线
   且 $\gamma$ 不经过 $a_1,\ldots,a_m$ 中任一点，则若 $\gamma\approx0$ 在 $G$ 中则
   \[
@@ -1607,7 +1589,7 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
   f(z)=\frac{b_0}{(z-a)^m}+\cdots+\frac{b_{m-1}}{(z-a)}+\sum_{k=0}^{\infty}b_{m+k}(z-a)^k ,
 \]
 则 $\operatorname{Res}(f;a)=b_{m-1}$，则不难看出</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.14</div>
+<div class="math-env is-thm" id="env-3-14"><div class="math-env-head">命题 3.14</div>
 <p>假设 $f$ 在 $z=a$ 处有一个 $m$ 阶 pole 且 $g=(z-a)^mf(z)$，则
   \[
     \operatorname{Res}(f;a)=\frac{1}{(m-1)!}g^{(m-1)}(a).
@@ -1622,11 +1604,11 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
 当然这里要求 $\gamma$ 内部解析。</p>
 <p>而从之前的讨论，我可以发现解析性在 pole 上似乎也有极其类似的表达。
 如果把 $\C\to\C$ 视为 $\widehat\C\to\widehat\C$ 的话那是</p>
-<div class="math-env is-def"><div class="math-env-head">定义 3.15</div>
+<div class="math-env is-def" id="env-3-15"><div class="math-env-head">定义 3.15</div>
 <p>若 $G$ 开，$f$ 在 $G$ 上定义并解析，除了对于 pole，则称 $f$ 在 $G$ 上
   <em>meromorphic</em>（亚纯）。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.16<span class="env-title">（幅角原理）</span></div>
+<div class="math-env is-thm" id="env-3-16"><div class="math-env-head">定理 3.16<span class="env-title">（幅角原理）</span></div>
 <p>令 $f$ 在 $G$ 上亚纯，有 pole $p_1,\ldots,p_m$ 与零点 $z_1,\ldots,z_n$（可重数）。
   若 $\gamma$ 为闭可求长曲线 $\subseteq G$，$\gamma\approx0$ 且不经过 $p_i,z_j$，则
   \[
@@ -1655,7 +1637,7 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
 \]
 恰为 $\arg(f(z))$ 的连续变化量。</p>
 <p>有了这种认识后，我们有</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.17</div>
+<div class="math-env is-thm" id="env-3-17"><div class="math-env-head">定理 3.17</div>
 <p>令 $f$ 在 $G$ 上亚纯，有零点 $z_1,\ldots,z_n$ 与 pole $p_1,\ldots,p_m$（可重数），
   若 $g$ 解析，$\gamma$ 为一个闭可求长曲线，$\gamma\approx0$ 不经过 $z_i$ 或 $p_j$，则
   \[
@@ -1688,14 +1670,14 @@ $f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了�
   \frac{1}{2\pi i}\int_\gamma\frac{w\,f'(w)}{f(w)-\xi}\,\mathrm dw
   =\cdots=g(z)=z=f^{-1}(\xi).
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 3.18</div>
+<div class="math-env is-thm" id="env-3-18"><div class="math-env-head">命题 3.18</div>
 <p>令 $f$ 解析，$f:\overline{B(a,R)}\to\Omega$，与 $\gamma$ 为 $|z-a|=R$，
   则 $f^{-1}(w)$ 在 $w\in\Omega$ 上定义，且
   \[
     f^{-1}(w)=\frac{1}{2\pi i}\int_\gamma\frac{zf'(z)}{f(z)-w}\,\mathrm dz .
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 3.19<span class="env-title">（Rouché 定理）</span></div>
+<div class="math-env is-thm" id="env-3-19"><div class="math-env-head">定理 3.19<span class="env-title">（Rouché 定理）</span></div>
 <p>假设 $f,g$ 在包含 $\ol B(a,R)$ 的开集 $G$ 中亚纯，且在 $\gamma=\{z:|z-a|=R\}$ 上无零点或 pole。
   记 $Z_f,Z_g,P_f,P_g$ 分别为 $f,g$ 在 $B(a,R)$ 内的零点数与 pole 数（计重数）。
   若在 $\gamma$ 上满足 $|f(z)+g(z)|&lt;|f(z)|+|g(z)|$，则
@@ -1742,7 +1724,7 @@ G_+ &amp;= \{z\in G:\Imag z&gt;0\},\\
   G_- &amp;= \{z\in G:\Imag z&lt;0\},\\
   G_0 &amp;= \{z\in G:\Imag z=0\}.
 \end{aligned}$$</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.1<span class="env-title">（Schwartz 反射原理）</span></div>
+<div class="math-env is-thm" id="env-4-1"><div class="math-env-head">定理 4.1<span class="env-title">（Schwartz 反射原理）</span></div>
 <p>令 $G$ 为一区域，$G=G^*$，若 $f:G_+\cup G_0\to\C$ 连续，在 $G_+$ 上解析，
   且在 $G_0$ 上 $f(x)$ 为实数，则有一个 $g:G\to\C$ s.t.\ $g(z)=f(z)$，$z\in G_+\cup G_0$。
   （当然 $g(\ol z)=\ol{g(z)}$。）</p>
@@ -1792,7 +1774,7 @@ G_+ &amp;= \{z\in G:\Imag z&gt;0\},\\
 <p>我们尝试拓展，或是说拆解着函数的定义：
 对于 $f_1(z)=z$，$[0,1]\to[0,1]$ 与 $f_2(z)=z$，$[0,2]\to[0,2]$，我们称他们是不同的。
 这并不完全无法理解：一个函数应当与其定义域紧密关联。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.2</div>
+<div class="math-env is-def" id="env-4-2"><div class="math-env-head">定义 4.2</div>
 <p>一个 <em>function element</em>（函数元素）是一个对 $(f,G)$，
   $G$ 是一个区域而 $f$ 是 $G$ 上解析函数。
   对给定函数元素 $(f,G)$，定义 $f$ 在 $a$ 处的芽胞（<em>germ</em>）为所有满足：
@@ -1802,7 +1784,7 @@ G_+ &amp;= \{z\in G:\Imag z&gt;0\},\\
   的 $(g,D)$。记一个 <em>germ</em> 为 $[f]_a$。</p>
 </div>
 <p>并不难看出若 $(g,D)\in[f]_a$，则 $(f,G)\in[g]_a$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 4.3</div>
+<div class="math-env is-def" id="env-4-3"><div class="math-env-head">定义 4.3</div>
 <p>令 $\gamma:[0,1]\to\C$ 为一条路径，且 $\forall t\in[0,1]$ 有一个函数元素 $(f_t,D_t)$ s.t.</p>
 <ol>
 <li>
@@ -1816,7 +1798,7 @@ $\gamma(t)\in D_t$，
 <p>则 $(f_1,D_1)$ 称为 $(f_0,D_0)$ 沿 $\gamma$ 的解析延拓。</p>
 </div>
 <p>我们当然希望对于同一条路径，$(f_1,D_1)$ 在 $\gamma(1)$ 处有唯一的芽胞 <em>germ</em>。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 4.4</div>
+<div class="math-env is-thm" id="env-4-4"><div class="math-env-head">命题 4.4</div>
 <p>令 $\gamma:[0,1]\to\C$ 为 $a$ 至 $b$ 的一条路径，并令
   $\{(f_t,D_t):0\le t\le1\}$ 与 $\{(g_t,B_t):0\le t\le1\}$ 为
   s.t.\ $[f_0]_a=[g_0]_a$ 的解析延拓，则 $[f_1]_b=[g_1]_b$。</p>
@@ -1842,12 +1824,12 @@ $\gamma(t)\in D_t$，
   $\Rightarrow [f_t]_{\gamma(t)}=[g_t]_{\gamma(t)} \Rightarrow t\in T$，故 $T$ 闭。</p>
 <p>故 $T=[0,1]$，即 $[f_1]_b=[g_1]_b$。$\square$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 4.5</div>
+<div class="math-env is-def" id="env-4-5"><div class="math-env-head">定义 4.5</div>
 <p>若 $\gamma:[0,1]\to G$ 为从 $a$ 到 $b$ 的路径，
   $\{(f_t,D_t):0\le t\le1\}$ 是沿 $\gamma$ 的解析延拓，
   则 <em>germ</em> $[f_1]_b$ 称为 $[f_0]_a$ 沿 $\gamma$ 的解析延拓。</p>
 </div>
-<div class="math-env is-def"><div class="math-env-head">定义 4.6</div>
+<div class="math-env is-def" id="env-4-6"><div class="math-env-head">定义 4.6</div>
 <p>若 $(f,G)$ 是一个函数元素，则由 $(f,G)$ 得到的完全解析函数为所有满足：
   \[
     a\in G\text{，存在路径 }\gamma:a\to b\text{ s.t. }[g]_b\text{ 为 }[f]_a\text{ 沿 }\gamma\text{ 解析延拓}
@@ -1871,7 +1853,7 @@ $[g_1]_1 = [f_0]_1$，其中 $\{g_t\}$ 为沿着 $\sigma$ 的解析延拓。
   [f_1]_1 = [f_0 + 2\pi i n]_1.
 \]</p>
 <p>我们禁不住地注意到这些例子中都出现了闭曲线，由此生出一些有关同伦性质的怀疑也是相当正常的。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 4.7</div>
+<div class="math-env is-thm" id="env-4-7"><div class="math-env-head">引理 4.7</div>
 <p>令 $\gamma : [0,1] \to \C$ 为一条路径，$\{(f_t, D_t) : 0 \le t \le 1\}$ 为沿着 $\gamma$ 的解析延拓。对 $0 \le t \le 1$，令 $R(t)$ 为 $f_t$ 关于 $z = \gamma(t)$ 的级数展开的收敛半径，则要么 $R(t) \equiv \infty$，或 $R : [0,1] \to (0, \infty)$ 连续。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1894,7 +1876,7 @@ $[g_1]_1 = [f_0]_1$，其中 $\{g_t\}$ 为沿着 $\sigma$ 的解析延拓。
 \]
 由 $\gamma$ 的连续性可知 $R$ 连续。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">引理 4.8</div>
+<div class="math-env is-thm" id="env-4-8"><div class="math-env-head">引理 4.8</div>
 <p>令 $\gamma : [0,1] \to \C$ 为一条 $a \to b$ 的路径，并令 $\{(f_t, D_t) : 0 \le t \le 1\}$ 为沿着 $\gamma$ 的解析延拓。则 $\exists\, \eps &gt; 0$，使得若 $\sigma : [0,1] \to \C$ 为从 $a$ 到 $b$ 的路径满足 $|\gamma(t) - \sigma(t)| &lt; \eps$ 对 $\forall t$ 成立，且若 $\{(g_t, B_t) : 0 \le t \le 1\}$ 是一个沿着 $\sigma$ 满足 $[g_0]_a = [f_0]_a$ 的解析延拓，则 $[g_1]_b = [f_1]_b$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1938,10 +1920,10 @@ $\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ �
 因 $g_t$ 与 $\widetilde{f}_t$ 在连通开集 $W_t$ 上解析且在 $\sigma(s) \in W_t$ 的邻域内相等，由唯一性定理知 $g_t = \widetilde{f}_t$ 在整个 $W_t$ 上成立。特别地，在 $\sigma(t) \in W_t$ 处有 $[g_t]_{\sigma(t)} = [\widetilde{f}_t]_{\sigma(t)}$，故 $t \in T$。因此 $T$ 是 $[0,1]$ 中的闭集。</p>
 <p>由 $[0,1]$ 的连通性得 $T = [0,1]$。取 $t = 1$，即得 $[g_1]_b = [\widetilde{f}_1]_b = [f_1]_b$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 4.9</div>
+<div class="math-env is-def" id="env-4-9"><div class="math-env-head">定义 4.9</div>
 <p>令 $(f, D)$ 为一个函数元素，$G$ 为包含 $D$ 的区域，则称 $(f, D)$ 在 $G$ 中允许<strong>无限制解析延拓</strong>，若对任意 $G$ 中路径 $\gamma$（起始点在 $D$ 中），都有 $(f, D)$ 沿着 $\gamma$ 的解析延拓。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 4.10<span class="env-title">（单值性定理 / Monodromy Theorem）</span></div>
+<div class="math-env is-thm" id="env-4-10"><div class="math-env-head">定理 4.10<span class="env-title">（单值性定理 / Monodromy Theorem）</span></div>
 <p>令 $(f, D)$ 为函数元素，$G$ 为一个含 $D$ 的区域，使得 $(f, D)$ 在 $G$ 中允许无限制解析延拓。令 $a \in D, b \in G$，并令 $\gamma_0$ 与 $\gamma_1$ 为 $G$ 中从 $a$ 到 $b$ 的路径。$\{(f_t, D_t) : 0 \le t \le 1\}$、$\{(g_t, B_t) : 0 \le t \le 1\}$ 为 $(f, D)$ 对应地沿着 $\gamma_0$ 与 $\gamma_1$ 的解析延拓。则若 $\gamma_0$ 与 $\gamma_1$ 在 $G$ 中 FEP 同伦，则 $[f_1]_b = [g_1]_b$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1964,7 +1946,7 @@ $\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ �
 <p>综上 $U = [0,1] \Rightarrow [h_{1,1}]_b = [h_{1,0}]_b$，即 $[g_1]_b = [f_1]_b$。</p>
 <span class="qed">□</span></div>
 <p>如下的推论是单值性定理的重要推论。</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 4.11</div>
+<div class="math-env is-thm" id="env-4-11"><div class="math-env-head">推论 4.11</div>
 <p>令 $(f, D)$ 为函数元素，$G$ 为单连通区域，且 $(f, D)$ 在 $G$ 中允许无限制解析延拓，则有解析函数 $F : G \to \C$，使得 $F(z) = f(z)$ 对 $\forall z \in D$ 成立。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -1975,13 +1957,13 @@ $\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ �
 <p>在第二章（定理 2.3.10）我们已经利用 Cauchy 积分公式给出了最大模原理的最初版本。本章（对应 Conway 第六章）将系统展开最大模原理的各种推广与核心应用：Schwarz 引理与单位圆盘自同构的刻画、Hadamard 三线/三圆定理，以及无界区域上的 Phragmén–Lindelöf 定理。</p>
 <h3 class="math-sec" id="sec-5-1"><span class="sec-num">5.1</span>最大模原理</h3>
 <p>首先回顾并给出利用开映射定理的极简证明：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.1<span class="env-title">（最大模原理，第一版）</span></div>
+<div class="math-env is-thm" id="env-5-1"><div class="math-env-head">定理 5.1<span class="env-title">（最大模原理，第一版）</span></div>
 <p>设 $G$ 是区域，$f : G \to \C$ 解析。若存在 $a \in G$ 使得 $|f(a)| \ge |f(z)|$ 对所有 $z \in G$ 成立，则 $f$ 为常值函数。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>若 $f$ 非常数，则由开映射定理（定理 2.7.3），$f(G)$ 是 $\C$ 中的开集，从而包含 $f(a)$ 的某个开圆盘 $B(f(a); \delta)$。显然此圆盘内存在模严格大于 $|f(a)|$ 的点，与 $|f(a)|$ 最大矛盾。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.2<span class="env-title">（最大模原理，第二版）</span></div>
+<div class="math-env is-thm" id="env-5-2"><div class="math-env-head">定理 5.2<span class="env-title">（最大模原理，第二版）</span></div>
 <p>设 $G$ 是<strong>有界</strong>开集，$f : \ol{G} \to \C$ 连续且在 $G$ 上解析，则
   \[
     \max\{|f(z)| : z \in \ol{G}\} = \max\{|f(z)| : z \in \partial G\}.
@@ -1991,7 +1973,7 @@ $\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ �
 <p>因 $\ol{G}$ 紧且 $|f|$ 连续，$|f|$ 在某点 $a \in \ol{G}$ 处取到最大值。若 $a \in \partial G$ 则结论已成立；若 $a \in G$，令 $U$ 为 $G$ 中包含 $a$ 的连通分支，则由定理 5.1.1 知 $f$ 在 $U$ 上为常数。因 $U$ 有界，必有 $\partial U \neq \emptyset$ 且 $\partial U \subset \partial G$；由连续性，$f$ 在 $\partial U$ 上也取同样的值，故最大值在 $\partial G$ 上取得。</p>
 <span class="qed">□</span></div>
 <p><strong>注（无界反例）</strong>&emsp; 定理 5.1.2 中 $G$ 有界的条件不可去掉。取带形区域 $G = \{z \in \C : |\Imag z| &lt; \frac{\pi}{2}\}$ 与 $f(z) = \exp(\exp z)$。在边界 $\Imag z = \pm \frac{\pi}{2}$ 上，$|f(x \pm i\frac{\pi}{2})| = |\exp(\pm i e^x)| = 1$；但在实轴上 $f(x) = \exp(e^x) \to +\infty$（$x \to +\infty$）。若要把最大模原理推广到无界区域，必须把无穷远点 $\infty$ 也纳入边界，并用上极限替代边界连续性。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 5.3</div>
+<div class="math-env is-def" id="env-5-3"><div class="math-env-head">定义 5.3</div>
 <p>设 $G \subset \C$ 开，记 $\partial_\infty G$ 为 $G$ 在扩充复平面 $\C_\infty$ 中的边界（即当 $G$ 有界时 $\partial_\infty G = \partial G$；当 $G$ 无界时 $\partial_\infty G = \partial G \cup \{\infty\}$）。对实值函数 $\varphi : G \to \R$ 与 $a \in \partial_\infty G$，定义
   \[
     \limsup_{z \to a} \varphi(z) = \lim_{r \to 0^+} \sup\{\varphi(z) : z \in G \cap B_\infty(a; r)\},
@@ -2000,7 +1982,7 @@ $\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ �
     \liminf_{z \to a} \varphi(z) = \lim_{r \to 0^+} \inf\{\varphi(z) : z \in G \cap B_\infty(a; r)\}.
   \]</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.4<span class="env-title">（最大模原理，第三版）</span></div>
+<div class="math-env is-thm" id="env-5-4"><div class="math-env-head">定理 5.4<span class="env-title">（最大模原理，第三版）</span></div>
 <p>设 $G$ 是 $\C$ 中的区域，$f : G \to \C$ 解析，且存在常数 $M$ 使得对每个 $a \in \partial_\infty G$ 都有
   \[
     \limsup_{z \to a} |f(z)| \le M,
@@ -2014,7 +1996,7 @@ $\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ �
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-5-2"><span class="sec-num">5.2</span>Schwarz 引理</h3>
 <p>令 $D = \{z \in \C : |z| &lt; 1\}$ 为开单位圆盘。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.5<span class="env-title">（Schwarz 引理）</span></div>
+<div class="math-env is-thm" id="env-5-5"><div class="math-env-head">定理 5.5<span class="env-title">（Schwarz 引理）</span></div>
 <p>设 $f : D \to D$ 解析且 $f(0) = 0$，则：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2041,7 +2023,7 @@ $|f(z)| \le |z|$ 对所有 $z \in D$ 成立，且 $|f'(0)| \le 1$；
 \[
   \varphi_a(z) = \frac{z - a}{1 - \ol{a} z}.
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 5.6</div>
+<div class="math-env is-thm" id="env-5-6"><div class="math-env-head">命题 5.6</div>
 <p>对任意 $a \in D$，$\varphi_a$ 满足以下性质：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2069,7 +2051,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
   故 $|f'(a)| \le \frac{1 - |\alpha|^2}{1 - |a|^2}$，且等号成立 iff $g(w) = cw$（$|c| = 1$），即 $f(z) = \varphi_{-\alpha}(c\,\varphi_a(z))$。</p>
 <span class="qed">□</span></div>
 <p>由此立即得到单位圆盘全体双全纯自同构的完整刻画：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.7<span class="env-title">（单位圆盘自同构的刻画）</span></div>
+<div class="math-env is-thm" id="env-5-7"><div class="math-env-head">定理 5.7<span class="env-title">（单位圆盘自同构的刻画）</span></div>
 <p>设 $f : D \to D$ 是一一且满的解析函数，记 $a = f^{-1}(0) \in D$，则存在常数 $c \in \C$（$|c| = 1$）使得
   \[
     f(z) = c\,\varphi_a(z) = c\,\frac{z - a}{1 - \ol{a} z}, \qquad z \in D.
@@ -2079,7 +2061,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
 <p>令 $g = f \circ \varphi_{-a}$，则 $g : D \to D$ 是一一且满的解析函数，且 $g(0) = 0$；其逆映射 $g^{-1} : D \to D$ 同样解析且 $g^{-1}(0) = 0$。对 $g$ 与 $g^{-1}$ 分别应用 Schwarz 引理（定理 5.2.1）得 $|g'(0)| \le 1$ 与 $|(g^{-1})'(0)| = 1/|g'(0)| \le 1$，故 $|g'(0)| = 1$。再由 Schwarz 引理的等号情形知 $g(w) = c w$（$|c| = 1$），从而 $f(z) = g(\varphi_a(z)) = c\,\varphi_a(z)$。</p>
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-5-3"><span class="sec-num">5.3</span>凸函数与 Hadamard 三圆定理</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 5.8</div>
+<div class="math-env is-def" id="env-5-8"><div class="math-env-head">定义 5.8</div>
 <p>设 $[a, b] \subset \R$，函数 $f : [a, b] \to \R$ 称为<strong>凸函数</strong>，若对任意 $x, y \in [a, b]$ 与 $0 \le t \le 1$ 有
   \[
     f\bigl((1 - t)x + t y\bigr) \le (1 - t)f(x) + t f(y).
@@ -2092,7 +2074,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
 \]
 亦即 $M(u)^{y-x} \le M(x)^{y-u} M(y)^{u-x}$。</p>
 <p>为了在垂直带形区域上证明 Hadamard 三线定理，我们先补一个带形区域上有界解析函数的最大模引理（避免上一节 $\exp(\exp z)$ 那样增长过快的反例）。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 5.9</div>
+<div class="math-env is-thm" id="env-5-9"><div class="math-env-head">引理 5.9</div>
 <p>设 $G = \{z \in \C : a &lt; \Real z &lt; b\}$，$f : \ol{G} \to \C$ 连续且有界，在 $G$ 上解析。若 $|f(z)| \le 1$ 对所有 $z \in \partial G$ 成立，则 $|f(z)| \le 1$ 对所有 $z \in G$ 成立。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2106,7 +2088,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
   \]
   于是存在 $Y &gt; 0$ 使当 $|y| \ge Y$ 时 $|f(z) g_\eps(z)| \le 1$。在有界矩形 $R = [a, b] \times [-Y, Y]$ 的边界上，$|f g_\eps| \le 1$ 处处成立；由定理 5.1.2 得 $|f(z) g_\eps(z)| \le 1$ 在整个 $R$（从而在整个 $G$）上成立。固定 $z \in G$，令 $\eps \to 0^+$ 得 $|f(z)| \le 1$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.10<span class="env-title">（Hadamard 三线定理）</span></div>
+<div class="math-env is-thm" id="env-5-10"><div class="math-env-head">定理 5.10<span class="env-title">（Hadamard 三线定理）</span></div>
 <p>设 $G = \{z \in \C : a &lt; \Real z &lt; b\}$，$f : \ol{G} \to \C$ 连续且有界，在 $G$ 上解析。对 $x \in [a, b]$ 定义
   \[
     M(x) = \sup\{|f(x + iy)| : -\infty &lt; y &lt; \infty\}.
@@ -2125,11 +2107,11 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
   则 $g$ 为整函数且处处非零；对 $z = x + iy \in \ol{G}$，有 $|g(z)| = M(a)^{\frac{b-x}{b-a}} M(b)^{\frac{x-a}{b-a}}$，在 $\ol{G}$ 上有正下界（故 $1/g$ 有界），且在 $\Real z = a$ 上 $|g| = M(a)$，在 $\Real z = b$ 上 $|g| = M(b)$。因此 $f/g$ 在 $\ol{G}$ 上连续有界、在 $G$ 上解析，且在 $\partial G$ 上 $|f/g| \le 1$。由引理 5.3.2 得 $|f(z)| \le |g(z)|$ 对所有 $z \in G$ 成立，两边对 $y$ 取上确界即得 $M(x) \le M(a)^{\frac{b-x}{b-a}} M(b)^{\frac{x-a}{b-a}}$。</p>
 <p>若 $M(a) = 0$ 或 $M(b) = 0$，将 $M(a), M(b)$ 替换为 $M(a) + \delta, M(b) + \delta$（$\delta &gt; 0$）重复上述论证，再令 $\delta \to 0^+$ 即得 $f \equiv 0$。对任意子区间 $[x_1, x_2] \subset [a, b]$ 应用同一结论即知 $\log M$ 为凸函数。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 5.11</div>
+<div class="math-env is-thm" id="env-5-11"><div class="math-env-head">推论 5.11</div>
 <p>在引理 5.3.2 的条件下，若 $f$ 非常数，则对所有 $z \in G$ 都有 $|f(z)| &lt; \sup_{w \in \partial G} |f(w)|$。</p>
 </div>
 <p>通过指数映射 $z = e^w$ 把带形区域映到圆环，三线定理立刻化为著名的三圆定理：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.12<span class="env-title">（Hadamard 三圆定理）</span></div>
+<div class="math-env is-thm" id="env-5-12"><div class="math-env-head">定理 5.12<span class="env-title">（Hadamard 三圆定理）</span></div>
 <p>设 $0 &lt; R_1 &lt; R_2 &lt; \infty$，$f$ 在圆环 $\mathrm{ann}(0; R_1, R_2)$ 上解析且在闭圆环 $\ol{\mathrm{ann}}(0; R_1, R_2)$ 上连续。对 $R_1 \le r \le R_2$ 定义
   \[
     M(r) = \max\{|f(z)| : |z| = r\}.
@@ -2149,7 +2131,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-5-4"><span class="sec-num">5.4</span>Phragmén–Lindelöf 定理</h3>
 <p>本节进一步回答无界区域上“边界条件可以放宽多少”的问题：即便 $f$ 在边界上某个例外点（通常是 $\infty$）附近可能无界，只要它的增长速度受到适当控制，最大模原理依然成立。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 5.13<span class="env-title">（Phragmén–Lindelöf 定理）</span></div>
+<div class="math-env is-thm" id="env-5-13"><div class="math-env-head">定理 5.13<span class="env-title">（Phragmén–Lindelöf 定理）</span></div>
 <p>设 $G$ 是单连通区域，$f : G \to \C$ 解析。假设存在解析函数 $\varphi : G \to \C$ 满足 $\varphi$ 处处非零且有界（设 $|\varphi(z)| \le \kappa$ 对所有 $z \in G$ 成立）。设常数 $M &gt; 0$，且 $\partial_\infty G = A \cup B$ 满足：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2174,7 +2156,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
   固定 $z \in G$（注意 $\varphi(z) \neq 0$），令 $\eta \to 0^+$ 即得 $|f(z)| \le M$。</p>
 <span class="qed">□</span></div>
 <p>下面给出角域上最常用的两个推论。</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 5.14</div>
+<div class="math-env is-thm" id="env-5-14"><div class="math-env-head">推论 5.14</div>
 <p>设 $a \ge \frac{1}{2}$，$G = \bigl\{z \in \C : |\arg z| &lt; \frac{\pi}{2a}\bigr\}$（此处取主辐角 $\arg z \in (-\pi, \pi)$）。设 $f : G \to \C$ 解析，且存在常数 $M &gt; 0$ 使对每个有限边界点 $w \in \partial G$ 有 $\limsup_{z \to w} |f(z)| \le M$。若存在常数 $P &gt; 0$ 与 $b &lt; a$ 使得
   \[
     |f(z)| \le P \exp(|z|^b), \qquad z \in G,
@@ -2192,7 +2174,7 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
   \]
   因 $c &gt; b$。取 $A = \partial G$、$B = \{\infty\}$，由定理 5.4.1 即得 $|f(z)| \le M$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 5.15</div>
+<div class="math-env is-thm" id="env-5-15"><div class="math-env-head">推论 5.15</div>
 <p>在推论 5.4.2 的角域 $G$ 与边界条件下，若将增长条件放宽为：对每个 $\delta &gt; 0$ 存在常数 $P_\delta &gt; 0$ 使
   \[
     |f(z)| \le P_\delta \exp(\delta |z|^a), \qquad z \in G,
@@ -2208,11 +2190,11 @@ $\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1
 <h2 class="math-ch" id="ch-6"><span class="ch-num">CHAPTER 6</span>Riemann 映射定理与解析函数空间</h2>
 <h3 class="math-sec" id="sec-6-1"><span class="sec-num">6.1</span>连续函数空间</h3>
 <p>我们用 $(\Omega, d)$ 来表示完备的度量空间。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 6.1</div>
+<div class="math-env is-def" id="env-6-1"><div class="math-env-head">定义 6.1</div>
 <p>令 $G$ 为 $\C$ 中开集，$(\Omega, d)$ 是一个完备的度量空间，则 $C(G, \Omega)$ 为所有 $G \to \Omega$ 的连续函数构成的集合。</p>
 </div>
 <p>当然，就开集 $G$ 而言，我们更愿意在一个紧集上讨论问题。下一个命题告诉我们对开集 $G$ 可以用一系列紧集逼近。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.2</div>
+<div class="math-env is-thm" id="env-6-2"><div class="math-env-head">命题 6.2</div>
 <p>若 $G \subseteq \C$ 为开集，则有 $G$ 的一系列紧子集 $\{K_n\}$ 使得 $G = \bigcup_{n=1}^{\infty} K_n$。进一步地，$K_n$ 可以满足下列条件：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2252,18 +2234,18 @@ $\C_\infty - K_n$ 的每个连通分支包含 $\C_\infty - G$ 的一个连通分
   \rho(f, g) = \sum_{n=1}^{\infty} \Bigl(\frac{1}{2}\Bigr)^n \frac{\rho_n(f, g)}{1 + \rho_n(f, g)}.
 \]
 当然，我们希望这确实是度量：</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 6.3</div>
+<div class="math-env is-thm" id="env-6-3"><div class="math-env-head">引理 6.3</div>
 <p>对度量空间 $(S, d)$，
 \[
   \mu(s, t) = \frac{d(s, t)}{1 + d(s, t)}
 \]
 也是 $S$ 中的度量。进一步地，$(S, d)$ 中的开集与 $(S, \mu)$ 中开集相同，$(S, d)$ 中的 Cauchy 列与 $(S, \mu)$ 中 Cauchy 列相同。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.4</div>
+<div class="math-env is-thm" id="env-6-4"><div class="math-env-head">命题 6.4</div>
 <p>$(C(G, \Omega), \rho)$ 是一个度量空间。</p>
 </div>
 <p>我们当然希望这个度量可以不依赖于 $\{K_n\}$ 的选取。当然这不可能，但因我们其实不用考虑具体数值的计算，我们只需要拓扑性质的不变性。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 6.5</div>
+<div class="math-env is-thm" id="env-6-5"><div class="math-env-head">引理 6.5</div>
 <p>令 $\rho$ 是之前定义的度量。给定 $\eps &gt; 0$，则 $\exists\, \delta &gt; 0$ 与紧集 $K \subset G$，使得对任意 $f, g \in C(G, \Omega)$，
 \[
   \sup\{d(f(z), g(z)) : z \in K\} &lt; \delta \implies \rho(f, g) &lt; \eps.
@@ -2295,7 +2277,7 @@ $\C_\infty - K_n$ 的每个连通分支包含 $\C_\infty - G$ 的一个连通分
 \]
 后一条即证。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.6</div>
+<div class="math-env is-thm" id="env-6-6"><div class="math-env-head">命题 6.6</div>
 <ol>
 <li><strong>(a)</strong> 
 一个集合 $O \subset (C(G, \Omega), \rho)$ 为开集 iff 对 $\forall f \in O$，有一个紧集 $K \subset G$ 与 $\delta &gt; 0$ 使得
@@ -2308,11 +2290,11 @@ $\C_\infty - K_n$ 的每个连通分支包含 $\C_\infty - G$ 的一个连通分
 </li>
 </ol>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">推论 6.7</div>
+<div class="math-env is-thm" id="env-6-7"><div class="math-env-head">推论 6.7</div>
 <p>在 $\rho$ 度量下，开集不依赖于 $\{K_n\}$ 的选取。</p>
 </div>
 <p>注意力敏锐的读者一定发觉我们并未利用完备性的条件。实际上，$\Omega$ 的完备性与 $C(G, \Omega)$ 紧密相关。一般地说，取 $\Omega$ 中不收敛的 Cauchy 列 $\{w_n\}$ 与 $C(G, \Omega)$ 中的常函数 $f_n(z) = w_n$，则 $\{f_n\}$ 即为一个不收敛的 Cauchy 列；反之亦然。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.8</div>
+<div class="math-env is-thm" id="env-6-8"><div class="math-env-head">命题 6.8</div>
 <p>$(C(G, \Omega), \rho)$ 是完备的度量空间。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2331,14 +2313,14 @@ $\C_\infty - K_n$ 的每个连通分支包含 $\C_\infty - G$ 的一个连通分
 即 $\{f_n\}$ 在 $K$ 上一致收敛到 $f$。由此可知 $f$ 在 $G$ 上每点连续（即 $f \in C(G, \Omega)$），且 $\rho(f_n, f) \to 0$。</p>
 <span class="qed">□</span></div>
 <p>其实我个人在写前一段时有点头昏，虽然简单地理解成开集等价自然可以轻松解决，但因为写过程要不停 $\eps, \delta$，搞得整个 $\Omega$ 变来变去，原本简单的结论也复杂了。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 6.9</div>
+<div class="math-env is-def" id="env-6-9"><div class="math-env-head">定义 6.9</div>
 <p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 称为<strong>正规的</strong>（<em>normal</em>），若 $\mathscr{F}$ 中的任一序列都有一个子序列收敛到 $C(G, \Omega)$ 中的一个函数 $f$。</p>
 </div>
 <p>这乍一看就是列紧集的定义，但这里不要求极限 $f \in \mathscr{F}$。</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.10</div>
+<div class="math-env is-thm" id="env-6-10"><div class="math-env-head">命题 6.10</div>
 <p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 正规 iff 其闭包 $\ol{\mathscr{F}}$ 紧。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.11</div>
+<div class="math-env is-thm" id="env-6-11"><div class="math-env-head">命题 6.11</div>
 <p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 正规 iff 对 $\forall$ 紧集 $K \subset G$ 与 $\delta &gt; 0$，存在 $f_1, \dots, f_n \in \mathscr{F}$，使得对 $\forall f \in \mathscr{F}$，存在某个 $k$（$1 \le k \le n$）满足
 \[
   \sup\{d(f(z), f_k(z)) : z \in K\} &lt; \delta.
@@ -2349,17 +2331,17 @@ $\C_\infty - K_n$ 的每个连通分支包含 $\C_\infty - G$ 的一个连通分
 \[
   d(\xi, \eta) = \sum_{n=1}^{\infty} \Bigl(\frac{1}{2}\Bigr)^n \frac{d_n(x_n, y_n)}{1 + d_n(x_n, y_n)}.
 \]</p>
-<div class="math-env is-def"><div class="math-env-head">定义 6.12</div>
+<div class="math-env is-def" id="env-6-12"><div class="math-env-head">定义 6.12</div>
 <p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 在 $z_0 \in G$ 处<strong>等度连续</strong>（<em>equicontinuous</em>），iff 对 $\forall \eps &gt; 0$，存在 $\delta &gt; 0$ 使得
 \[
   |z - z_0| &lt; \delta \implies d(f(z), f(z_0)) &lt; \eps
 \]
 对 $\forall f \in \mathscr{F}$ 成立。对集合 $E \subset G$ 上的等度连续定义也类似。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.13</div>
+<div class="math-env is-thm" id="env-6-13"><div class="math-env-head">命题 6.13</div>
 <p>假设 $\mathscr{F} \subset C(G, \Omega)$ 在 $G$ 中每个点处等度连续，则 $\mathscr{F}$ 在 $G$ 中每个紧集上等度连续。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.14<span class="env-title">（Arzelà–Ascoli 定理）</span></div>
+<div class="math-env is-thm" id="env-6-14"><div class="math-env-head">定理 6.14<span class="env-title">（Arzelà–Ascoli 定理）</span></div>
 <p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 正规 iff 下列两个条件满足：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2426,7 +2408,7 @@ $$\sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.$$</p>
 <p>用 $H(G)$ 表示 $G$ 上的解析函数全体，则显然 $H(G) \subseteq C(G, \C)$。</p>
 <p>这里有个符号问题：$H$ 表示 <em>holomorphic</em>，也就是全纯。$A(G)$ 往往表示 $f : \ol{G} \to \C$，其中 $f$ 在 $G$ 上解析。</p>
 <p>我们知道 $(C(G, \C), \rho)$ 完备，我们希望 $H(G)$ 也在 $C(G, \C)$ 中闭。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.15</div>
+<div class="math-env is-thm" id="env-6-15"><div class="math-env-head">定理 6.15</div>
 <p>若 $\{f_n\}$ 为 $H(G)$ 中一个序列，且 $f \in C(G, \C)$ 使得 $f_n \to f$（在 $C(G, \C)$ 中），则 $f$ 解析，且 $f_n^{(k)} \to f^{(k)}$ 对 $\forall k \ge 1$ 成立。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2446,10 +2428,10 @@ $$\sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.$$</p>
 其中 $M_n = \sup\{|f_n(w) - f(w)| : w \in \gamma\}$，且 $\lim_{n\to\infty} M_n = 0$。故 $f_n^{(k)} \to f^{(k)}$ 在 $\ol{B}(a, r)$ 上一致收敛。进而对任意紧集 $K \subset G$，$f_n^{(k)}$ 在 $K$ 上一致收敛到 $f^{(k)}$。</p>
 <span class="qed">□</span></div>
 <p>由 $C(G, \C)$ 的完备性：</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 6.16</div>
+<div class="math-env is-thm" id="env-6-16"><div class="math-env-head">推论 6.16</div>
 <p>$H(G)$ 是完备度量空间。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">推论 6.17</div>
+<div class="math-env is-thm" id="env-6-17"><div class="math-env-head">推论 6.17</div>
 <p>若 $f_n : G \to \C$ 解析，且 $\sum_{n=1}^{\infty} f_n(z)$ 在每个紧集上一致收敛到 $f(z)$，则 $f$ 解析，且
 \[
   f^{(k)}(z) = \sum_{n=1}^{\infty} f_n^{(k)}(z).
@@ -2457,7 +2439,7 @@ $$\sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.$$</p>
 </div>
 <p>如果读者依然记得数学分析的内容的话（当然我是不太记得了，虽然过几天就要考试了），一致收敛性在实函数中并不保持解析甚至可微性。这是因为在复分析中，利用 Cauchy 积分公式我们限制了导数的范围，在实函数中我们则允许无穷大导数的出现。</p>
 <p>那么通过已知的，我们对函数的零点也有相似的结论：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.18<span class="env-title">（Hurwitz）</span></div>
+<div class="math-env is-thm" id="env-6-18"><div class="math-env-head">定理 6.18<span class="env-title">（Hurwitz）</span></div>
 <p>令 $G$ 为一个区域，$\{f_n\} \subseteq H(G)$ 收敛到 $f \in H(G)$。若 $f \not\equiv 0$，$\ol{B}(a, R) \subset G$ 且 $f(z) \neq 0$ 对 $|z - a| = R$ 成立，则有一个 $N$ 使得对所有 $n \ge N$，$f$ 与 $f_n$ 在 $B(a, R)$ 内有相同数量的零点。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2469,7 +2451,7 @@ $$\sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.$$</p>
 <span class="qed">□</span></div>
 <p>直到这里我才意识到 Rouché 定理是个多么强大的定理。</p>
 <p>下面我们考虑 $H(G)$ 中的正规族 $\mathscr{F}$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 6.19</div>
+<div class="math-env is-def" id="env-6-19"><div class="math-env-head">定义 6.19</div>
 <p>一个集合 $\mathscr{F} \subset H(G)$ 是<strong>局部有界</strong>（<em>locally bounded</em>）的，若对 $\forall a \in G$ 有一个常数 $M$ 与 $r &gt; 0$ 使得
 \[
   |f(z)| \le M
@@ -2477,10 +2459,10 @@ $$\sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.$$</p>
 对 $\forall f \in \mathscr{F}$ 与 $|z - a| &lt; r$ 成立。</p>
 </div>
 <p>如果考虑定义的描述，称 $\mathscr{F}$ 局部有界，即对 $\forall a \in G$ 有一个圆盘上 $\mathscr{F}$ 一致有界。则显然：</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 6.20</div>
+<div class="math-env is-thm" id="env-6-20"><div class="math-env-head">引理 6.20</div>
 <p>一个集合 $\mathscr{F} \subseteq H(G)$ 局部有界 iff 对每个 $G$ 的紧子集 $K$ 有一个常数 $M$ 使得 $|f(z)| \le M$ 对 $\forall f \in \mathscr{F}$ 与 $z \in K$ 成立。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.21<span class="env-title">（Montel）</span></div>
+<div class="math-env is-thm" id="env-6-21"><div class="math-env-head">定理 6.21<span class="env-title">（Montel）</span></div>
 <p>一个函数族 $\mathscr{F} \subseteq H(G)$ 正规 iff $\mathscr{F}$ 局部有界。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2523,7 +2505,7 @@ $$\begin{aligned}
   d(z_1, z_2) = d\Bigl(\frac{1}{z_1}, \frac{1}{z_2}\Bigr), \qquad d(z, 0) = d\Bigl(\frac{1}{z}, \infty\Bigr).
 \]
 对这个度量，不难发现其有如下的性质：</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 6.22</div>
+<div class="math-env is-thm" id="env-6-22"><div class="math-env-head">命题 6.22</div>
 <ol>
 <li><strong>(a)</strong> 
 若 $a \in \C, r &gt; 0$，则有一个 $\rho &gt; 0$ 使得 $B_\infty(a; \rho) \subset B(a; r)$；
@@ -2540,7 +2522,7 @@ $$\begin{aligned}
 </ol>
 </div>
 <p>当然，在普通的意义下，我们不将 $\infty$ 视为一个点，因为 $M(G)$ 也不是完备的。但是，其不完备性只体现在 $f \equiv \infty$ 上。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.23</div>
+<div class="math-env is-thm" id="env-6-23"><div class="math-env-head">定理 6.23</div>
 <p>令 $\{f_n\}$ 为 $M(G)$ 中的一个序列，$f_n \to f \in C(G, \C_\infty)$，则（在每个连通分支上）要么 $f$ 亚纯，要么 $f \equiv \infty$。若每个 $f_n$ 解析，则要么 $f$ 解析，要么 $f \equiv \infty$。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2558,7 +2540,7 @@ $$\begin{aligned}
 <span class="qed">□</span></div>
 <p>因为在 $\C_\infty$ 中我们采取了不同的度量，则 $d(f(z), f(z'))$ 也不再等同于 $|f(z) - f(z')|$，则我们想要一个新的参数来判别正规性。</p>
 <p>回看 Montel 定理的证明，我们对 $\mathscr{F}$ 局部有界的应用在于某种 Lipschitz 性质。则对 $d(f(z), f(z'))$，我们也希望将其表为某种 $\mu(f)\cdot |z - z'|$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 6.24</div>
+<div class="math-env is-def" id="env-6-24"><div class="math-env-head">定义 6.24</div>
 <p>若 $f$ 为 $G$ 上的亚纯函数，定义球面导数 $\mu(f) : G \to \R$ 为
 \[
   \mu(f)(z) = \frac{2|f'(z)|}{1 + |f(z)|^2} \quad (\text{$z$ 不是极点}),
@@ -2573,7 +2555,7 @@ $$\begin{aligned}
 \]
 对更高阶的极点 $a$，有 $\mu(f)(a) = 0$。</p>
 <p>我们有：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.25<span class="env-title">（Marty）</span></div>
+<div class="math-env is-thm" id="env-6-25"><div class="math-env-head">定理 6.25<span class="env-title">（Marty）</span></div>
 <p>一个族 $\mathscr{F} \subset M(G)$ 在 $C(G, \C_\infty)$ 中正规 iff $\mu(\mathscr{F}) = \{\mu(f) : f \in \mathscr{F}\}$ 局部有界。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2657,12 +2639,12 @@ d(f(z), f(z'))
 <h3 class="math-sec" id="sec-6-3"><span class="sec-num">6.3</span>Riemann 映射定理</h3>
 <p>对于两个圆盘 $D_1, D_2$，并不难发现一个两者之间的同构。
 对两个区域，我们想要发掘其中的共性。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 6.26<span class="env-title">（共形等价）</span></div>
+<div class="math-env is-def" id="env-6-26"><div class="math-env-head">定义 6.26<span class="env-title">（共形等价）</span></div>
 <p>一个区域 $G_1$ 是与 $G_2$ <strong>共形等价</strong>的，如果有一个解析函数 $f : G_1 \to \C$ 使得 $f$ 是一一的且 $f(G_1) = G_2$。显然，这是个等价关系。</p>
 </div>
 <p>则由 Liouville 定理，$\C$ 与任何有界的区域不共形等价。
 同样通过一些简单的讨论可以发现单连通区域只与单连通区域共形等价。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 6.27<span class="env-title">（Riemann 映射定理）</span></div>
+<div class="math-env is-thm" id="env-6-27"><div class="math-env-head">定理 6.27<span class="env-title">（Riemann 映射定理）</span></div>
 <p>令 $G$ 为一个单连通区域，且 $G \neq \C$，并令 $a \in G$，则存在唯一的解析函数 $f : G \to \C$ 有如下性质：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2677,7 +2659,7 @@ $f(G) = D = \{z : |z| &lt; 1\}$。
 </ol>
 </div>
 <p>令人惊讶的是，我们只需用到 $G$ 的一个更特殊的性质：在 $G$ 上恒不为零的解析函数 $f$ 一定有解析平方根。于是我们只需要证明如下引理：</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 6.28</div>
+<div class="math-env is-thm" id="env-6-28"><div class="math-env-head">引理 6.28</div>
 <p>令 $G$ 为一个区域，$G \neq \C$，使得每个在 $G$ 上不消失的解析函数 $f$ 有一个解析的平方根。若 $a \in G$，则有一个解析函数 $f$ 在 $G$ 上满足：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2754,7 +2736,7 @@ $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属�
 <h2 class="math-ch" id="ch-7"><span class="ch-num">CHAPTER 7</span>调和函数</h2>
 <p>在第一章我们已经见过调和函数的定义——解析函数的实部与虚部都满足 Laplace 方程。这一章（对应 Conway 第十章）将系统研究调和函数的极值原理、圆盘上的 Poisson 积分公式、Harnack 定理、Perron 方法求解 Dirichlet 问题以及 Green 函数。</p>
 <h3 class="math-sec" id="sec-7-1"><span class="sec-num">7.1</span>调和函数的基本性质</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 7.1</div>
+<div class="math-env is-def" id="env-7-1"><div class="math-env-head">定义 7.1</div>
 <p>设 $G$ 是 $\C$ 中的开集，若实值函数 $u : G \to \R$ 有连续的二阶偏导数且满足 Laplace 方程
   \[
     \Delta u := \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0,
@@ -2762,10 +2744,10 @@ $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属�
   则称 $u$ 在 $G$ 上是<strong>调和</strong>（<em>harmonic</em>）的。若存在调和函数 $v : G \to \R$ 使 $f = u + iv$ 在 $G$ 上解析，则称 $v$ 为 $u$ 的<strong>调和共轭</strong>。</p>
 </div>
 <p>由第一章的结论（定理 1.3.7），单连通区域上的调和函数必存在调和共轭，且在连通区域上调和共轭在相差一个实常数的意义下唯一。特别地，任何调和函数在局部（任一含于 $G$ 的开圆盘 $B(a; R)$ 上）都是某个解析函数的实部。由此立得：</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 7.2</div>
+<div class="math-env is-thm" id="env-7-2"><div class="math-env-head">命题 7.2</div>
 <p>若 $u : G \to \R$ 调和，则 $u \in C^\infty(G)$（即具有任意阶连续偏导数）。</p>
 </div>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.3<span class="env-title">（平均值定理）</span></div>
+<div class="math-env is-thm" id="env-7-3"><div class="math-env-head">定理 7.3<span class="env-title">（平均值定理）</span></div>
 <p>设 $u : G \to \R$ 调和，且闭圆盘 $\ol{B}(a; r) \subset G$，则
   \[
     u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.
@@ -2779,14 +2761,14 @@ $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属�
   \]
   两边取实部即得结论。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 7.4<span class="env-title">（平均值性质）</span></div>
+<div class="math-env is-def" id="env-7-4"><div class="math-env-head">定义 7.4<span class="env-title">（平均值性质）</span></div>
 <p>称连续函数 $u : G \to \R$ 具有<strong>平均值性质</strong>（<em>Mean Value Property</em>，简称 MVP），若对每一点 $a \in G$ 与每个满足 $\ol{B}(a; r) \subset G$ 的 $r &gt; 0$，都有
   \[
     u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.
   \]</p>
 </div>
 <p>下一节我们将证明具有平均值性质的连续函数必然是调和函数；在此之前，先注意到仅靠平均值性质本身就足以推出极值原理。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.5<span class="env-title">（极值原理，第一版）</span></div>
+<div class="math-env is-thm" id="env-7-5"><div class="math-env-head">定理 7.5<span class="env-title">（极值原理，第一版）</span></div>
 <p>设 $G$ 是区域，连续函数 $u : G \to \R$ 具有平均值性质。若存在 $a \in G$ 使得 $u(a) \ge u(z)$ 对所有 $z \in G$ 成立，则 $u$ 在 $G$ 上为常值函数。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2797,7 +2779,7 @@ $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属�
   矛盾。故 $B(z_0; r) \subset A$，即 $A$ 在 $G$ 中开。由 $G$ 连通得 $A = G$，即 $u \equiv M$。</p>
 <span class="qed">□</span></div>
 <p><strong>注（最小原理）</strong>&emsp; 对 $-u$ 应用定理 7.1.5，即得对应的<strong>极小值原理</strong>：若具有平均值性质的连续函数 $u$ 在区域 $G$ 内部某点取到最小值，则 $u$ 必为常数。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.6<span class="env-title">（极值原理，第二版）</span></div>
+<div class="math-env is-thm" id="env-7-6"><div class="math-env-head">定理 7.6<span class="env-title">（极值原理，第二版）</span></div>
 <p>设 $G$ 是区域，$u, v : G \to \R$ 均连续且具有平均值性质，且对每个 $a \in \partial_\infty G$ 有
   \[
     \limsup_{z \to a} u(z) \le \liminf_{z \to a} v(z),
@@ -2808,12 +2790,39 @@ $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属�
 <p>令 $w = u - v$，则 $w$ 连续且具有平均值性质，且对每个 $a \in \partial_\infty G$ 有 $\limsup_{z \to a} w(z) \le 0$。只需证明 $w \le 0$（一旦 $w \le 0$，由定理 7.1.5 即知要么 $w &lt; 0$ 要么 $w \equiv 0$）。
   设 $M = \sup_{z \in G} w(z)$。若 $M &gt; 0$，取点列 $\{z_n\} \subset G$ 使 $w(z_n) \to M$。在紧空间 $\C_\infty$ 中取子列（仍记为 $\{z_n\}$）使 $z_n \to a \in G \cup \partial_\infty G$。若 $a \in \partial_\infty G$，则 $M = \lim w(z_n) \le \limsup_{z \to a} w(z) \le 0$，矛盾；故 $a \in G$ 且 $w(a) = M$。由定理 7.1.5 知 $w \equiv M &gt; 0$，但这与 $\limsup_{z \to b} w(z) \le 0$（$b \in \partial_\infty G$）矛盾。故 $M \le 0$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 7.7</div>
+<div class="math-env is-thm" id="env-7-7"><div class="math-env-head">推论 7.7</div>
 <p>设 $G$ 是有界区域，$w : \ol{G} \to \R$ 连续，在 $G$ 上具有平均值性质，且在 $\partial G$ 上恒为 $0$，则 $w \equiv 0$。</p>
 </div>
 <h3 class="math-sec" id="sec-7-2"><span class="sec-num">7.2</span>圆盘上的调和函数</h3>
 <p>下面我们在单位圆盘 $D = B(0; 1)$ 上显式求解 Dirichlet 问题：给定边界 $\partial D$ 上的连续实函数 $f$，构造 $\ol{D}$ 上连续、$D$ 上调和且在 $\partial D$ 上等于 $f$ 的函数 $u$。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 7.8<span class="env-title">（Poisson 核）</span></div>
+<p>在直接写出公式之前，不妨先看看<strong>如何用 Möbius 变换“猜出”这个构造</strong>。假设满足条件的解 $u$ 已经存在。由平均值定理（定理 7.1.3，对半径 $\rho \to 1^-$ 取极限），原点处的值直接由边界平均给出：
+\[
+  u(0) = \frac{1}{2\pi} \int_{-\pi}^{\pi} f(e^{is})\,\mathrm{d}s
+       = \frac{1}{2\pi i} \int_{|w|=1} f(w)\,\frac{\mathrm{d}w}{w}.
+\]
+要计算任意一点 $z = r e^{i\theta} \in D$ 处的值 $u(z)$，只需用第五章的单位圆盘自同构（命题 5.2.2）
+\[
+  \varphi_{-z}(w) = \frac{w + z}{1 + \ol{z} w}
+\]
+将 $0$ 映到 $z$（同时保持 $\partial D$ 及其定向）。由于解析映射与调和函数的复合仍调和，函数 $u \circ \varphi_{-z}$ 在 $\ol{D}$ 上连续且在 $D$ 上调和，对它在原点处应用平均值定理得
+\[
+  u(z) = (u \circ \varphi_{-z})(0)
+       = \frac{1}{2\pi i} \int_{|w|=1} f\bigl(\varphi_{-z}(w)\bigr)\,\frac{\mathrm{d}w}{w}.
+\]
+作变量替换 $\zeta = \varphi_{-z}(w) \in \partial D$，即 $w = \varphi_z(\zeta) = \dfrac{\zeta - z}{1 - \ol{z}\zeta}$。对数微分并利用单位圆周上 $\zeta\ol{\zeta} = 1$（从而 $1 - \ol{z}\zeta = \zeta\ol{(\zeta - z)}$），立得
+\[
+  \frac{\mathrm{d}w}{w}
+  = \left(\frac{1}{\zeta - z} + \frac{\ol{z}}{1 - \ol{z}\zeta}\right)\mathrm{d}\zeta
+  = \frac{1 - |z|^2}{(\zeta - z)(1 - \ol{z}\zeta)}\,\mathrm{d}\zeta
+  = \frac{1 - |z|^2}{|\zeta - z|^2}\,\frac{\mathrm{d}\zeta}{\zeta}.
+\]
+令 $\zeta = e^{it}$（此时 $\frac{\mathrm{d}\zeta}{\zeta} = i\,\mathrm{d}t$），并注意到 $|e^{it} - r e^{i\theta}|^2 = 1 - 2r\cos(\theta - t) + r^2$，便自然得到候选解的积分核：
+\[
+  u(r e^{i\theta})
+  = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{1 - r^2}{1 - 2r\cos(\theta - t) + r^2}\,f(e^{it})\,\mathrm{d}t.
+\]
+这正是下面的 Poisson 核。</p>
+<div class="math-env is-def" id="env-7-8"><div class="math-env-head">定义 7.8<span class="env-title">（Poisson 核）</span></div>
 <p>对 $0 \le r &lt; 1$ 与 $\theta \in \R$，定义<strong>Poisson 核</strong>为
   \[
     P_r(\theta) = \sum_{n=-\infty}^{\infty} r^{|n|} e^{i n \theta}.
@@ -2832,7 +2841,7 @@ $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属�
   = \frac{1 - r^2}{1 - 2r\cos\theta + r^2}
   = \frac{1 - |z|^2}{|1 - z|^2}.
 \]</p>
-<div class="math-env is-thm"><div class="math-env-head">命题 7.9<span class="env-title">（Poisson 核的性质）</span></div>
+<div class="math-env is-thm" id="env-7-9"><div class="math-env-head">命题 7.9<span class="env-title">（Poisson 核的性质）</span></div>
 <p>Poisson 核 $P_r(\theta)$ 满足：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2854,7 +2863,7 @@ $P_r(-\theta) = P_r(\theta)$，且对 $\theta \in (0, \pi]$ 是关于 $\theta$ �
   (b) 与 (c) 由 $P_r(\theta) = \frac{1 - r^2}{1 - 2r\cos\theta + r^2}$ 及分母 $= (1-r)^2 + 4r\sin^2(\theta/2) &gt; 0$ 立即看出。
   (d) 当 $\delta \le |\theta| \le \pi$ 时，$P_r(\theta) \le P_r(\delta) = \frac{1 - r^2}{1 - 2r\cos\delta + r^2} \to 0$（$r \to 1^-$）。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.10<span class="env-title">（单位圆盘上的 Dirichlet 问题与 Poisson 积分公式）</span></div>
+<div class="math-env is-thm" id="env-7-10"><div class="math-env-head">定理 7.10<span class="env-title">（单位圆盘上的 Dirichlet 问题与 Poisson 积分公式）</span></div>
 <p>设 $f : \partial D \to \R$ 连续。定义 $u : \ol{D} \to \R$ 为
   \[
     u(r e^{i\theta}) =
@@ -2890,7 +2899,7 @@ $P_r(-\theta) = P_r(\theta)$，且对 $\theta \in (0, \pi]$ 是关于 $\theta$ �
   第一段积分严格小于 $\frac{\eps}{2} \cdot \frac{1}{2\pi} \int_{-\pi}^{\pi} P_r(\theta - t)\,\mathrm{d}t = \frac{\eps}{2}$。在第二段中，因 $|\theta - \theta_0| &lt; \frac{\delta}{2}$ 且 $|t - \theta_0| \ge \delta$，有 $|\theta - t| \ge \frac{\delta}{2}$，故由命题 7.2.2 (c) 知 $P_r(\theta - t) \le P_r(\delta/2)$，从而第二段不超过 $2M P_r(\delta/2)$。由命题 7.2.2 (d)，当 $r$ 充分接近 $1$ 时 $2M P_r(\delta/2) &lt; \frac{\eps}{2}$。综上，当 $z \in \ol{D}$ 充分接近 $e^{i\theta_0}$ 时 $|u(z) - f(e^{i\theta_0})| &lt; \eps$，即 $u$ 在 $\ol{D}$ 上连续。</p>
 <span class="qed">□</span></div>
 <p>通过平移与伸缩 $z \mapsto a + R z$，立得一般圆盘上的版本：</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 7.11<span class="env-title">（一般圆盘的 Poisson 积分与 Schwarz 公式）</span></div>
+<div class="math-env is-thm" id="env-7-11"><div class="math-env-head">推论 7.11<span class="env-title">（一般圆盘的 Poisson 积分与 Schwarz 公式）</span></div>
 <p>设 $u : \ol{B}(a; R) \to \R$ 连续且在 $B(a; R)$ 上调和，则对 $0 \le r &lt; R$，
   \[
     u(a + r e^{i\theta})
@@ -2902,14 +2911,14 @@ $P_r(-\theta) = P_r(\theta)$，且对 $\theta \in (0, \pi]$ 是关于 $\theta$ �
   \]</p>
 </div>
 <p>借助圆盘上的 Dirichlet 问题解，我们现在可以补上平均值定理的逆定理。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.12<span class="env-title">（平均值性质的逆定理）</span></div>
+<div class="math-env is-thm" id="env-7-12"><div class="math-env-head">定理 7.12<span class="env-title">（平均值性质的逆定理）</span></div>
 <p>若连续函数 $u : G \to \R$ 具有平均值性质，则 $u$ 在 $G$ 上调和。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>调和性是局部性质。任取闭圆盘 $\ol{B}(a; R) \subset G$。由推论 7.2.4（由定理 7.2.3 平移伸缩而来），存在 $\ol{B}(a; R)$ 上的连续函数 $v$，在 $B(a; R)$ 上调和且在边界 $|z - a| = R$ 上与 $u$ 相等。于是 $w = u - v$ 在 $\ol{B}(a; R)$ 上连续、在 $B(a; R)$ 上具有平均值性质，且在边界上恒为 $0$。由推论 7.1.7 得 $w \equiv 0$，即 $u = v$ 在 $B(a; R)$ 上调和。</p>
 <span class="qed">□</span></div>
 <p>接下来推导非负调和函数最重要的定量估计与收敛定理。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.13<span class="env-title">（Harnack 不等式）</span></div>
+<div class="math-env is-thm" id="env-7-13"><div class="math-env-head">定理 7.13<span class="env-title">（Harnack 不等式）</span></div>
 <p>若 $u : \ol{B}(a; R) \to \R$ 连续、在 $B(a; R)$ 上调和且 $u \ge 0$，则对任意 $0 \le r &lt; R$ 与所有 $\theta \in \R$，有
   \[
     \frac{R - r}{R + r}\,u(a) \le u(a + r e^{i\theta}) \le \frac{R + r}{R - r}\,u(a).
@@ -2927,7 +2936,7 @@ $P_r(-\theta) = P_r(\theta)$，且对 $\theta \in (0, \pi]$ 是关于 $\theta$ �
   因 $u \ge 0$，将上式乘以 $\frac{1}{2\pi} u(a + R e^{it})$ 并对 $t \in [-\pi, \pi]$ 积分，利用推论 7.2.4 与平均值定理（定理 7.1.3）即得 Harnack 不等式。</p>
 <span class="qed">□</span></div>
 <p>记 $\mathrm{Har}(G)$ 为区域 $G$ 上全体调和函数组成的集合，视作 $C(G, \R)$（按紧集上一致收敛度量）的子空间。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.14<span class="env-title">（Harnack 定理）</span></div>
+<div class="math-env is-thm" id="env-7-14"><div class="math-env-head">定理 7.14<span class="env-title">（Harnack 定理）</span></div>
 <p>设 $G$ 是区域。</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2960,7 +2969,7 @@ $\mathrm{Har}(G)$ 在 $C(G, \R)$ 中闭（因而是完备度量空间）。
 <span class="qed">□</span></div>
 <h3 class="math-sec" id="sec-7-3"><span class="sec-num">7.3</span>次调和与超调和函数</h3>
 <p>为了在一般区域上求解 Dirichlet 问题，我们引入次调和函数，并建立 Perron 方法。本节中为简洁起见，仅讨论<strong>连续的</strong>次调和与超调和函数（Conway 亦采用此约定）。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 7.15</div>
+<div class="math-env is-def" id="env-7-15"><div class="math-env-head">定义 7.15</div>
 <p>设 $G$ 是开集，连续函数 $\varphi : G \to \R$ 称为<strong>次调和</strong>（<em>subharmonic</em>）的，若对每一点 $a \in G$ 与每个满足 $\ol{B}(a; r) \subset G$ 的 $r &gt; 0$，都有
   \[
     \varphi(a) \le \frac{1}{2\pi} \int_0^{2\pi} \varphi(a + r e^{i\theta})\,\mathrm{d}\theta.
@@ -2969,7 +2978,7 @@ $\mathrm{Har}(G)$ 在 $C(G, \R)$ 中闭（因而是完备度量空间）。
 </div>
 <p>显然，连续函数 $u$ 调和当且仅当它同时是次调和与超调和的；此外若 $f$ 解析，则 $|f|$ 与 $\log|f|$（在 $f \neq 0$ 处）都是次调和的。</p>
 <p>完全重复定理 7.1.5 与定理 7.1.6 的证明（只需把等号替换为相应的不等号），立得次调和与超调和函数的极值原理：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.16<span class="env-title">（极值原理，第三、四版）</span></div>
+<div class="math-env is-thm" id="env-7-16"><div class="math-env-head">定理 7.16<span class="env-title">（极值原理，第三、四版）</span></div>
 <p>设 $G$ 是区域。</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -2981,7 +2990,7 @@ $\mathrm{Har}(G)$ 在 $C(G, \R)$ 中闭（因而是完备度量空间）。
 </ol>
 </div>
 <p>次调和函数有一个非常直观的“用调和函数从上方压住”的刻画：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.17<span class="env-title">（次调和函数的比较刻画）</span></div>
+<div class="math-env is-thm" id="env-7-17"><div class="math-env-head">定理 7.17<span class="env-title">（次调和函数的比较刻画）</span></div>
 <p>连续函数 $\varphi : G \to \R$ 是次调和的，当且仅当对每个满足 $\ol{G}_1 \subset G$ 的有界子区域 $G_1$，以及每个在 $\ol{G}_1$ 上连续、在 $G_1$ 上调和的函数 $u_1$，只要 $\varphi \le u_1$ 在 $\partial G_1$ 上成立，就有 $\varphi \le u_1$ 在 $G_1$ 上成立。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -2995,7 +3004,7 @@ $\mathrm{Har}(G)$ 在 $C(G, \R)$ 中闭（因而是完备度量空间）。
 <span class="qed">□</span></div>
 <p><strong>注</strong>&emsp; 上述充分性证明只用到了 $G_1$ 为开圆盘的情形，因此次调和性也是局部性质：只需对每一点 $a \in G$ 存在 $r_a &gt; 0$ 使平均值不等式对所有 $0 &lt; r &lt; r_a$ 成立即可。</p>
 <p>利用定理 7.3.3 立即得到构造新次调和函数的两个核心操作：</p>
-<div class="math-env is-thm"><div class="math-env-head">推论 7.18</div>
+<div class="math-env is-thm" id="env-7-18"><div class="math-env-head">推论 7.18</div>
 <ol>
 <li><strong>(a)</strong> 
 若 $\varphi_1, \varphi_2$ 在 $G$ 上次调和，则 $\varphi(z) := \max\{\varphi_1(z), \varphi_2(z)\}$ 在 $G$ 上次调和。
@@ -3015,7 +3024,7 @@ $\mathrm{Har}(G)$ 在 $C(G, \R)$ 中闭（因而是完备度量空间）。
   \]
   由定理 7.3.3 后的注可知 $\varphi'$ 在 $G$ 上次调和。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">定义 7.19<span class="env-title">（Perron 族）</span></div>
+<div class="math-env is-def" id="env-7-19"><div class="math-env-head">定义 7.19<span class="env-title">（Perron 族）</span></div>
 <p>设 $G$ 是区域，$f : \partial_\infty G \to \R$ 是连续实函数。定义<strong>Perron 族</strong> $\mathscr{P}(f, G)$ 为所有满足下列条件的函数 $\varphi : G \to \R$ 的集合：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -3031,7 +3040,7 @@ $\varphi$ 在 $G$ 上次调和；
   u(z) := \sup\{\varphi(z) : \varphi \in \mathscr{P}(f, G)\}, \qquad z \in G
 \]
 良定义且满足 $m \le u(z) \le M$，称为与 $(f, G)$ 伴随的<strong>Perron 函数</strong>。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.20<span class="env-title">（Perron 函数的调和性）</span></div>
+<div class="math-env is-thm" id="env-7-20"><div class="math-env-head">定理 7.20<span class="env-title">（Perron 函数的调和性）</span></div>
 <p>对任意区域 $G$ 与连续函数 $f : \partial_\infty G \to \R$，Perron 函数 $u(z) = \sup\{\varphi(z) : \varphi \in \mathscr{P}(f, G)\}$ 在 $G$ 上调和。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -3050,11 +3059,11 @@ $\varphi$ 在 $G$ 上次调和；
 <p><strong>注（去心圆盘反例）</strong>&emsp; Perron 函数 $u$ 总是调和的，但它未必满足边界条件 $\lim_{z \to a} u(z) = f(a)$！例如取去心单位圆盘 $G = B(0; 1) \setminus \{0\}$，令 $f(0) = 1$、$f(z) = 0$（$|z| = 1$）。若存在 $G$ 上有界调和函数 $u$ 满足 $\lim_{z \to w} u(z) = 0$（$|w| = 1$）且 $\lim_{z \to 0} u(z) = 1$，则对任意 $\eps &gt; 0$，函数 $u(z) + \eps \log|z|$ 在 $G$ 上调和，在 $|z| = 1$ 处趋于 $0$，在 $z \to 0$ 时趋于 $-\infty$，由极值原理得 $u(z) \le -\eps \log|z|$；令 $\eps \to 0^+$ 得 $u(z) \le 0$，与 $\lim_{z \to 0} u(z) = 1$ 矛盾。因此 $G$ 上无解。</p>
 <h3 class="math-sec" id="sec-7-4"><span class="sec-num">7.4</span>Dirichlet 问题</h3>
 <p>上一节的反例表明，Dirichlet 问题能否对任意连续边值求解，取决于区域 $G$ 的边界几何性质。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 7.21<span class="env-title">（Dirichlet 区域）</span></div>
+<div class="math-env is-def" id="env-7-21"><div class="math-env-head">定义 7.21<span class="env-title">（Dirichlet 区域）</span></div>
 <p>称区域 $G$ 为<strong>Dirichlet 区域</strong>，若对每个连续函数 $f : \partial_\infty G \to \R$，都存在唯一的连续函数 $u : \ol{G} \to \R$（闭包在 $\C_\infty$ 中取），使 $u$ 在 $G$ 上调和且 $u|_{\partial_\infty G} = f$。</p>
 </div>
 <p>为判定 Perron 函数何时在边界点 $a \in \partial_\infty G$ 处取到正确的边界值，引入局部的“障壁函数”。记 $G(a; r) = G \cap B_\infty(a; r)$（当 $a \in \C$ 时即 $G \cap B(a; r)$）。</p>
-<div class="math-env is-def"><div class="math-env-head">定义 7.22<span class="env-title">（障壁 / Barrier）</span></div>
+<div class="math-env is-def" id="env-7-22"><div class="math-env-head">定义 7.22<span class="env-title">（障壁 / Barrier）</span></div>
 <p>设 $G$ 是区域，$a \in \partial_\infty G$。称一族函数 $\{\psi_r : r &gt; 0\}$ 为 $G$ 在 $a$ 处的<strong>障壁</strong>（<em>barrier</em>），若对每个 $r &gt; 0$：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -3077,7 +3086,7 @@ $\lim_{z \to a} \psi_r(z) = 0$；
   \end{cases}
 \]
 容易验证 $\widetilde{\psi}_r$ 在 $G$ 上连续且<strong>超调和</strong>（在 $G(a; r)$ 内是两个超调和函数 $\psi_r$ 与 $1$ 的极小值；在 $G \cap \partial B_\infty(a; r)$ 上值为 $1$ 而周围 $\le 1$，局部平均值不等式自然成立），且满足 $0 &lt; \widetilde{\psi}_r \le 1$ 与 $\lim_{z \to a} \widetilde{\psi}_r(z) = 0$。</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.23</div>
+<div class="math-env is-thm" id="env-7-23"><div class="math-env-head">定理 7.23</div>
 <p>设 $G$ 是区域，$a \in \partial_\infty G$，且 $G$ 在 $a$ 处存在障壁 $\{\psi_r\}$。若 $f : \partial_\infty G \to \R$ 连续，$u$ 是与 $(f, G)$ 伴随的 Perron 函数，则
   \[
     \lim_{z \to a} u(z) = f(a).
@@ -3092,7 +3101,7 @@ $\lim_{z \to a} \psi_r(z) = 0$；
 <p><strong>上界：</strong>对任意 $\varphi \in \mathscr{P}(f, G)$，比较次调和函数 $\varphi$ 与超调和函数 $M\widetilde{\psi} + \eps$ 在 $\partial_\infty G$ 上的边界行为：对 $w \in \partial_\infty G \cap B_\infty(a; r)$，有 $\limsup_{z \to w} \varphi(z) \le f(w) &lt; \eps \le \liminf_{z \to w}(M\widetilde{\psi}(z) + \eps)$；对 $w \in \partial_\infty G \setminus B_\infty(a; r)$，有 $\limsup_{z \to w} \varphi(z) \le f(w) \le M &lt; M + \eps = \liminf_{z \to w}(M\widetilde{\psi}(z) + \eps)$。由极值原理（定理 7.3.2 (b)）得 $\varphi(z) \le M\widetilde{\psi}(z) + \eps$。对 $\varphi \in \mathscr{P}(f, G)$ 取上确界得 $u(z) \le M\widetilde{\psi}(z) + \eps$。</p>
 <p>合并上下界得 $-M\widetilde{\psi}(z) - \eps \le u(z) \le M\widetilde{\psi}(z) + \eps$。因 $\lim_{z \to a} \widetilde{\psi}(z) = 0$ 且 $\eps &gt; 0$ 任意，故 $\lim_{z \to a} u(z) = 0 = f(a)$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 7.24</div>
+<div class="math-env is-thm" id="env-7-24"><div class="math-env-head">推论 7.24</div>
 <p>区域 $G$ 是 Dirichlet 区域，当且仅当 $G$ 在 $\partial_\infty G$ 的每一点处都存在障壁。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -3100,13 +3109,13 @@ $\lim_{z \to a} \psi_r(z) = 0$；
   ($\Rightarrow$) 若 $G$ 是 Dirichlet 区域，对 $a \in \partial_\infty G$ 与 $r &gt; 0$，取连续函数 $f : \partial_\infty G \to [0, 1]$ 使 $f(a) = 0$ 且在 $\partial_\infty G \setminus B_\infty(a; r)$ 上 $f \equiv 1$（当 $a \in \C$ 时可取 $f(z) = \min\{|z - a|/r, 1\}$）。记对应的 Dirichlet 解为 $u$，由极值原理知 $0 &lt; u &lt; 1$ 于 $G$；令 $\psi_r$ 为 $G(a; r)$ 上以 $u$（在 $G \cap \partial B_\infty(a; r)$ 上改成 $1$）为边值的解——更简单地，直接用 $u$ 自身经适当缩放（在 $\partial G(a; r) \cap G$ 上 $u$ 有正下界，或直接由 $G$ 为 Dirichlet 区域构造正调和函数 $\psi_r$）即得障壁（实际上，把 $u$ 限制在 $G(a; r)$ 上并取 $\widetilde{\psi}_r$ 即可在定理 7.4.3 证明中发挥同样作用；若要严格满足定义 7.4.2 (c)，只需在 $G(a; r)$ 上取 Perron 解对应边值 $0$（在 $\partial_\infty G \cap B_\infty(a; r)$ 上）与 $1$（在 $G \cap \partial B_\infty(a; r)$ 上）即可）。</p>
 <span class="qed">□</span></div>
 <p>为了得到易于检验的几何充分条件，我们需要下面这个拓扑引理。</p>
-<div class="math-env is-thm"><div class="math-env-head">引理 7.25</div>
+<div class="math-env is-thm" id="env-7-25"><div class="math-env-head">引理 7.25</div>
 <p>设 $G$ 是 $\C$ 中的区域，$S$ 是 $\C_\infty \setminus G$ 的闭连通子集，满足 $\infty \in S$ 且 $S \cap \partial_\infty G = \{a\}$（或者更一般地，只要 $S$ 是 $\C_\infty \setminus G$ 的一个含 $\infty$ 的闭连通子集）。若 $G_0$ 是 $\C_\infty \setminus S$ 中包含 $G$ 的连通分支，则 $G_0$ 是 $\C$ 中的单连通区域。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
 <p>因 $\infty \in S$，故 $G_0 \subset \C$ 是平面上的区域。设 $G_0, G_1, \dots$ 为 $\C_\infty \setminus S$ 的全部连通分支。对每个 $n \ge 1$，有 $\partial_\infty G_n \subset S$，故 $G_n \cup S = \ol{G}_n \cup S$ 连通；由于这些连通集都包含公共集合 $S$，它们的并 $\C_\infty \setminus G_0 = S \cup \bigcup_{n \ge 1} (G_n \cup S)$ 也是连通的。在复平面中，补集 $\C_\infty \setminus G_0$ 连通等价于 $G_0$ 单连通。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.26<span class="env-title">（障壁的几何充分条件）</span></div>
+<div class="math-env is-thm" id="env-7-26"><div class="math-env-head">定理 7.26<span class="env-title">（障壁的几何充分条件）</span></div>
 <p>设 $G$ 是 $\C$ 中的区域，$a \in \partial_\infty G$。若 $\C_\infty \setminus G$ 中包含 $a$ 的连通分支不是单点集，则 $G$ 在 $a$ 处存在障壁。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -3146,7 +3155,7 @@ $\lim_{z \to a} \psi_r(z) = 0$；
   \]
   同理，位于下方的区间之和也在 $x + iy \to ic$ 时趋于 $0$。于是 $\lim_{w \to ic} (h(w) - h_k(w)) = 0$，从而 $\lim_{w \to ic} h(w) = \pi$，即 $\lim_{z \to z_0} \psi_r(z) = 1$。综上，$\{\psi_r\}$ 是 $G$ 在 $0$ 处的障壁。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">推论 7.27</div>
+<div class="math-env is-thm" id="env-7-27"><div class="math-env-head">推论 7.27</div>
 <ol>
 <li><strong>(a)</strong> 
 若区域 $G$ 满足 $\C_\infty \setminus G$ 的任何连通分支都不退化为单点，则 $G$ 是 Dirichlet 区域。
@@ -3158,7 +3167,7 @@ $\lim_{z \to a} \psi_r(z) = 0$；
 </div>
 <p><strong>注</strong>&emsp; 定理 7.4.6 的逆命题不成立：即使 $a$ 是 $\C_\infty \setminus G$ 的一个孤立单点分支，只要周围有足够“稠密”的边界弧环绕 $a$，仍可能存在障壁（见 Conway 第十章第 4 节末的反例）。</p>
 <h3 class="math-sec" id="sec-7-5"><span class="sec-num">7.5</span>Green 函数</h3>
-<div class="math-env is-def"><div class="math-env-head">定义 7.28<span class="env-title">（Green 函数）</span></div>
+<div class="math-env is-def" id="env-7-28"><div class="math-env-head">定义 7.28<span class="env-title">（Green 函数）</span></div>
 <p>设 $G$ 是 $\C$ 中的区域，$a \in G$。称函数 $g_a : G \setminus \{a\} \to \R$ 为 $G$ 的以 $a$ 为奇点的<strong>Green 函数</strong>，若满足：</p>
 <ol>
 <li><strong>(a)</strong> 
@@ -3185,7 +3194,7 @@ $g_a(z) + \log|z - a|$ 在 $a$ 的某个圆盘邻域内可延拓为调和函数�
 </li>
 </ol>
 <p>对于单位圆盘 $D$，以 $0$ 为奇点的 Green 函数显然是 $g_0(z) = -\log|z|$。更一般地：</p>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.29</div>
+<div class="math-env is-thm" id="env-7-29"><div class="math-env-head">定理 7.29</div>
 <p>若 $G$ 是有界 Dirichlet 区域，则对每一点 $a \in G$，$G$ 都存在以 $a$ 为奇点的 Green 函数。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
@@ -3195,7 +3204,7 @@ $g_a(z) + \log|z - a|$ 在 $a$ 的某个圆盘邻域内可延拓为调和函数�
   \]
   直接验证即知 $g_a$ 满足定义 7.5.1 的 (a)–(c)。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-thm"><div class="math-env-head">定理 7.30<span class="env-title">（Green 函数的共形不变性）</span></div>
+<div class="math-env is-thm" id="env-7-30"><div class="math-env-head">定理 7.30<span class="env-title">（Green 函数的共形不变性）</span></div>
 <p>设 $G, \Omega$ 是区域，$f : G \to \Omega$ 是共形等价映射（即一一且满的解析函数），$a \in G$，$\alpha = f(a)$。若 $g_a$ 与 $\gamma_\alpha$ 分别是 $G$ 与 $\Omega$ 上以 $a$ 和 $\alpha$ 为奇点的 Green 函数，则
   \[
     g_a(z) = \gamma_\alpha\bigl(f(z)\bigr), \qquad z \in G \setminus \{a\}.
