@@ -448,6 +448,7 @@ def main():
   <div class="math-layout">
     {sidebar_html}
     <div class="math-content">
+      <a class="back-link" href="../../notes.html">← 返回 Notes</a>
       <div class="reader-head">
         <h1>{html.escape(title)}</h1>
         <a class="btn" href="{pdf_name}" download>下载 PDF</a>

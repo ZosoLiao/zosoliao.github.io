@@ -160,6 +160,22 @@ main.is-entering{opacity:0;transform:translateY(8px)}
   main.is-leaving,main.is-entering{opacity:1;transform:none}
 }
 
+.back-link{
+  display:inline-flex;align-items:center;gap:6px;
+  align-self:flex-start;
+  margin:0 0 14px;
+  padding:4px 12px 4px 10px;
+  border:1px solid var(--line);border-radius:999px;
+  background:var(--card);color:var(--muted);
+  font-size:.82rem;font-weight:500;line-height:1.4;
+  text-decoration:none;
+  transition:color .15s ease,border-color .15s ease,background .15s ease;
+}
+.back-link:hover{
+  color:var(--accent);border-color:var(--accent);background:var(--accent-soft);
+  text-decoration:none;
+}
+
 footer{
   margin-top:auto;padding-top:26px;border-top:1px solid var(--line);
   color:var(--muted);font-size:.78rem;letter-spacing:.02em;
