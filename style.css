@@ -192,6 +192,46 @@ footer{
   }
 }
 
+/* ---------- 内页空白横幅 ---------- */
+.page-banner{
+  width:100vw;
+  margin-left:calc(50% - 50vw);
+  margin-top:-42px;
+  margin-bottom:30px;
+  background:var(--surface);
+  border-bottom:1px solid var(--line);
+}
+.page-banner-inner{
+  max-width:920px;
+  margin:0 auto;
+  padding:42px 24px 34px;
+  display:flex;
+  align-items:baseline;
+  gap:12px;
+  flex-wrap:wrap;
+}
+.page-banner h1{
+  margin:0;
+  font-family:var(--serif);
+  font-size:clamp(1.75rem,3.4vw,2.25rem);
+  color:var(--heading);
+  line-height:1.2;
+}
+.page-banner-sub{
+  font-size:.9rem;
+  color:var(--muted);
+  letter-spacing:.04em;
+}
+@media (max-width:560px){
+  .page-banner{
+    margin-top:-28px;
+    margin-bottom:22px;
+  }
+  .page-banner-inner{
+    padding:30px 18px 24px;
+  }
+}
+
 /* ---------- 首页双栏简介 ---------- */
 .profile-grid{
   display:grid;
