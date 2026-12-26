@@ -1,0 +1,193 @@
+/* 无刷新平滑切换：点击站内链接时只替换 <main> 并保留顶栏 */
+(function () {
+  'use strict';
+
+  if (location.protocol === 'file:' || !window.fetch || !window.history || !window.DOMParser) return;
+
+  var scriptEl = document.currentScript || document.querySelector('script[src*="assets/nav.js"]');
+  var siteBase = scriptEl ? new URL('../', scriptEl.src).href : location.origin + '/';
+  var cache = new Map();
+  var busy = false;
+  var navToken = 0;
+
+  function isSkippable(a, e) {
+    if (!a || !a.href) return true;
+    if (e && (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey)) return true;
+    if (a.hasAttribute('download')) return true;
+    if (a.target && a.target !== '_self') return true;
+    var url = new URL(a.href, location.href);
+    if (url.origin !== location.origin) return true;
+    if (/\.pdf($|[?#])/i.test(url.pathname)) return true;
+    if (url.pathname === location.pathname && url.search === location.search && url.hash) return true;
+    return !/\.html?$|\/$/i.test(url.pathname);
+  }
+
+  function resolveUrl(raw, baseUrl) {
+    if (!raw || /^(https?:|data:|mailto:|tel:|javascript:|#)/i.test(raw)) return raw;
+    try {
+      return new URL(raw, baseUrl).href;
+    } catch (err) {
+      return raw;
+    }
+  }
+
+  function rewriteRelativeAttrs(root, baseUrl) {
+    root.querySelectorAll('[href]').forEach(function (el) {
+      var v = el.getAttribute('href');
+      if (v) el.setAttribute('href', resolveUrl(v, baseUrl));
+    });
+    root.querySelectorAll('[src]').forEach(function (el) {
+      var v = el.getAttribute('src');
+      if (v) el.setAttribute('src', resolveUrl(v, baseUrl));
+    });
+  }
+
+  function updateHeader(nextDoc, targetUrl) {
+    var nextNav = nextDoc.querySelector('.site-nav');
+    var curNav = document.querySelector('.site-nav');
+    if (!nextNav || !curNav) return;
+    var curLinks = curNav.querySelectorAll('a');
+    var nextLinks = nextNav.querySelectorAll('a');
+    var activeHref = '';
+    nextLinks.forEach(function (a) {
+      if (a.getAttribute('aria-current') === 'page') {
+        activeHref = new URL(a.getAttribute('href'), targetUrl).pathname;
+      }
+    });
+    curLinks.forEach(function (a) {
+      var p = new URL(a.href, location.href).pathname;
+      if (activeHref && p === activeHref) {
+        a.setAttribute('aria-current', 'page');
+      } else {
+        a.removeAttribute('aria-current');
+      }
+    });
+  }
+
+  function runScript(url) {
+    return new Promise(function (resolve) {
+      var s = document.createElement('script');
+      s.src = url;
+      s.async = false;
+      s.onload = s.onerror = function () {
+        s.remove();
+        resolve();
+      };
+      document.body.appendChild(s);
+    });
+  }
+
+  function fetchHtml(url) {
+    var key = url.split('#')[0];
+    if (cache.has(key)) return cache.get(key);
+    var p = fetch(key, { credentials: 'same-origin' }).then(function (res) {
+      if (!res.ok) throw new Error('HTTP ' + res.status);
+      return res.text();
+    }).catch(function (err) {
+      cache.delete(key);
+      throw err;
+    });
+    cache.set(key, p);
+    return p;
+  }
+
+  function sleep(ms) {
+    return new Promise(function (resolve) { setTimeout(resolve, ms); });
+  }
+
+  async function navigate(targetUrl, pushState) {
+    var token = ++navToken;
+    var curMain = document.querySelector('main');
+    if (!curMain) {
+      location.href = targetUrl;
+      return;
+    }
+
+    var startFade = sleep(150);
+    curMain.classList.add('is-leaving');
+
+    var html;
+    try {
+      html = await fetchHtml(targetUrl);
+    } catch (err) {
+      location.href = targetUrl;
+      return;
+    }
+
+    await startFade;
+    if (token !== navToken) return;
+
+    var doc = new DOMParser().parseFromString(html, 'text/html');
+    var nextMain = doc.querySelector('main');
+    if (!nextMain) {
+      location.href = targetUrl;
+      return;
+    }
+
+    rewriteRelativeAttrs(nextMain, targetUrl);
+    nextMain.classList.add('is-entering');
+
+    document.title = doc.title || document.title;
+    updateHeader(doc, targetUrl);
+    curMain.replaceWith(nextMain);
+
+    // 规范化顶栏链接，避免跨目录切换后相对路径偏移
+    var header = document.querySelector('.site-header');
+    if (header) rewriteRelativeAttrs(header, location.href);
+
+    if (pushState) {
+      history.pushState({ spa: true }, '', targetUrl);
+    }
+
+    var hashIdx = targetUrl.indexOf('#');
+    if (hashIdx >= 0) {
+      var targetEl = document.getElementById(targetUrl.slice(hashIdx + 1));
+      if (targetEl) targetEl.scrollIntoView();
+      else window.scrollTo(0, 0);
+    } else {
+      window.scrollTo(0, 0);
+    }
+
+    requestAnimationFrame(function () {
+      requestAnimationFrame(function () {
+        nextMain.classList.remove('is-entering');
+      });
+    });
+
+    // 重新触发当前页需要的脚本
+    if (nextMain.querySelector('#friends, [data-copy-target]')) {
+      await runScript(new URL('assets/links.js', siteBase).href);
+    }
+    if (nextMain.querySelector('.comments')) {
+      await runScript(new URL('assets/comments.js', siteBase).href);
+    }
+  }
+
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a');
+    if (isSkippable(a, e)) return;
+    var url = new URL(a.href, location.href).href;
+    if (url.split('#')[0] === location.href.split('#')[0]) return;
+    e.preventDefault();
+    if (busy) return;
+    busy = true;
+    navigate(url, true).finally(function () { busy = false; });
+  });
+
+  // 悬停时预加载，切换更跟手
+  document.addEventListener('pointerover', function (e) {
+    var a = e.target.closest('a');
+    if (!a || isSkippable(a, null)) return;
+    var url = new URL(a.href, location.href).href;
+    if (url.split('#')[0] === location.href.split('#')[0]) return;
+    fetchHtml(url).catch(function () {});
+  }, { passive: true });
+
+  window.addEventListener('popstate', function () {
+    navigate(location.href, false);
+  });
+
+  // 初始化时先把当前页顶栏链接固化为绝对 URL，方便在任意深度目录间切换
+  var initHeader = document.querySelector('.site-header');
+  if (initHeader) rewriteRelativeAttrs(initHeader, location.href);
+})();

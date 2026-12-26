@@ -1,9 +1,9 @@
 :root{
-  --bg:#faf7f1;
+  --bg:#ffffff;
   --card:#ffffff;
   --fg:#2b2724;
   --muted:#6f6659;
-  --line:#ece5d9;
+  --line:#eaeaea;
   --accent:#b4552a;
   --radius:16px;
 }
@@ -318,3 +318,12 @@ footer{
   text-align:center;
 }
 .epigraph p{margin:0;color:inherit}
+
+/* 页面内部平滑切换 */
+main{transition:opacity .18s ease,transform .18s ease}
+main.is-leaving{opacity:0;transform:translateY(6px)}
+main.is-entering{opacity:0;transform:translateY(8px)}
+@media (prefers-reduced-motion:reduce){
+  main{transition:none}
+  main.is-leaving,main.is-entering{opacity:1;transform:none}
+}
