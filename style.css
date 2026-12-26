@@ -533,3 +533,93 @@ footer{
   font-size:1.3rem;font-weight:700;letter-spacing:.22em;
   text-shadow:0 2px 12px rgba(0,0,0,.22);
 }
+
+/* ---------- 网页版数学笔记（HTML + KaTeX） ---------- */
+.math-article{max-width:50em;margin:0 auto}
+.math-article .reader-head{margin-bottom:6px}
+.math-body{font-size:1rem;line-height:1.9;color:var(--fg)}
+.math-body p{color:var(--fg);margin:0 0 .95em;text-indent:0}
+.math-body h2.math-ch{
+  font-family:var(--serif);font-size:1.55rem;font-weight:700;
+  color:var(--heading);letter-spacing:0;text-transform:none;
+  margin:2.6em 0 .9em;padding-bottom:.35em;border-bottom:1px solid var(--line);
+  scroll-margin-top:80px;
+}
+.math-body h2.math-ch .ch-num{
+  display:block;font-family:-apple-system,sans-serif;font-size:.76rem;
+  font-weight:600;letter-spacing:.12em;color:var(--accent);margin-bottom:4px;
+}
+.math-body h3.math-sec{
+  font-size:1.18rem;font-weight:700;color:var(--heading);
+  margin:2em 0 .75em;scroll-margin-top:80px;
+}
+.math-body h4.math-subsec{
+  font-size:1.02rem;font-weight:600;color:var(--heading);
+  margin:1.5em 0 .6em;scroll-margin-top:80px;
+}
+.math-body .sec-num{color:var(--accent);margin-right:.45em;font-variant-numeric:tabular-nums}
+.math-toc{
+  border:1px solid var(--line);border-radius:10px;
+  background:var(--surface);padding:12px 18px;margin:4px 0 24px;
+}
+.math-toc summary{
+  cursor:pointer;font-size:.86rem;font-weight:600;color:var(--heading);
+  list-style:none;display:flex;align-items:center;gap:6px;
+}
+.math-toc summary::-webkit-details-marker{display:none}
+.math-toc summary::before{content:"▸";color:var(--accent);font-size:.8rem;transition:transform .15s}
+.math-toc[open] summary::before{transform:rotate(90deg)}
+.math-toc ul{list-style:none;margin:10px 0 2px;padding:0}
+.math-toc li{margin:4px 0;font-size:.88rem;line-height:1.55}
+.math-toc li.toc-sec{padding-left:1.3em;font-size:.83rem}
+.math-toc a{color:var(--fg)}
+.math-toc a:hover{color:var(--accent);text-decoration:none}
+
+.math-env{
+  margin:1.25em 0;padding:14px 18px 10px;
+  border:1px solid var(--line);border-left:3px solid var(--accent);
+  border-radius:0 10px 10px 0;background:var(--surface);
+}
+.math-env.is-thm{
+  border-left-color:var(--accent);
+  background:color-mix(in srgb,var(--accent-soft) 55%,var(--card));
+}
+.math-env.is-def{
+  border-left-color:color-mix(in srgb,var(--muted) 75%,var(--accent));
+  background:var(--surface);
+}
+.math-env-head{
+  font-size:.9rem;font-weight:700;color:var(--heading);
+  margin:0 0 .45em;letter-spacing:.01em;
+}
+.math-env-head .env-title{font-weight:500;color:var(--muted);margin-left:.35em}
+.math-env p:last-child,.math-env ul:last-child,.math-env ol:last-child{margin-bottom:0}
+
+.math-proof{
+  margin:1em 0 1.4em;padding:2px 0 2px 16px;
+  border-left:2px solid var(--line);
+}
+.math-proof-head{font-weight:700;color:var(--heading);margin-right:.45em;font-size:.94rem}
+.math-proof .qed{
+  display:block;text-align:right;color:var(--muted);font-size:.9rem;margin-top:2px;
+}
+
+.math-body ol,.math-body ul{margin:.4em 0 1em;padding-left:1.5em}
+.math-body li{margin:.3em 0;color:var(--fg)}
+.math-body .katex-display{
+  overflow-x:auto;overflow-y:hidden;padding:6px 2px;margin:.8em 0;
+}
+.math-body table.math-table{
+  border-collapse:collapse;margin:1em auto;font-size:.92rem;
+}
+.math-body table.math-table td,.math-body table.math-table th{
+  border:1px solid var(--line);padding:6px 12px;text-align:center;
+}
+.math-diagram-note{
+  margin:1em 0;padding:12px 16px;
+  border:1px dashed var(--line);border-radius:8px;
+  background:var(--surface);color:var(--muted);
+  font-size:.86rem;text-align:center;
+}
+.math-diagram-note a{color:var(--accent)}
+.math-center{text-align:center}
