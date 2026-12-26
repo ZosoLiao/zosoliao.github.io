@@ -158,6 +158,9 @@
     if (nextMain.querySelector('#friends, [data-copy-target]')) {
       await runScript(new URL('assets/links.js', siteBase).href);
     }
+    if (nextMain.querySelector('.pdf-viewer')) {
+      await runScript(new URL('assets/pdf-viewer.js', siteBase).href);
+    }
     if (nextMain.querySelector('.comments')) {
       await runScript(new URL('assets/comments.js', siteBase).href);
     }

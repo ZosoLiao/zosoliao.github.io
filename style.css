@@ -460,3 +460,55 @@ footer{
   .brand strong{display:none}
   .site-nav a{padding:0 6px;font-size:.78rem}
 }
+
+/* 站内 PDF.js 阅读器 */
+.pdf-viewer{
+  display:flex;flex-direction:column;gap:0;
+  border:1px solid var(--line);border-radius:12px;
+  background:var(--surface);overflow:hidden;
+}
+.pdf-toolbar{
+  position:sticky;top:60px;z-index:10;
+  display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  padding:8px 14px;
+  background:color-mix(in srgb,var(--card) 94%,transparent);
+  backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.pdf-nav,.pdf-zoom{display:flex;align-items:center;gap:6px}
+.pdf-btn{
+  min-width:30px;height:30px;padding:0 8px;
+  border:1px solid var(--line);border-radius:7px;
+  background:var(--card);color:var(--fg);
+  font:inherit;font-size:.86rem;line-height:1;
+  cursor:pointer;transition:border-color .15s,color .15s,background .15s;
+}
+.pdf-btn:hover:not(:disabled){border-color:var(--accent);color:var(--accent);background:var(--accent-soft)}
+.pdf-btn:disabled{opacity:.4;cursor:default}
+.pdf-fit-btn{font-size:.76rem;padding:0 10px}
+.pdf-page-stat{display:inline-flex;align-items:center;gap:5px;font-size:.82rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pdf-page-input{
+  width:46px;height:28px;padding:0 6px;text-align:center;
+  border:1px solid var(--line);border-radius:6px;
+  background:var(--card);color:var(--fg);font:inherit;font-size:.82rem;
+}
+.pdf-scale-label{min-width:56px;text-align:center;font-size:.78rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.pdf-stage{
+  display:flex;flex-direction:column;align-items:center;gap:18px;
+  padding:20px 12px 26px;overflow-x:auto;min-height:420px;
+}
+.pdf-page-box{
+  position:relative;flex:none;scroll-margin-top:116px;
+  background:#fff;border-radius:6px;
+  box-shadow:0 4px 18px rgba(18,44,64,.10);
+  display:flex;align-items:center;justify-content:center;
+  overflow:hidden;
+}
+.pdf-page-box canvas{display:block;max-width:none}
+.pdf-page-ph{font-size:.85rem;color:#9aa8b4;font-variant-numeric:tabular-nums}
+.pdf-loading,.pdf-fallback{padding:56px 16px;color:var(--muted);font-size:.9rem;text-align:center}
+@media (max-width:560px){
+  .pdf-toolbar{top:54px;padding:7px 10px}
+  .pdf-scale-label{display:none}
+  .pdf-stage{padding:14px 8px 20px;gap:12px}
+}
