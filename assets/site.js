@@ -101,9 +101,41 @@
     update();
   }
 
+  function initIntroLangToggle() {
+    var btn = document.getElementById('intro-lang-toggle');
+    var heading = document.getElementById('intro-heading');
+    var zh = document.querySelector('[data-intro-lang="zh"]');
+    var en = document.querySelector('[data-intro-lang="en"]');
+    if (!btn || !zh || !en) return;
+
+    function getLang() {
+      var saved = null;
+      try { saved = localStorage.getItem('introLang'); } catch (e) {}
+      return saved === 'en' ? 'en' : 'zh';
+    }
+
+    function applyLang(lang) {
+      var isEn = lang === 'en';
+      zh.hidden = isEn;
+      en.hidden = !isEn;
+      if (heading) heading.textContent = isEn ? 'About' : '关于';
+      btn.textContent = isEn ? '中文' : 'EN';
+      btn.setAttribute('aria-label', isEn ? '切换为中文' : 'Switch to English');
+      btn.title = isEn ? '切换为中文' : 'Switch to English';
+    }
+
+    applyLang(getLang());
+    btn.addEventListener('click', function () {
+      var next = getLang() === 'en' ? 'zh' : 'en';
+      try { localStorage.setItem('introLang', next); } catch (e) {}
+      applyLang(next);
+    });
+  }
+
   function initSiteUI() {
     ensureHeaderTools();
     initNotesFilter();
+    initIntroLangToggle();
   }
 
   window.initSiteUI = initSiteUI;

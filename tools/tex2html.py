@@ -371,11 +371,11 @@ def main():
       <span><strong>KojikaLiao</strong><small>个人主页</small></span>
     </a>
     <nav class="site-nav">
-      <a href="../../index.html">首页</a>
-      <a href="../../novel.html">小说</a>
-      <a href="../../notes.html" aria-current="page">笔记</a>
-      <a href="../../zaji.html">杂记</a>
-      <a href="../../links.html">其余人类</a>
+      <a href="../../index.html">Home</a>
+      <a href="../../novel.html">Fiction</a>
+      <a href="../../notes.html" aria-current="page">Notes</a>
+      <a href="../../zaji.html">Miscellany</a>
+      <a href="../../links.html">Links</a>
     </nav>
   </div>
 </header>
