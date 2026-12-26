@@ -126,13 +126,12 @@
 
       <article class="math-body">
 <p>
-
-\thispagestyle{empty}</p>
+</p>
 <p></p>
 <div class="math-center">
 <p>
-该笔记为 2026 秋复变函数课程笔记。<br>[0.9em]
-主要参考了李智强老师的课程内容，以及<br>[0.25em]
+该笔记为 2026 秋复变函数课程笔记。<br>
+主要参考了李智强老师的课程内容，以及<br>
 John B.&nbsp;Conway 的 <em>Functions of One Complex Variable I</em>。</p>
 </div>
 <p></p>
@@ -147,20 +146,20 @@ John B.&nbsp;Conway 的 <em>Functions of One Complex Variable I</em>。</p>
   (a,b)\times(c,d)=(ac-bd,\,ad+bc),
 \]
 则 $(\C,+,\times)$ 构成了一个 <em>field</em>。</p>
-<p>\begin{definitionstar}
-  $i:=(0,1)$ 称为虚单位。记 $(a,b)=a+ib$。
-\end{definitionstar}</p>
+<div class="math-env is-def"><div class="math-env-head">定义</div>
+<p>$i:=(0,1)$ 称为虚单位。记 $(a,b)=a+ib$。</p>
+</div>
 <p>记 $\Real(z):=a$ 为实部，$\Imag(z):=b$ 为虚部。</p>
 <p>对 $z=a+bi$，称其共轭（<em>conjugate</em>）为 $a-bi=:\ol z$。</p>
 <p>其 <em>absolute value</em> 或 <em>norm</em> 为 $|z|:=\sqrt{z\ol z}=\sqrt{a^2+b^2}\in\R$。</p>
 <p>则可知 $z=|z|\cos\theta+i|z|\sin\theta$。</p>
-<p>\begin{definitionstar}
-  令 $z\in\C\setminus\{0\}$，其辐角
+<div class="math-env is-def"><div class="math-env-head">定义</div>
+<p>令 $z\in\C\setminus\{0\}$，其辐角
   \[
     \Arg(z):=\{\theta\in\R : z=|z|\cos\theta+i|z|\sin\theta\}.
   \]</p>
-<p>辐角主值 $\arg(z)\in\Arg(z)\cap[0,2\pi)$。
-\end{definitionstar}</p>
+<p>辐角主值 $\arg(z)\in\Arg(z)\cap[0,2\pi)$。</p>
+</div>
 <p>复平面：这一部分在我看来都是些细碎的小表示，在此按下不表。
 读者在后续阅读中会自己见到或推出这些内容。</p>
 <p>
@@ -173,20 +172,20 @@ John B.&nbsp;Conway 的 <em>Functions of One Complex Variable I</em>。</p>
 读者可以选择阅读 Munkres 的 <em>Topology</em>（或我还没开始动笔写的笔记）。</p>
 <p>$(\C,d)$，其中 $d(z_1,z_2)=|z_1-z_2|$ 是一个度量空间。对 $(X,d)$ 为度量空间，</p>
 <p><strong>定义</strong>&emsp;
-$B(z,r)=\{y\in X : d(z,y)&lt;r\}$ 称为开球，<br>[0.15em]
+$B(z,r)=\{y\in X : d(z,y)&lt;r\}$ 称为开球，<br>
 &ensp;$\ol B(z,r)=\{y\in X : d(z,y)\le r\}$ 称为闭球。</p>
 <p>我很欣赏那些在写教科书时将基础定义写得很清楚的人，但是作为个人的笔记我决定：
 略过那些无趣的唠叨。以下仅陈述而证明留给读者。</p>
-<p>\begin{theoremstar}[Cantor's Theorem]
-  一个度量空间 $(X,d)$ 是完备的（<em>complete</em>）iff 对任意的非空闭集序列
+<div class="math-env is-thm"><div class="math-env-head">定理<span class="env-title">（Cantor's Theorem）</span></div>
+<p>一个度量空间 $(X,d)$ 是完备的（<em>complete</em>）iff 对任意的非空闭集序列
   $\{F_n\}$，$F_1\supset F_2\supset\cdots\supset F_n\supset\cdots$，
-  且 $\diam F_n\to 0$，则 $\bigcap\nolimits_{n=1}^{\infty}F_n$ 包含一个单点。
-\end{theoremstar}</p>
-<p>\begin{theoremstar}[Lebesgue's Covering Theorem]
-  若 $(X,d)$ 是列紧的（亦紧的），且 $\mathscr{U}$ 是 $X$ 的一个开覆盖，
+  且 $\diam F_n\to 0$，则 $\bigcap\nolimits_{n=1}^{\infty}F_n$ 包含一个单点。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理<span class="env-title">（Lebesgue's Covering Theorem）</span></div>
+<p>若 $(X,d)$ 是列紧的（亦紧的），且 $\mathscr{U}$ 是 $X$ 的一个开覆盖，
   那么有一个 $\eps&gt;0$，s.t.\ $\forall x\in X$ 有一个 $G\in\mathscr{U}$，
   使 $B(x,\eps)\subset G$。</p>
-<p>\end{theoremstar}</p>
+</div>
 <h2 class="math-ch" id="ch-1"><span class="ch-num">CHAPTER 1</span>解析函数</h2>
 <h3 class="math-sec" id="sec-1-1"><span class="sec-num">1.1</span>连续性</h3>
 <p>这实际上也是一个拓扑概念，然而我的 ghost 告诉我将其移至本章节首肯定没错。</p>
@@ -376,14 +375,14 @@ $$\begin{aligned}
   =-i\,u_y(x,y)+v_y(x,y).
 \end{aligned}$$</p>
 <p>则我们得到 $v_x(x,y)=-u_y(x,y)$，$u_x(x,y)=v_y(x,y)$。
-这组方程称为 Cauchy-Riemann \mbox{方程}：
+这组方程称为 Cauchy-Riemann 方程：
 $$\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y},\qquad
   -\frac{\partial u}{\partial y}=\frac{\partial v}{\partial x}
   \tag*{(1.9)}$$</p>
 <p>若再进行一次微分操作可以得到
 $$\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0
   \tag*{(1.10)}$$
-满足 (1.10) 的实函数被称为是\mbox{调和}的。</p>
+满足 (1.10) 的实函数被称为是调和的。</p>
 <p>$u,v$ 满足 $f=u+iv$ 解析 $\Rightarrow$ 一定满足 Cauchy-Riemann 方程。
 但反之也是成立的（为什么是“但”？）。</p>
 <div class="math-env is-thm"><div class="math-env-head">定理 1.9</div>
@@ -391,12 +390,12 @@ $$\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0
   则 $f:G\to\C$ 由 $f(z)=u(z)+iv(z)$ 定义时，$f$ 解析 iff $u,v$ 满足 Cauchy-Riemann 方程。</p>
 </div>
 <p>若对一个 $u$ 为实值函数，$\exists v$ s.t.\ $f=u+iv$ 解析，
-则称 $v$ 为 $u$ 的\mbox{调和}共轭；则 $u$ 存在\mbox{调和}共轭 $\Rightarrow$ $u$ \mbox{调和}。</p>
+则称 $v$ 为 $u$ 的调和共轭；则 $u$ 存在调和共轭 $\Rightarrow$ $u$ 调和。</p>
 <div class="math-env is-thm"><div class="math-env-head">定理 1.10</div>
-<p>令 $G$ 是个单连通区域，则若 $u:G\to\R$ \mbox{调和}，则 $u$ 存在\mbox{调和}共轭。</p>
+<p>令 $G$ 是个单连通区域，则若 $u:G\to\R$ 调和，则 $u$ 存在调和共轭。</p>
 </div>
 <div class="math-proof"><span class="math-proof-head">证明</span>
-<p>设 $G$ 是单连通区域，$u:G\to\R$ \mbox{调和}（故 $u\in C^2$）。取定 $z_0\in G$，
+<p>设 $G$ 是单连通区域，$u:G\to\R$ 调和（故 $u\in C^2$）。取定 $z_0\in G$，
   对 $z\in G$ 定义
   \[
     v(z):=\int_{z_0}^{z}\bigl(-u_y\,\mathrm dx+u_x\,\mathrm dy\bigr).
@@ -417,13 +416,13 @@ $$\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0
   \]
   这与 $u_x=v_y$、$u_y=-v_x$ 是同一组条件。又 $u,v$ 都 $C^1$，
   故由定理 1.3.6，$f:=u+iv$ 在 $G$ 上解析。</p>
-<p>\textbf{第三步：$v$ \mbox{调和}。} $v$ 是解析函数的虚部，由 (1.10) 它满足 Laplace 方程，
-  即 $v$ \mbox{调和}。故 $v$ 是 $u$ 的\mbox{调和}共轭。$\square$</p>
+<p><strong>第三步：$v$ 调和。</strong> $v$ 是解析函数的虚部，由 (1.10) 它满足 Laplace 方程，
+  即 $v$ 调和。故 $v$ 是 $u$ 的调和共轭。$\square$</p>
 <span class="qed">□</span></div>
 <p>
 <strong>Remark</strong>&emsp;
-单连通的条件是必须的。取 $G=\C\setminus\{0\}$，$u(z)=\log|z|$ 在 $G$ 上\mbox{调和}，
-但它在 $G$ 上没有\mbox{调和}共轭。</p>
+单连通的条件是必须的。取 $G=\C\setminus\{0\}$，$u(z)=\log|z|$ 在 $G$ 上调和，
+但它在 $G$ 上没有调和共轭。</p>
 <p>若存在 $v$，则 $v_x=-u_y$、$v_y=u_x$，即
 $\mathrm dv=-u_y\,\mathrm dx+u_x\,\mathrm dy$。
 但沿单位圆 $z=e^{it}$（$t:0\to2\pi$）走一圈，
@@ -495,7 +494,6 @@ $\oint\mathrm dv=v\bigl(z(2\pi)\bigr)-v\bigl(z(0)\bigr)=0$。矛盾。</p>
 <p>其实这应该是大一几何课的内容，以下性质只供唤起读者满是尘封的记忆。</p>
 <p>对 Möbius 变换 $T$ 有：</p>
 <ol>
-<p>\renewcommand{\labelenumi}{\textcircled{\scriptsize\arabic{enumi}}}</p>
 <li>
 $T$ 可逆，即存在 <em>Möbius transformation</em> $S$ s.t.\ $S\circ T(z)=z$
         对 $\forall z\in\C_\infty$ 成立；
@@ -853,7 +851,6 @@ $\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mat
 <div class="math-env is-thm"><div class="math-env-head">定理 2.22</div>
 <p>令 $G$ 是连通开集，令 $f:G\to\C$ 解析，则 TFAE：</p>
 <ol>
-<p>\renewcommand{\labelenumi}{\alph{enumi})}</p>
 <li>
 $f\equiv0$；
 </li>
@@ -1175,7 +1172,7 @@ $\gamma_t$ 是否可求长并未作要求。当然，直观的观察，就可以
 $n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
 如果我事先学过更多拓扑就好了。</p>
 <div class="math-center">
-<p>\includegraphics[width=11cm]{fig_corr237.png}</p>
+<p><img class="math-fig" src="fig_corr237.png" alt="示意图" loading="lazy"></p>
 </div>
 <div class="math-env is-def"><div class="math-env-head">定义 2.39</div>
 <p>若 $\gamma_0,\gamma_1:[0,1]\to G$ 为 $G$ 上两条可求长曲线 s.t.\
@@ -1807,7 +1804,6 @@ G_+ &amp;= \{z\in G:\Imag z&gt;0\},\\
 <div class="math-env is-def"><div class="math-env-head">定义 4.3</div>
 <p>令 $\gamma:[0,1]\to\C$ 为一条路径，且 $\forall t\in[0,1]$ 有一个函数元素 $(f_t,D_t)$ s.t.</p>
 <ol>
-<p>\renewcommand{\labelenumi}{\alph{enumi})}</p>
 <li>
 $\gamma(t)\in D_t$，
 </li>

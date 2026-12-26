@@ -131,8 +131,8 @@
 </ul>
 <p>\setcounter{chapter}{15}</p>
 <h2 class="math-ch" id="ch-1"><span class="ch-num">CHAPTER 1</span>多元函数的积分学</h2>
-<p>\begin{wenxintishi}
-本章将一元 Riemann 积分推广至 $\R^n$，整体逻辑分为五步：</p>
+<div class="math-env is-def"><div class="math-env-head">温馨提示</div>
+<p>本章将一元 Riemann 积分推广至 $\R^n$，整体逻辑分为五步：</p>
 <ol>
 <li>
 <strong>存在性（§ 16.1–§ 16.2）</strong>：先在闭矩形上用 Darboux 和刻画可积性，经 <strong>Lebesgue 定理</strong>（间断点集为零测集）彻底解决可积判别；再通过<strong>零延拓</strong>将积分推广到 Jordan 可测集（边界为零测集）。
@@ -147,7 +147,7 @@
 <strong>广义化与应用（§ 16.5）</strong>：用 <strong>Jordan 穷竭</strong>定义无界区域与无界函数的广义重积分（注意：多元广义积分天然要求<strong>绝对收敛</strong>），重点掌握高斯积分、正定二次型高斯积分及幂函数收敛判别。
 </li>
 </ol>
-<p>\end{wenxintishi}</p>
+</div>
 <h3 class="math-sec" id="sec-1-1"><span class="sec-num">1.1</span>二重 Riemann 积分</h3>
 <h4 class="math-subsec" id="sub-1-1-1"><span class="sec-num">1.1.1</span>定义与 Darboux 理论</h4>
 <p>设 $R = [a,b] \times [c,d] \subset \R^2$ 为闭矩形。取 $[a,b]$ 的分划 $P_1: a = x_0 &lt; x_1 &lt; \dots &lt; x_m = b$ 与 $[c,d]$ 的分划 $P_2: c = y_0 &lt; y_1 &lt; \dots &lt; y_n = d$，称 $P = P_1 \times P_2$ 为 $R$ 的一个<strong>矩形分割</strong>，它将 $R$ 分成 $mn$ 个小闭矩形 $R_{ij} = [x_{i-1},x_i]\times[y_{j-1},y_j]$，面积记为 $\Delta\sigma_{ij} = \Delta x_i\Delta y_j$。分割的<strong>模</strong>定义为
@@ -437,7 +437,7 @@ $f \in \mathcal{R}(A) \iff f$ 在 $A$ 上的间断点集 $D_f$ 是零测集（�
     \int_{\varphi(S)} f(y)\dd y = \int_S f(\varphi(x))\,|\det J\varphi(x)|\dd x.
   \]</p>
 </div>
-<p>\begin{keyidea}[变量替换定理的证明骨架]</p>
+<div class="math-env is-thm"><div class="math-env-head">核心思路<span class="env-title">（变量替换定理的证明骨架）</span></div>
 <ol>
 <li>
 <strong>局部线性化上界</strong>：对小立方体 $C$（中心 $a$），令 $L = J\varphi(a)$，考虑 $\psi(x) = L^{-1}(\varphi(x)-\varphi(a))$，则 $J\psi(a) = I$。当 $C$ 充分小时，$\psi(C)$ 落在放大 $(1+\varepsilon)$ 倍的立方体中，故由仿射变换引理：
@@ -455,14 +455,13 @@ $f \in \mathcal{R}(A) \iff f$ 在 $A$ 上的间断点集 $D_f$ 是零测集（�
 <strong>逆映射对称性</strong>：对 $\varphi^{-1}: \varphi(U) \to U$ 及函数 $g(x) = f(\varphi(x))|\det J\varphi(x)|$ 再次应用上述单侧不等式，利用 $|\det J(\varphi^{-1})(y)| = |\det J\varphi(\varphi^{-1}(y))|^{-1}$ 即得反向不等式，从而等号成立！
 </li>
 </ol>
-<p>\end{keyidea}</p>
+</div>
 <div class="math-env is-def"><div class="math-env-head">注 1.21<span class="env-title">（边界退化的实用放宽）</span></div>
 <p>在实际计算（如极坐标 $r=0$ 或球坐标 $\theta = 0,\pi$）中，变换在某个<strong>零测集</strong> $Z$ 上可能不是单射或 $\det J\varphi = 0$。由于零测集不影响重积分值，只要 $\varphi$ 在 $S \setminus Z$ 上是 $C^1$ 微分同胚且 $Z, \varphi(Z)$ 均为零测集，变量替换公式依然成立。</p>
 </div>
 <h4 class="math-subsec" id="sub-1-4-3"><span class="sec-num">1.4.3</span>常用坐标系速查</h4>
 <div class="math-center">
-<p>\renewcommand{\arraystretch}{1.25}
-\resizebox{\textwidth}{!}{</p>
+<p>\resizebox{\textwidth}{!}{</p>
 <table class="math-table"><tr><td><strong>坐标系</strong></td><td><strong>变换公式</strong></td><td><strong>Jacobi 行列式 $|\det J\varphi|$</strong></td></tr><tr><td>极坐标 ($\R^2$)</td><td>$x = r\cos\theta,\; y = r\sin\theta$</td><td>$r$</td></tr><tr><td>柱面坐标 ($\R^3$)</td><td>$x = r\cos\theta,\; y = r\sin\theta,\; z = z$</td><td>$r$</td></tr><tr><td>球面坐标 ($\R^3$)</td><td>$x = r\sin\theta\cos\phi,\; y = r\sin\theta\sin\phi,\; z = r\cos\theta$</td><td>$r^2\sin\theta$</td></tr><tr><td>$n$ 维球坐标 ($\R^n$)</td><td>$x_1 = r\cos\theta_1,\; x_k = r\sin\theta_1\cdots\sin\theta_{k-1}\cos\theta_k,\;\dots$</td><td>$r^{n-1}\sin^{n-2}\theta_1\cdots\sin\theta_{n-2}$</td></tr></table>
 <p>}</p>
 </div>
@@ -556,8 +555,8 @@ $D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（�
 <p>配方：$x^\mathrm{T}Ax - b\cdot x = \bigl(x - \tfrac{1}{2}A^{-1}b\bigr)^\mathrm{T}A\bigl(x - \tfrac{1}{2}A^{-1}b\bigr) - \frac{1}{4}b^\mathrm{T}A^{-1}b$。作平移 $y = x - \frac{1}{2}A^{-1}b$ 即化为正定二次型高斯积分。 $\square$</p>
 <span class="qed">□</span></div>
 <h2 class="math-ch" id="ch-2"><span class="ch-num">CHAPTER 2</span>曲线积分与曲面积分</h2>
-<p>\begin{wenxintishi}
-本章将积分从 $\R^n$ 中的区域推广到低维几何对象（曲线与曲面），核心区分两类积分：</p>
+<div class="math-env is-def"><div class="math-env-head">温馨提示</div>
+<p>本章将积分从 $\R^n$ 中的区域推广到低维几何对象（曲线与曲面），核心区分两类积分：</p>
 <ul>
 <li>
 <strong>第一型（对弧长/对面积）</strong>：被积对象是<strong>标量场</strong>，与参数定向<strong>无关</strong>，依赖几何度量（弧长元 $\dd s = \|\sigma'(t)\|\dd t$、面积元 $\dd\sigma = \sqrt{\det[(J\varphi)^\mathrm{T}J\varphi]}\dd u$）。
@@ -566,8 +565,8 @@ $D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（�
 <strong>第二型（对坐标/功与通量）</strong>：被积对象是<strong>向量场</strong>，依赖<strong>定向</strong>（反向变号），天然与第十八章的微分形式对接。
 </li>
 </ul>
-<p>此外，§ 17.1 引入的<strong>有界变差函数与 Jordan 分解定理</strong>也是第二十一章 Fourier 级数（Dirichlet–Jordan 判别法）的关键前置。
-\end{wenxintishi}</p>
+<p>此外，§ 17.1 引入的<strong>有界变差函数与 Jordan 分解定理</strong>也是第二十一章 Fourier 级数（Dirichlet–Jordan 判别法）的关键前置。</p>
+</div>
 <h3 class="math-sec" id="sec-2-1"><span class="sec-num">2.1</span>第一型曲线积分与有界变差函数</h3>
 <h4 class="math-subsec" id="sub-2-1-1"><span class="sec-num">2.1.1</span>可求长曲线与有界变差函数</h4>
 <p>设 $\sigma: [\alpha,\beta] \to \R^n$ 是一条曲线。对 $[\alpha,\beta]$ 的任意分划 $P: \alpha = t_0 &lt; t_1 &lt; \dots &lt; t_k = \beta$，定义内接折线长
@@ -679,7 +678,7 @@ $D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（�
     \int_\Sigma f\dd\sigma := \int_\Omega f(\varphi(u))\sqrt{\det\bigl[(J\varphi(u))^\mathrm{T}J\varphi(u)\bigr]}\dd u.
   \]</p>
 </div>
-<p>\begin{keyidea}[三维曲面面积元的三种常用形式]</p>
+<div class="math-env is-thm"><div class="math-env-head">核心思路<span class="env-title">（三维曲面面积元的三种常用形式）</span></div>
 <ol>
 <li>
 <strong>一般参数曲面</strong> $\varphi(u,v)$：记第一基本形式系数 $E = \|\varphi_u\|^2,\; F = \varphi_u\cdot\varphi_v,\; G = \|\varphi_v\|^2$，则
@@ -697,7 +696,7 @@ $D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（�
 <strong>球面坐标</strong>（半径 $a$）：$\dd\sigma = a^2\sin\theta\dd\theta\dd\phi$。
 </li>
 </ol>
-<p>\end{keyidea}</p>
+</div>
 <div class="math-env is-def"><div class="math-env-head">注 2.11<span class="env-title">（Schwarz 灯笼警示）</span></div>
 <p>与曲线不同，曲面面积<strong>不能</strong>简单定义为“所有内接多面体表面积的上确界”：对有限高度的圆柱面，适当地沿纵横加密内接三角面片（Schwarz 灯笼），内接多面体面积可趋于 $+\infty$！因此必须用切平面（一阶导数）来定义曲面面积。</p>
 </div>
@@ -734,8 +733,8 @@ $D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（�
 \]
 若参数化与 $n$ 反向，则上式前加负号。类似地，对于 $\R^n$ 中带单位法向量场 $n$ 的可定向 $(n-1)$ 维超曲面 $\Sigma$，向量场 $X$ 的第二型曲面积分定义为 $\int_\Sigma X\cdot n\dd\sigma$，这是下一章散度定理的直接对象。</p>
 <h2 class="math-ch" id="ch-3"><span class="ch-num">CHAPTER 3</span>微分形式简介</h2>
-<p>\begin{wenxintishi}
-本章是多元微积分的高潮，主线从“经典三大公式”走向“现代微分形式”：</p>
+<div class="math-env is-def"><div class="math-env-head">温馨提示</div>
+<p>本章是多元微积分的高潮，主线从“经典三大公式”走向“现代微分形式”：</p>
 <ol>
 <li>
 <strong>经典积分公式（§ 18.1）</strong>：利用<strong>单位分解</strong>把一般 $C^1$ 边界区域化归到半空间，建立统一的<strong>$n$ 维散度定理</strong>，由此直接导出 <strong>Green 公式</strong>、<strong>Gauss 公式</strong>，再由参数拉回证明 <strong>Stokes 公式</strong>。
@@ -750,7 +749,7 @@ $D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（�
 <strong>拓扑应用（§ 18.4）</strong>：用微分形式版 Gauss–Green 公式和立体角闭形式 $\Theta_0$ 给出 <strong>Brouwer 不动点定理</strong>的分析证明（并延伸至习题中的 Hadamard 全局逆映射定理）。
 </li>
 </ol>
-<p>\end{wenxintishi}</p>
+</div>
 <h3 class="math-sec" id="sec-3-1"><span class="sec-num">3.1</span>各类积分之间的联系</h3>
 <h4 class="math-subsec" id="sub-3-1-1"><span class="sec-num">3.1.1</span>散度、单位分解与散度定理</h4>
 <p>设 $X = (f_1,\dots,f_n)$ 为开集 $U \subset \R^n$ 上的 $C^1$ 向量场。定义 $X$ 在 $p_0 \in U$ 处的<strong>散度</strong>（物理上即单位体积的净通量源强）：
@@ -937,8 +936,7 @@ $(\psi \circ \varphi)^* = \varphi^* \circ \psi^*$（反变函子性）。
 </ol>
 </div>
 <div class="math-center">
-<p>\renewcommand{\arraystretch}{1.25}
-\resizebox{\textwidth}{!}{</p>
+<p>\resizebox{\textwidth}{!}{</p>
 <table class="math-table"><tr><td><strong>经典公式</strong></td><td><strong>形式次数</strong></td><td><strong>微分形式 $\omega$</strong></td><td><strong>外微分 $\dv\omega$</strong></td></tr><tr><td>微积分基本定理</td><td>$0$-形式</td><td>$f$</td><td>$f'(x)\dv x$</td></tr><tr><td>Green 公式 ($\R^2$)</td><td>$1$-形式</td><td>$P\dv x + Q\dv y$</td><td>$(Q_x - P_y)\dv x\wedge\dv y$</td></tr><tr><td>Stokes 公式 ($\R^3$)</td><td>$1$-形式</td><td>$P\dv x + Q\dv y + R\dv z$</td><td>$(\rot X)\cdot\dd\vec{\sigma}$</td></tr><tr><td>Gauss 公式 ($\R^3$)</td><td>$2$-形式</td><td>$P\dv y\wedge\dv z + Q\dv z\wedge\dv x + R\dv x\wedge\dv y$</td><td>$(\divg X)\dv x\wedge\dv y\wedge\dv z$</td></tr></table>
 <p>}</p>
 </div>
@@ -1013,8 +1011,8 @@ $(\psi \circ \varphi)^* = \varphi^* \circ \psi^*$（反变函子性）。
 </ol>
 </div>
 <h2 class="math-ch" id="ch-4"><span class="ch-num">CHAPTER 4</span>场论初步</h2>
-<p>\begin{wenxintishi}
-本章将前两章的微积分工具应用于物理学与偏微分方程中最核心的三大微分算子：<strong>梯度 $\nabla$、散度 $\divg$、旋度 $\rot$</strong>，并建立两个关键专题：</p>
+<div class="math-env is-def"><div class="math-env-head">温馨提示</div>
+<p>本章将前两章的微积分工具应用于物理学与偏微分方程中最核心的三大微分算子：<strong>梯度 $\nabla$、散度 $\divg$、旋度 $\rot$</strong>，并建立两个关键专题：</p>
 <ol>
 <li>
 <strong>保守场与单连通性（§ 19.1）</strong>：理清“有势场 $\iff$ 路径无关 $\iff$ 闭路积分为零”的等价链，以及在单连通区域中“无旋 $\implies$ 保守”（即 $H^1_{\mathrm{dR}}(D) = \{0\}$）。
@@ -1023,7 +1021,7 @@ $(\psi \circ \varphi)^* = \varphi^* \circ \psi^*$（反变函子性）。
 <strong>调和函数与正交曲线坐标（§ 19.2–§ 19.3）</strong>：用 Gauss 公式推导调和函数的<strong>平均值公式</strong>与 <strong>Liouville 定理</strong>；掌握用 Lamé 系数统一计算任意正交曲线坐标系（极、柱、球坐标）下的 $\nabla, \divg, \Delta, \rot$。
 </li>
 </ol>
-<p>\end{wenxintishi}</p>
+</div>
 <h3 class="math-sec" id="sec-4-1"><span class="sec-num">4.1</span>梯度场和保守场</h3>
 <p>设 $D \subset \R^n$ 为开区域，$X = (F_1,\dots,F_n): D \to \R^n$ 为连续向量场。</p>
 <div class="math-env is-def"><div class="math-env-head">定义 4.1<span class="env-title">（有势场与保守场）</span></div>
@@ -1105,8 +1103,7 @@ $$\begin{aligned}
   \Delta f &amp;= \frac{1}{h_1\cdots h_n}\sum_{j=1}^n \frac{\partial}{\partial u_j}\Bigl(\frac{h_1\cdots h_n}{h_j^2}\,\frac{\partial f}{\partial u_j}\Bigr).
 \end{aligned}$$</p>
 <div class="math-center">
-<p>\renewcommand{\arraystretch}{1.35}
-\resizebox{\textwidth}{!}{</p>
+<p>\resizebox{\textwidth}{!}{</p>
 <table class="math-table"><tr><td><strong>坐标系</strong></td><td><strong>Lamé 系数</strong></td><td><strong>Laplace 算子 $\Delta f$</strong></td></tr><tr><td>极坐标 $(r,\theta)$</td><td>$h_r=1,\; h_\theta=r$</td><td>$f_{rr} + \frac{1}{r}f_r + \frac{1}{r^2}f_{\theta\theta}$</td></tr><tr><td>柱坐标 $(r,\theta,z)$</td><td>$h_r=1,\; h_\theta=r,\; h_z=1$</td><td>$f_{rr} + \frac{1}{r}f_r + \frac{1}{r^2}f_{\theta\theta} + f_{zz}$</td></tr><tr><td>球坐标 $(r,\theta,\phi)$</td><td>$h_r=1,\; h_\theta=r,\; h_\phi=r\sin\theta$</td><td>$\frac{1}{r^2}\partial_r(r^2 f_r) + \frac{1}{r^2\sin\theta}\partial_\theta(\sin\theta f_\theta) + \frac{1}{r^2\sin^2\theta}f_{\phi\phi}$</td></tr></table>
 <p>}</p>
 </div>
@@ -1156,8 +1153,8 @@ $\rot(\rot X) = \nabla(\divg X) - \Delta X$；
 </ol>
 </div>
 <h2 class="math-ch" id="ch-5"><span class="ch-num">CHAPTER 5</span>含参变量积分</h2>
-<p>\begin{wenxintishi}
-本章研究由积分定义的函数 $F(\alpha) = \int_I f(x,\alpha)\dd x$ 的分析性质（极限换序、连续性、可微性、积分换序），是整本教材中最富分析技巧的一章：</p>
+<div class="math-env is-def"><div class="math-env-head">温馨提示</div>
+<p>本章研究由积分定义的函数 $F(\alpha) = \int_I f(x,\alpha)\dd x$ 的分析性质（极限换序、连续性、可微性、积分换序），是整本教材中最富分析技巧的一章：</p>
 <ol>
 <li>
 <strong>常义含参积分（§ 20.1）</strong>：本教材独树一帜地先在 Riemann 积分框架下证明 <strong>Arzelà 有界收敛定理</strong>，从而得到比传统教材弱得多的条件（甚至仅需有界与逐点极限即可交换极限/求导/积分！）。
@@ -1169,7 +1166,7 @@ $\rot(\rot X) = \nabla(\divg X) - \Delta X$；
 <strong>Euler 积分（§ 20.4）</strong>：系统展开 $\Gamma$ 函数、$B$ 函数与双 $\Gamma$ 函数 $\psi(x)$，重点掌握 <strong>Stirling 公式</strong>、<strong>Bohr–Mollerup 唯一性定理</strong>、<strong>Gauss 叠乘公式</strong>与 <strong>Euler 余元公式</strong>。
 </li>
 </ol>
-<p>\end{wenxintishi}</p>
+</div>
 <h3 class="math-sec" id="sec-5-1"><span class="sec-num">5.1</span>含参变量常义积分及其性质</h3>
 <h4 class="math-subsec" id="sub-5-1-1"><span class="sec-num">5.1.1</span>Arzelà 有界收敛定理</h4>
 <div class="math-env is-thm"><div class="math-env-head">引理 5.1<span class="env-title">（开集覆盖引理）</span></div>
@@ -1461,8 +1458,8 @@ $\psi(x) = -\gamma - \frac{1}{x} + \sum_{n=1}^\infty \left(\frac{1}{n} - \frac{1
 </ol>
 </div>
 <h2 class="math-ch" id="ch-6"><span class="ch-num">CHAPTER 6</span>Fourier 级数</h2>
-<p>\begin{wenxintishi}
-本章是全书篇幅最大、理论最丰富的一章，围绕“周期函数的三角级数展开”与“非周期函数的 Fourier 变换”展开，分为五大板块：</p>
+<div class="math-env is-def"><div class="math-env-head">温馨提示</div>
+<p>本章是全书篇幅最大、理论最丰富的一章，围绕“周期函数的三角级数展开”与“非周期函数的 Fourier 变换”展开，分为五大板块：</p>
 <ol>
 <li>
 <strong>基本概念与函数空间（§ 21.1）</strong>：定义 $\Rp(I)$ 空间、Hölder/Minkowski 不等式、Fourier 系数与实/复形式展开。
@@ -1480,7 +1477,7 @@ $\psi(x) = -\gamma - \frac{1}{x} + \sum_{n=1}^\infty \left(\frac{1}{n} - \frac{1
 <strong>唯一性定理（§ 21.5）</strong>：以 <strong>Cantor–Lebesgue 定理</strong>、<strong>Cantor 引理</strong>与 <strong>Riemann 第一、第二定理</strong>为核心，证明三角级数处处收敛于 $0$（甚至仅除去可列闭集）必系数全零。
 </li>
 </ol>
-<p>\end{wenxintishi}</p>
+</div>
 <h3 class="math-sec" id="sec-6-1"><span class="sec-num">6.1</span>三角级数与 Fourier 级数</h3>
 <h4 class="math-subsec" id="sub-6-1-1"><span class="sec-num">6.1.1</span>函数空间 $\Rp(I)$ 与基本不等式</h4>
 <p>为了在 Riemann 积分框架下兼容有瑕点的函数，教材引入如下记号：称函数 $f$ 属于 $\Rp([a,b])$（$1 \le p &lt; \infty$），若 $f$ 的瑕点集的<strong>二阶导集为空</strong>（即孤立瑕点或至多有有限个瑕点聚点），且广义积分 $\|f\|_p := \bigl(\int_a^b |f(x)|^p\dd x\bigr)^{1/p} &lt; +\infty$。类似地，记 $\Csharp^k(\R)$ 为 $2\pi$-周期的 $C^k$ 函数空间，$\Rsharp^p(\R)$ 为 $2\pi$-周期的 $\Rp([0,2\pi])$ 函数空间。</p>
@@ -1585,8 +1582,7 @@ Fejér 核构成完美的<strong>恒等逼近核</strong>（良核）：(i) $K_N
 </ol>
 </div>
 <div class="math-center">
-<p>\renewcommand{\arraystretch}{1.25}
-\resizebox{\textwidth}{!}{</p>
+<p>\resizebox{\textwidth}{!}{</p>
 <table class="math-table"><tr><td><strong>条件</strong></td><td><strong>收敛类型</strong></td><td><strong>结论 / 依据</strong></td></tr><tr><td>$f \in \Csharp(\R)$</td><td>逐点收敛</td><td>未必成立（du Bois-Reymond 反例）</td></tr><tr><td>$f \in \Csharp(\R)$</td><td>Cesàro 和 $\sigma_N$</td><td>一致收敛于 $f$（Fejér 定理）</td></tr><tr><td>$f \in \Csharp(\R)$ 且 $f \in BV$（或 Hölder 连续）</td><td>部分和 $S_N$</td><td>一致收敛于 $f$（定理 21.2.15–16）</td></tr><tr><td>$f \in \Rsharp^1(\R)$</td><td>逐项积分</td><td>对任意 $[a,b]$ 恒可逐项积分（定理 21.2.8）</td></tr><tr><td>$f \in \Csharp(\R)$ 且 $f' \in \Rsharp^1(\R)$</td><td>逐项求导</td><td>$f'$ 的 Fourier 级数即 $f$ 级数逐项求导</td></tr></table>
 <p>}</p>
 </div>
@@ -1724,9 +1720,9 @@ $\lim_{N\to\infty} \|f - S_N(f)\|_2 = 0$（均方收敛）；
 </li>
 </ol>
 </div>
-<p>\begin{keyidea}[逆变换定理的“高斯核乘法”证明]
-  先由 Fubini 定理验证<strong>乘法公式</strong>：$\int_{\R} f(y)\widehat{g}(y)\dd y = \int_{\R} \widehat{f}(y)g(y)\dd y$。取高斯缩放函数 $g_\delta(y) = \ee^{-\pi\delta^2 y^2}\ee^{2\pi\ii xy}$，其 Fourier 变换为 $\widehat{g_\delta}(u) = \frac{1}{\delta}\ee^{-\pi(u-x)^2/\delta^2}$（高斯恒等逼近核！）。代入乘法公式并令 $\delta \to 0^+$，左边收敛于 $f(x)$，右边由控制收敛定理收敛于 $\int_{\R}\widehat{f}(y)\ee^{2\pi\ii xy}\dd y$！
-\end{keyidea}</p>
+<div class="math-env is-thm"><div class="math-env-head">核心思路<span class="env-title">（逆变换定理的“高斯核乘法”证明）</span></div>
+<p>先由 Fubini 定理验证<strong>乘法公式</strong>：$\int_{\R} f(y)\widehat{g}(y)\dd y = \int_{\R} \widehat{f}(y)g(y)\dd y$。取高斯缩放函数 $g_\delta(y) = \ee^{-\pi\delta^2 y^2}\ee^{2\pi\ii xy}$，其 Fourier 变换为 $\widehat{g_\delta}(u) = \frac{1}{\delta}\ee^{-\pi(u-x)^2/\delta^2}$（高斯恒等逼近核！）。代入乘法公式并令 $\delta \to 0^+$，左边收敛于 $f(x)$，右边由控制收敛定理收敛于 $\int_{\R}\widehat{f}(y)\ee^{2\pi\ii xy}\dd y$！</p>
+</div>
 <div class="math-env is-thm"><div class="math-env-head">定理 6.18<span class="env-title">（Young 卷积不等式与 Hausdorff–Young 不等式）</span></div>
 <ol>
 <li>
@@ -1759,8 +1755,8 @@ $\lim_{N\to\infty} \|f - S_N(f)\|_2 = 0$（均方收敛）；
 </ol>
 </div>
 <h3 class="math-sec" id="sec-6-5"><span class="sec-num">6.5</span>Fourier 级数的唯一性</h3>
-<p>\begin{keyidea}[唯一性问题的核心思路（Riemann–Cantor 方法）]
-  若一个<strong>一般三角级数</strong> $\frac{a_0}{2} + \sum_{n=1}^\infty (a_n\cos nx + b_n\sin nx)$（事先<strong>不假设</strong>它是某个函数的 Fourier 级数！）在 $\R$ 上处处收敛于 $0$，是否必有所有系数 $a_n = b_n = 0$？</p>
+<div class="math-env is-thm"><div class="math-env-head">核心思路<span class="env-title">（唯一性问题的核心思路（Riemann–Cantor 方法））</span></div>
+<p>若一个<strong>一般三角级数</strong> $\frac{a_0}{2} + \sum_{n=1}^\infty (a_n\cos nx + b_n\sin nx)$（事先<strong>不假设</strong>它是某个函数的 Fourier 级数！）在 $\R$ 上处处收敛于 $0$，是否必有所有系数 $a_n = b_n = 0$？</p>
 <ol>
 <li>
 <strong>系数趋于 $0$（Cantor–Lebesgue 定理）</strong>：若三角级数在某个非空开区间（甚至正测集）上收敛，则 $a_n \to 0,\; b_n \to 0$。
@@ -1786,7 +1782,7 @@ $\lim_{N\to\infty} \|f - S_N(f)\|_2 = 0$（均方收敛）；
 <strong>收尾</strong>：因 $F(x) - \frac{a_0}{4}x^2$ 是 $2\pi$-周期函数，故 $F(x) = cx + d$ 强迫 $a_0 = 0,\; c = 0$，从而 $F(x) \equiv d$，再对 $F$ 取 Fourier 系数立得所有 $a_n = b_n = 0$！
 </li>
 </ol>
-<p>\end{keyidea}</p>
+</div>
 <div class="math-env is-thm"><div class="math-env-head">定理 6.21<span class="env-title">（Cantor 唯一性定理及其推广）</span></div>
 <ol>
 <li>

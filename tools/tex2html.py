@@ -7,7 +7,9 @@ import os
 
 ENV_LABELS = {
     "definition": ("定义", "is-def"),
+    "definitionstar": ("定义", "is-def"),
     "theorem": ("定理", "is-thm"),
+    "theoremstar": ("定理", "is-thm"),
     "proposition": ("命题", "is-thm"),
     "lemma": ("引理", "is-thm"),
     "corollary": ("推论", "is-thm"),
@@ -18,7 +20,10 @@ ENV_LABELS = {
     "problem": ("问题", "is-def"),
     "claim": ("断言", "is-thm"),
     "fact": ("事实", "is-thm"),
+    "keyidea": ("核心思路", "is-thm"),
+    "wenxintishi": ("温馨提示", "is-def"),
 }
+UNNUMBERED_ENVS = {"definitionstar", "theoremstar", "keyidea", "wenxintishi"}
 
 ACCENTS = {
     r'\"o': 'ö', r'\"O': 'Ö', r'\"u': 'ü', r'\"U': 'Ü', r'\"a': 'ä', r'\"A': 'Ä',
@@ -102,13 +107,18 @@ def format_inline(text, math_store, pdf_name):
     text = text.replace(r'\&', '&amp;').replace(r'\%', '%').replace(r'\_', '_').replace(r'\#', '#').replace(r'\$', '$')
     text = text.replace(r'\noindent', '').replace(r'\ignorespaces', '').replace(r'\hfill', '')
     text = text.replace(r'\par', ' ')
+    text = re.sub(r'\\\\\s*\[[^\]]*\]', '<br>', text)
     text = text.replace(r'\\', '<br>')
+    text = re.sub(r'\\thispagestyle\{[^}]*\}', '', text)
+    text = re.sub(r'\\includegraphics(?:\[[^\]]*\])?\{([^}]*)\}', r'<img class="math-fig" src="\1" alt="示意图" loading="lazy">', text)
     text = re.sub(r'\\label\{[^}]*\}', '', text)
     text = re.sub(r'\\(ref|eqref)\{([^}]*)\}', r'<code>\2</code>', text)
-    text = re.sub(r'\\(textbf|thmheiti)\{([^{}]*)\}', r'<strong>\2</strong>', text)
-    text = re.sub(r'\\(textit|emph)\{([^{}]*)\}', r'<em>\2</em>', text)
-    text = re.sub(r'\\texttt\{([^{}]*)\}', r'<code>\1</code>', text)
-    text = re.sub(r'\\(mathrm|text|textrm)\{([^{}]*)\}', r'\2', text)
+    # 多次展开以支持 \textbf{... \mbox{...} ...} 或内含公式占位符
+    for _ in range(3):
+        text = re.sub(r'\\(mathrm|text|textrm|mbox)\{([^{}]*)\}', r'\2', text)
+        text = re.sub(r'\\(textbf|thmheiti)\{([^{}]*)\}', r'<strong>\2</strong>', text)
+        text = re.sub(r'\\(textit|emph)\{([^{}]*)\}', r'<em>\2</em>', text)
+        text = re.sub(r'\\texttt\{([^{}]*)\}', r'<code>\1</code>', text)
     text = re.sub(r'\{\\em\s+([^{}]*)\}', r'<em>\1</em>', text)
     text = re.sub(r'\{\\bfseries\s+([^{}]*)\}', r'<strong>\1</strong>', text)
     text = re.sub(r'\{\\itshape\s+([^{}]*)\}', r'<em>\1</em>', text)
@@ -160,6 +170,33 @@ def convert_body(tex, pdf_name):
     if start != -1:
         tex = tex[start + len(r'\begin{document}'):end if end != -1 else len(tex)]
     tex = strip_comments(tex)
+    # 剥离 \renewcommand{\labelenumi}{...}（支持嵌套花括号）
+    def strip_renewcommand(s):
+        out = []
+        i = 0
+        key = r'\renewcommand'
+        while i < len(s):
+            idx = s.find(key, i)
+            if idx == -1:
+                out.append(s[i:])
+                break
+            out.append(s[i:idx])
+            j = idx + len(key)
+            while j < len(s) and s[j] in ' \t':
+                j += 1
+            if j < len(s) and s[j] == '{':
+                _, j = extract_braced(s, j)
+                while j < len(s) and s[j] in ' \t':
+                    j += 1
+                if j < len(s) and s[j] == '{':
+                    _, j = extract_braced(s, j)
+                i = j
+            else:
+                out.append(key)
+                i = idx + len(key)
+        return ''.join(out)
+    tex = strip_renewcommand(tex)
+    tex = re.sub(r'\\thispagestyle\{[^}]*\}', '', tex)
     tex = tex.replace(r'\\exsection', r'\\subsection*{习题精粹}')
 
     # First replace tikzpicture and tabular environments with placeholders
@@ -187,10 +224,11 @@ def convert_body(tex, pdf_name):
     )
 
     # Tokenize structural markers sequentially
+    env_names = '|'.join(list(ENV_LABELS.keys()) + ['ProofX', 'proof', 'solution', 'enumerate', 'itemize', 'center'])
     token_re = re.compile(
         r'\\(chapter|section|subsection)\*?\s*\{'
-        r'|\\begin\{(definition|theorem|proposition|lemma|corollary|example|remark|note|exercise|problem|claim|fact|ProofX|proof|solution|enumerate|itemize|center)\}'
-        r'|\\end\{(definition|theorem|proposition|lemma|corollary|example|remark|note|exercise|problem|claim|fact|ProofX|proof|solution|enumerate|itemize|center)\}'
+        rf'|\\begin\{{({env_names})\}}'
+        rf'|\\end\{{({env_names})\}}'
         r'|\\item(?:\s*\[[^\]]*\])?'
     )
 
@@ -277,10 +315,14 @@ def convert_body(tex, pdf_name):
                 opt_title, pos = extract_bracketed(tex, pos)
             if env in ENV_LABELS:
                 label, cls = ENV_LABELS[env]
-                env_num += 1
-                num = f'{ch_num}.{env_num}' if ch_num else f'{env_num}'
+                if env in UNNUMBERED_ENVS:
+                    head_text = label
+                else:
+                    env_num += 1
+                    num = f'{ch_num}.{env_num}' if ch_num else f'{env_num}'
+                    head_text = f'{label} {num}'
                 title_span = f'<span class="env-title">（{format_inline(opt_title.strip(), math_store, pdf_name)}）</span>' if opt_title else ''
-                out.append(f'<div class="math-env {cls}"><div class="math-env-head">{label} {num}{title_span}</div>')
+                out.append(f'<div class="math-env {cls}"><div class="math-env-head">{head_text}{title_span}</div>')
             elif env in ('ProofX', 'proof', 'solution'):
                 out.append('<div class="math-proof"><span class="math-proof-head">证明</span>')
             elif env == 'enumerate':

@@ -791,6 +791,7 @@ footer{
   font-size:.86rem;text-align:center;
 }
 .math-diagram-note a{color:var(--accent)}
+.math-fig{max-width:min(100%,520px);height:auto;margin:1em auto;border-radius:8px;border:1px solid var(--line);background:#fff}
 .math-center{text-align:center}
 
 /* ---------- 数学笔记侧边目录 ---------- */
