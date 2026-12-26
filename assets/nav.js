@@ -54,9 +54,11 @@
         activeHref = new URL(a.getAttribute('href'), targetUrl).pathname;
       }
     });
+    var targetHash = new URL(targetUrl, location.href).hash;
     curLinks.forEach(function (a) {
-      var p = new URL(a.href, location.href).pathname;
-      if (activeHref && p === activeHref) {
+      var u = new URL(a.href, location.href);
+      var matchHash = targetHash && u.pathname === new URL(targetUrl, location.href).pathname && u.hash === targetHash;
+      if (matchHash || (!targetHash && activeHref && u.pathname === activeHref)) {
         a.setAttribute('aria-current', 'page');
       } else {
         a.removeAttribute('aria-current');
@@ -196,6 +198,11 @@
   }, { passive: true });
 
   window.addEventListener('popstate', function () {
+    // 若仅在 index.html 内切换 hash，交由 site.js 的 hashchange 处理，避免整页重拉
+    if (document.querySelector('.tab-panel[data-tab]') && /\/index\.html$|\/$/i.test(location.pathname)) {
+      if (window.initSiteUI) window.initSiteUI();
+      return;
+    }
     navigate(location.href, false);
   });
 

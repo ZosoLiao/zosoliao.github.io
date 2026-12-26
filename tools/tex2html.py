@@ -430,16 +430,16 @@ def main():
 
 <header class="site-header">
   <div class="bar">
-    <a class="brand" href="../../index.html">
+    <a class="brand" href="../../index.html#home">
       <img src="../../assets/haruhi.webp" alt="">
       <span><strong>KojikaLiao</strong><small>个人主页</small></span>
     </a>
     <nav class="site-nav">
-      <a href="../../index.html">Home</a>
-      <a href="../../novel.html">Fiction</a>
-      <a href="../../notes.html" aria-current="page">Notes</a>
-      <a href="../../zaji.html">Miscellany</a>
-      <a href="../../links.html">Links</a>
+      <a href="../../index.html#home" data-tab-link="home">Home</a>
+      <a href="../../index.html#fiction">Fiction</a>
+      <a href="../../index.html#notes" aria-current="page">Notes</a>
+      <a href="../../index.html#miscellany">Miscellany</a>
+      <a href="../../index.html#links">Links</a>
     </nav>
   </div>
 </header>
@@ -448,7 +448,7 @@ def main():
   <div class="math-layout">
     {sidebar_html}
     <div class="math-content">
-      <a class="back-link" href="../../notes.html">← 返回 Notes</a>
+      <a class="back-link" href="../../index.html#notes">← 返回 Notes</a>
       <div class="reader-head">
         <h1>{html.escape(title)}</h1>
         <a class="btn" href="{pdf_name}" download>下载 PDF</a>

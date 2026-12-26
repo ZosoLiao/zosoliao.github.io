@@ -953,3 +953,11 @@ footer{
   .site-nav a[aria-current]::after{left:6px;right:6px}
   .friends{grid-template-columns:1fr}
 }
+
+/* ---------- 单页 hash 视图切换 ---------- */
+.tab-panel[hidden]{display:none!important}
+.tab-panel:not([hidden]){animation:tab-in .2s ease}
+@keyframes tab-in{
+  from{opacity:0;transform:translateY(6px)}
+  to{opacity:1;transform:none}
+}

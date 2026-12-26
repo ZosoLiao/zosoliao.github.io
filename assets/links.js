@@ -2,6 +2,9 @@
 (function () {
   'use strict';
 
+  var scriptEl = document.currentScript || document.querySelector('script[src*="assets/links.js"]');
+  var linksJsonUrl = scriptEl ? new URL('../links.json', scriptEl.src).href : 'links.json';
+
   function createFriendCard(friend) {
     var li = document.createElement('li');
     var a = document.createElement('a');
@@ -49,6 +52,8 @@
 
   function initCopy() {
     document.querySelectorAll('[data-copy-target]').forEach(function (btn) {
+      if (btn.dataset.copyBound === '1') return;
+      btn.dataset.copyBound = '1';
       btn.addEventListener('click', function () {
         var el = document.getElementById(btn.dataset.copyTarget);
         if (!el) return;
@@ -77,7 +82,7 @@
     var list = document.getElementById('friends');
     if (!list) return;
     try {
-      var res = await fetch('links.json', {cache: 'no-cache'});
+      var res = await fetch(linksJsonUrl, {cache: 'no-cache'});
       if (!res.ok) throw new Error('HTTP ' + res.status);
       renderFriends(list, await res.json());
     } catch (e) {
