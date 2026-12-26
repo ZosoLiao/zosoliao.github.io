@@ -883,3 +883,73 @@ footer{
   .math-sidebar{display:none}
   .math-toc-mobile{display:block}
 }
+
+/* ---------- 移动端精细适配 ---------- */
+@media (max-width:640px){
+  .site-header .bar{padding:0 12px;gap:8px;height:54px}
+  .brand strong{display:none}
+  .brand img{width:30px;height:30px}
+  .header-right{flex:1;justify-content:flex-end;gap:4px;min-width:0}
+  .site-nav{
+    flex:0 1 auto;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+    gap:2px;
+  }
+  .site-nav::-webkit-scrollbar{display:none}
+  .site-nav a{height:54px;padding:0 8px;font-size:.82rem;flex:none}
+  .site-nav a[aria-current]::after{left:8px;right:8px}
+  .header-tools{margin-left:4px;padding-left:6px;flex:none}
+  .icon-btn{width:32px;height:32px}
+}
+
+@media (max-width:560px){
+  body{overflow-x:clip}
+  main{padding:28px 18px 84px}
+  .profile-grid{gap:22px;padding:4px 0 24px}
+  .profile-photo{max-width:min(260px,78vw)}
+  .lang-toggle{padding:5px 12px;min-height:30px}
+  .search-input{font-size:16px;height:44px}
+  .filter-bar{gap:10px;margin-bottom:18px}
+  .filter-pills{
+    flex-wrap:nowrap;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+    scrollbar-width:none;
+    max-width:100%;
+    padding-bottom:2px;
+  }
+  .filter-pills::-webkit-scrollbar{display:none}
+  .pill{flex:none;padding:6px 12px}
+  .featured-cover{min-height:150px;padding:20px}
+  .featured-media img{max-height:210px}
+  .entry-row{padding:16px 2px}
+  .reader-head{gap:10px}
+  .reader-head .btn{padding:6px 12px;font-size:.82rem}
+  .math-toc-mobile{padding:10px 14px;margin:4px 0 18px}
+  .math-env{padding:12px 14px 10px}
+  .math-body .katex-display{
+    font-size:.92em;
+    -webkit-overflow-scrolling:touch;
+  }
+  .math-body table.math-table{
+    display:block;
+    max-width:100%;
+    overflow-x:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+  .back-link{
+    right:calc(16px + env(safe-area-inset-right));
+    bottom:calc(18px + env(safe-area-inset-bottom));
+    padding:8px 14px 8px 12px;
+    font-size:.82rem;
+  }
+}
+
+@media (max-width:420px){
+  .page-banner-inner{padding:40px 16px 34px}
+  .site-nav a{padding:0 6px;font-size:.78rem}
+  .site-nav a[aria-current]::after{left:6px;right:6px}
+  .friends{grid-template-columns:1fr}
+}
