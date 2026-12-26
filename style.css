@@ -189,6 +189,30 @@ footer{
 }
 .epigraph p{margin:0;color:inherit}
 
+/* 首页个人介绍 */
+.intro{
+  margin:18px 0 6px;
+  padding:22px 0 8px;
+  border-top:1px solid var(--line);
+}
+.intro h2{margin:0 0 1em}
+.intro p{
+  max-width:44em;
+  margin:0 0 .95em;
+  color:var(--fg);
+  font-size:.98rem;
+  line-height:1.95;
+}
+.intro p a{
+  color:var(--accent);
+  border-bottom:1px solid color-mix(in srgb,var(--accent) 32%,transparent);
+  padding-bottom:1px;
+}
+.intro p a:hover{
+  border-bottom-color:var(--accent);
+  text-decoration:none;
+}
+
 .cards{list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fill,minmax(240px,1fr))}
 .cards li{
   position:relative;border:1px solid var(--line);background:var(--card);border-radius:var(--radius);
