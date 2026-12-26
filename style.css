@@ -330,6 +330,13 @@ footer{
   font-size:.99rem;
   line-height:1.95;
 }
+.intro-lead{
+  font-family:var(--serif);
+  font-size:1.24em;
+  font-weight:700;
+  color:var(--heading);
+  letter-spacing:.01em;
+}
 .intro p[hidden]{display:none}
 .intro p a{
   color:var(--accent);
