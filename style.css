@@ -247,13 +247,13 @@ footer{
   min-width:0;
 }
 .page-banner-avatar{
-  width:152px;
-  height:152px;
+  width:156px;
+  height:156px;
   border-radius:50%;
   object-fit:cover;
   flex:none;
-  -webkit-mask-image:radial-gradient(circle,#000 54%,rgba(0,0,0,.85) 70%,transparent 100%);
-  mask-image:radial-gradient(circle,#000 54%,rgba(0,0,0,.85) 70%,transparent 100%);
+  -webkit-mask-image:radial-gradient(circle,#000 36%,rgba(0,0,0,.78) 54%,rgba(0,0,0,.28) 74%,transparent 94%);
+  mask-image:radial-gradient(circle,#000 36%,rgba(0,0,0,.78) 54%,rgba(0,0,0,.28) 74%,transparent 94%);
 }
 .page-banner h1{
   margin:0;
