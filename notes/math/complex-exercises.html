@@ -25,9 +25,26 @@
   </div>
 </header>
 
-<main class="reader math-article">
+<main class="reader math-article has-sidebar">
   <div class="math-layout">
-    
+    <aside class="math-sidebar" aria-label="目录">
+<div class="math-sidebar-title">目录</div>
+<ul>
+<li class="toc-sec"><a href="#env-0-1">问题 1</a></li>
+<li class="toc-sec"><a href="#env-0-2">问题 2</a></li>
+<li class="toc-sec"><a href="#env-0-3">问题 3</a></li>
+<li class="toc-sec"><a href="#env-0-4">问题 4</a></li>
+<li class="toc-sec"><a href="#env-0-5">问题 5</a></li>
+<li class="toc-sec"><a href="#env-0-6">问题 6</a></li>
+<li class="toc-sec"><a href="#env-0-7">问题 7</a></li>
+<li class="toc-sec"><a href="#env-0-8">问题 8</a></li>
+<li class="toc-sec"><a href="#env-0-9">问题 9</a></li>
+<li class="toc-sec"><a href="#env-0-10">问题 10</a></li>
+<li class="toc-sec"><a href="#env-0-11">问题 11</a></li>
+<li class="toc-sec"><a href="#env-0-12">问题 12</a></li>
+<li class="toc-sec"><a href="#env-0-13">问题 13</a></li>
+</ul>
+</aside>
     <div class="math-content">
       <div class="reader-head">
         <h1>复变函数习题</h1>
@@ -36,25 +53,39 @@
 
       <section class="note-thought" aria-label="随想"></section>
 
-      
+      <details class="math-toc math-toc-mobile">
+<summary>目录（点击展开）</summary>
+<ul>
+<li class="toc-sec"><a href="#env-0-1">问题 1</a></li>
+<li class="toc-sec"><a href="#env-0-2">问题 2</a></li>
+<li class="toc-sec"><a href="#env-0-3">问题 3</a></li>
+<li class="toc-sec"><a href="#env-0-4">问题 4</a></li>
+<li class="toc-sec"><a href="#env-0-5">问题 5</a></li>
+<li class="toc-sec"><a href="#env-0-6">问题 6</a></li>
+<li class="toc-sec"><a href="#env-0-7">问题 7</a></li>
+<li class="toc-sec"><a href="#env-0-8">问题 8</a></li>
+<li class="toc-sec"><a href="#env-0-9">问题 9</a></li>
+<li class="toc-sec"><a href="#env-0-10">问题 10</a></li>
+<li class="toc-sec"><a href="#env-0-11">问题 11</a></li>
+<li class="toc-sec"><a href="#env-0-12">问题 12</a></li>
+<li class="toc-sec"><a href="#env-0-13">问题 13</a></li>
+</ul>
+</details>
 
       <article class="math-body">
-<p>\input{coverpage.tex}</p>
 <div class="math-center">
-<p>{ŁARGE 复变函数&ensp;习题}</p>
+<p>复变函数&ensp;习题</p>
 </div>
-<p></p>
 <p>在数学学习中，适当地训练是必要的。</p>
-<div class="math-env is-def"><div class="math-env-head">问题 1</div>
+<div class="math-env is-def" id="env-0-1"><div class="math-env-head">问题 1</div>
 <p>令 $f$ 是一个整函数，若存在常数 $M$ 与 $R&gt;0$ 与自然数 $n\ge1$ s.t.
   \[
     |f(z)|\le M|z|^n
   \]
   对 $|z|&gt;R$ 成立，试证 $f$ 是一个次数 $\le n$ 的多项式。</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
-<p>[说明]
-  考虑 $f(z)=\sum_{k=0}^{\infty}a_kz^k$，
+<div class="math-proof"><span class="math-proof-head">说明</span>
+<p>考虑 $f(z)=\sum_{k=0}^{\infty}a_kz^k$，
   $a_k=\dfrac{1}{2\pi i}\int_{|z|=r}\dfrac{f(z)}{z^{k+1}}\,\mathrm dz$。
   \[
     \Rightarrow\ |a_k|\le\frac{\max|f(z)|}{r^k}
@@ -66,34 +97,34 @@
   \]
   故 $f$ 为次数 $\le n$ 的多项式。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 2</div>
+<div class="math-env is-def" id="env-0-2"><div class="math-env-head">问题 2</div>
 <p>找到所有整函数 $f$，使 $f(x)=e^x$（$x\in\R$）。</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>考虑 $g=f-e^z$，则 $g(z)=0$ 对 $\forall z\in\R$ 成立
   $\Rightarrow\ g(z)=0$ 对 $\forall z\in\C$ 成立。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 3</div>
+<div class="math-env is-def" id="env-0-3"><div class="math-env-head">问题 3</div>
 <p>令 $\gamma$ 是 $\C$ 中的一个闭曲线，$a\notin\gamma$。证明：对 $n\ge2$，
   \[
     \int_\gamma\frac{1}{(z-a)^n}\,\mathrm dz=0.
   \]</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>考虑 $F=-\dfrac{1}{n-1}\cdot\dfrac{1}{(z-a)^{n-1}}$，则 $\gamma$ 是 $F$ 的原函数，
   且单值，$F$ 在 $\C\setminus\{a\}$ 中解析，
   \[
     \Rightarrow\ \int_\gamma\frac{1}{(z-a)^n}\,\mathrm dz=F(z_1)-F(z_1)=0.
   \]</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 4</div>
+<div class="math-env is-def" id="env-0-4"><div class="math-env-head">问题 4</div>
 <p>证明 $f$ 为 $\C\to\C$ 的连续且 $f$ 在 $\C\setminus[-1,1]$ 上解析，则 $f$ 是整函数。</p>
 </div>
 <p>在证明 Schwarz 反射时我们会顺带证明这个问题。</p>
-<div class="math-env is-def"><div class="math-env-head">问题 5</div>
+<div class="math-env is-def" id="env-0-5"><div class="math-env-head">问题 5</div>
 <p>证明：若 $f:G\to\C$ 解析，$\gamma\subseteq G$ 可求长，则 $\sigma=f\circ\gamma$ 可求长。</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>$\gamma$ 可求长 $\Rightarrow$ $\gamma$ 连续，且
   \[
     V(\gamma)=\sup_{a=t_0&lt;\cdots&lt;t_m=b}\sum_{i=1}^{m}|\gamma(t_i)-\gamma(t_{i-1})|&lt;\infty ,
@@ -115,21 +146,21 @@
     \Rightarrow\ V(f\circ\gamma)\le M\cdot V(\gamma)&lt;\infty .
   \]</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 6</div>
+<div class="math-env is-def" id="env-0-6"><div class="math-env-head">问题 6</div>
 <p>假设 $f:G\to\C$ 解析且是一一的，则 $f'(z)\ne0$ 对 $\forall z\in G$ 成立。</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>利用反证法：考虑 $f'(z_0)=0$ 与 $f(z_0)=a$。
   则 $f(z)-a$ 也是解析且一一的，记为 $g(z)$。
   则 $g(z_0)=0$，$g'(z_0)=0$。
   则 $g(z)$ 在 $z_0$ 处 Taylor 展开一次项为 $0$。
   $\Rightarrow$ $z_0$ 为二重零点。与 $g$ 在 $z_0$ 附近一一矛盾！</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 7</div>
+<div class="math-env is-def" id="env-0-7"><div class="math-env-head">问题 7</div>
 <p>令 $f$ 在 $G=\{z:0&lt;|z-a|&lt;r\}$ 中解析，除了一列 pole $\{a_n\}$，$a_n\to a$。
   证明：$\forall w\in\C$，有一个 $\{z_n\}\subseteq G$，$a=\lim z_n$，$w=\lim f(z_n)$。</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>利用反证法。若不存在这样的序列，则 $\exists\varepsilon&gt;0,\delta&gt;0$，
   $\forall|z-a|&lt;\delta$ 有 $|f(z)-w|&gt;\varepsilon$。
   则考虑 $h(z)=\dfrac{1}{f(z)-w}$，$0&lt;|z-a|&lt;\delta$，则 $h(z)$ 在 $B(a,\delta)$ 中解析
@@ -141,10 +172,10 @@
   与 $h(z)$ 在非极点处不为 $0$ 矛盾。
   故原命题得证。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 8</div>
+<div class="math-env is-def" id="env-0-8"><div class="math-env-head">问题 8</div>
 <p>令 $\lambda&gt;1$，证明 $\lambda-z-e^{-z}=0$ 在右半平面 $\{\Re z&gt;0\}$ 恰有一解且为实数。</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>考虑 $f(z)=e^{-z}+z-\lambda=(z-\lambda)+e^{-z}$，$g(z)=\lambda-z$。
   考虑一个半圆 $D:|z|=R$，考虑 $R$ 足够大。</p>
 <p>则 $f(z)+g(z)=e^{-z}$。对 $z$ 在虚轴，$|z-\lambda|&gt;1&gt;e^{-z}=1$；
@@ -152,7 +183,7 @@
 <p>则由 Rouché's thm，$f(z)$ 零点数与 $g(z)$ 相同（两者均无 pole）
   $\Rightarrow$ $z_f=z_g=1$。根为实数则由对称性易证。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 9</div>
+<div class="math-env is-def" id="env-0-9"><div class="math-env-head">问题 9</div>
 <p>（计算题绝不是我喜欢的类型。）计算下列积分：</p>
 <ol>
 <li>
@@ -163,7 +194,7 @@ $\displaystyle\int_\gamma\frac{\mathrm dz}{z^2+1}$，$\gamma(t)=2e^{it}$。
 </li>
 </ol>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p><strong>a).</strong> 令 $f(z)=e^z-e^{-z}$，则
   $$\begin{aligned}
 \int_\gamma\frac{e^z-e^{-z}}{z^n}\,\mathrm dz
@@ -180,13 +211,13 @@ $\displaystyle\int_\gamma\frac{\mathrm dz}{z^2+1}$，$\gamma(t)=2e^{it}$。
   \]
   因 $\displaystyle\int_\gamma\frac{1}{z-i}\,\mathrm dz=\int_\gamma\frac{1}{z+i}\,\mathrm dz=2\pi i$，故原积分为 $0$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 10</div>
+<div class="math-env is-def" id="env-0-10"><div class="math-env-head">问题 10</div>
 <p>证明：
   \[
     \int_{-\infty}^{\infty}\frac{x^2}{1+x^4}\,\mathrm dx=\frac{\pi}{\sqrt2}.
   \]</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>考虑 $f(z)=\dfrac{z^2}{1+z^4}$，有 $4$ 个 pole $e^{i\theta}$，$\theta=\dfrac{\pi}{4},\dfrac{3\pi}{4},\dfrac{5\pi}{4},\dfrac{7\pi}{4}$，且这些 pole 都是单阶的。</p>
 <div class="math-center">
 <div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-exercises.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
@@ -210,13 +241,13 @@ $\displaystyle\int_\gamma\frac{\mathrm dz}{z^2+1}$，$\gamma(t)=2e^{it}$。
   \]
   后者模长 $\le\dfrac{\pi N^3}{N^4-1}\to 0$（$N\to\infty$），故原积分为 $\dfrac{\sqrt2}{2}\pi$。</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 11</div>
+<div class="math-env is-def" id="env-0-11"><div class="math-env-head">问题 11</div>
 <p>（这些狗篮子计算真的很烦。）证明：
   \[
     \int_0^\pi\frac{\mathrm d\theta}{a+\cos\theta}=\frac{\pi}{\sqrt{a^2-1}}\qquad(a&gt;1).
   \]</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>$\cos\theta=\dfrac{e^{i\theta}+e^{-i\theta}}{2}$，设 $z=e^{i\theta}$，则 $\cos\theta=\dfrac{z+z^{-1}}{2}$，$\mathrm dz=iz\,\mathrm d\theta$。
   记 $\gamma$ 为单位圆周，则
   $$\begin{aligned}
@@ -238,13 +269,13 @@ $\displaystyle\int_\gamma\frac{\mathrm dz}{z^2+1}$，$\gamma(t)=2e^{it}$。
     \quad\Rightarrow\quad\text{原积分为 }\frac{\pi}{\sqrt{a^2-1}}.
   \]</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 12</div>
+<div class="math-env is-def" id="env-0-12"><div class="math-env-head">问题 12</div>
 <p>证明：
   \[
     \int_0^\infty\frac{\log x}{1+x^2}\,\mathrm dx=0.
   \]</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>考虑 $G=\bigl\{z\in\C:z\ne0,\ -\frac{\pi}{2}&lt;\arg z&lt;\frac{3\pi}{2}\bigr\}$（我们想要定义域包含实轴）。</p>
 <div class="math-center">
 <div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-exercises.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
@@ -267,13 +298,13 @@ $\displaystyle\int_\gamma\frac{\mathrm dz}{z^2+1}$，$\gamma(t)=2e^{it}$。
      =0.
 \end{aligned}$$</p>
 <span class="qed">□</span></div>
-<div class="math-env is-def"><div class="math-env-head">问题 13</div>
+<div class="math-env is-def" id="env-0-13"><div class="math-env-head">问题 13</div>
 <p>证明：
   \[
     \int_0^\infty\frac{x^{-c}}{1+x}\,\mathrm dx=\frac{\pi}{\sin\pi c}\qquad(0&lt;c&lt;1).
   \]</p>
 </div>
-<div class="math-proof"><span class="math-proof-head">证明</span>
+<div class="math-proof"><span class="math-proof-head">解</span>
 <p>困难在于 $0$ 附近无法对 $z^{-c}$ 进行一个合理的定义。
   考虑 $G=\{z:z\ne0,\ 0&lt;\arg z&lt;2\pi\}$（也就是 $\C-[0,+\infty)$）。
   对 $re^{i\theta}$ 定义 $\ell(re^{i\theta})=\log r+i\theta$（$0&lt;\theta&lt;2\pi$），并令

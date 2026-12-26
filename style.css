@@ -748,6 +748,7 @@ footer{
   margin:1.25em 0;padding:14px 18px 10px;
   border:1px solid var(--line);border-left:3px solid var(--accent);
   border-radius:0 10px 10px 0;background:var(--surface);
+  scroll-margin-top:80px;
 }
 .math-env.is-thm{
   border-left-color:var(--accent);

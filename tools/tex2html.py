@@ -97,6 +97,13 @@ def format_inline(text, math_store, pdf_name):
     # Escape HTML outside math
     text = html.escape(text, quote=False)
 
+    # 先移除字号与排版控制命令，避免 \LARGE 被重音规则 \L 误替换为 Ł
+    text = re.sub(r'\\(Huge|huge|LARGE|Large|large|normalsize|small|footnotesize|scriptsize|tiny|bigskip|medskip|smallskip|centering|leavevmode|clearpage|cleardoublepage|newpage|tableofcontents|frontmatter|mainmatter|backmatter|maketitle)\b', '', text)
+    text = re.sub(r'\\hspace\*?\{[^}]*\}', '&ensp;', text)
+    text = re.sub(r'\\vspace\*?\{[^}]*\}', '', text)
+    text = re.sub(r'\\input\{[^}]*\}', '', text)
+    text = re.sub(r'\\include\{[^}]*\}', '', text)
+
     # Accents and simple macros
     for k, v in ACCENTS.items():
         text = text.replace(html.escape(k, quote=False), v)
@@ -124,10 +131,9 @@ def format_inline(text, math_store, pdf_name):
     text = re.sub(r'\{\\itshape\s+([^{}]*)\}', r'<em>\1</em>', text)
     text = re.sub(r'\\href\{([^}]*)\}\{([^{}]*)\}', r'<a href="\1" target="_blank" rel="noopener">\2</a>', text)
     text = re.sub(r'\\url\{([^}]*)\}', r'<a href="\1" target="_blank" rel="noopener">\1</a>', text)
-    # Strip leftover stray grouping braces around formatting
-    text = re.sub(r'\\(small|normalsize|large|Large|bigskip|medskip|smallskip|centering|leavevmode|clearpage|cleardoublepage|newpage|tableofcontents|frontmatter|mainmatter|backmatter|maketitle)\b', '', text)
-    text = re.sub(r'\\hspace\*?\{[^}]*\}', '&ensp;', text)
-    text = re.sub(r'\\vspace\*?\{[^}]*\}', '', text)
+    # 清理类似 {\LARGE 标题} 剥离命令后残留的最外层花括号
+    if re.fullmatch(r'\{\s*[^\\{}]+\s*\}', text.strip()):
+        text = text.strip()[1:-1].strip()
 
     # Restore math (HTML-escaped only for <, >, &)
     def restore_math(m):
@@ -197,6 +203,8 @@ def convert_body(tex, pdf_name):
         return ''.join(out)
     tex = strip_renewcommand(tex)
     tex = re.sub(r'\\thispagestyle\{[^}]*\}', '', tex)
+    tex = re.sub(r'\\input\{[^}]*\}', '', tex)
+    tex = re.sub(r'\\include\{[^}]*\}', '', tex)
     tex = tex.replace(r'\\exsection', r'\\subsection*{习题精粹}')
 
     # First replace tikzpicture and tabular environments with placeholders
@@ -237,6 +245,7 @@ def convert_body(tex, pdf_name):
     sub_num = 0
     env_num = 0
     toc = []
+    toc_probs = []
     out = []
     list_stack = []
     pos = 0
@@ -255,7 +264,9 @@ def convert_body(tex, pdf_name):
             if bm:
                 out.append(blocks[int(bm.group(1))])
                 continue
-            rendered = format_inline(p, math_store, pdf_name)
+            rendered = format_inline(p, math_store, pdf_name).strip()
+            if not rendered:
+                continue
             # If it's a pure display math block, don't wrap in <p>
             if re.fullmatch(r'\s*\$\$.*\$\$\s*', rendered, re.S):
                 out.append(rendered.strip())
@@ -317,14 +328,23 @@ def convert_body(tex, pdf_name):
                 label, cls = ENV_LABELS[env]
                 if env in UNNUMBERED_ENVS:
                     head_text = label
+                    aid = ''
                 else:
                     env_num += 1
                     num = f'{ch_num}.{env_num}' if ch_num else f'{env_num}'
                     head_text = f'{label} {num}'
+                    aid = f' id="env-{ch_num}-{env_num}"'
+                    if env == 'problem':
+                        toc_probs.append(('sec', f'env-{ch_num}-{env_num}', head_text))
                 title_span = f'<span class="env-title">（{format_inline(opt_title.strip(), math_store, pdf_name)}）</span>' if opt_title else ''
-                out.append(f'<div class="math-env {cls}"><div class="math-env-head">{head_text}{title_span}</div>')
+                out.append(f'<div class="math-env {cls}"{aid}><div class="math-env-head">{head_text}{title_span}</div>')
             elif env in ('ProofX', 'proof', 'solution'):
-                out.append('<div class="math-proof"><span class="math-proof-head">证明</span>')
+                proof_head = '解' if env == 'solution' else '证明'
+                if pos < len(tex) and tex[pos] == '[':
+                    opt_proof, pos = extract_bracketed(tex, pos)
+                    if opt_proof and opt_proof.strip():
+                        proof_head = format_inline(opt_proof.strip(), math_store, pdf_name)
+                out.append(f'<div class="math-proof"><span class="math-proof-head">{proof_head}</span>')
             elif env == 'enumerate':
                 if list_stack and list_stack[-1]['in_item']:
                     pass
@@ -369,6 +389,8 @@ def convert_body(tex, pdf_name):
             out.append('</li>')
         out.append(f'</{top["tag"]}>')
 
+    if not toc and toc_probs:
+        toc = toc_probs
     toc_items = ''
     if toc:
         toc_items = '\n'.join(
