@@ -83,7 +83,8 @@
         if (show) visible++;
       });
 
-      if (countEl) countEl.textContent = visible + ' 篇笔记';
+      var unit = countEl ? (countEl.getAttribute('data-unit') || '篇笔记') : '篇笔记';
+      if (countEl) countEl.textContent = visible + ' ' + unit;
       if (emptyEl) emptyEl.style.display = visible === 0 ? '' : 'none';
     }
 

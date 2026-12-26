@@ -27,17 +27,97 @@
 
 <main>
 
-  <h1>杂记</h1>
+  <div class="toolbar">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input id="note-search" class="search-input" type="search" placeholder="搜索标题、主题或内容…">
+    </div>
+  </div>
 
-  <ul class="note-list">
-    <li><a href="notes/2026-12-24-exam-syndrome.html">考试症候群</a><time>2026-12-24</time></li>
-    <li><a href="notes/2026-12-21-crossroads.html">站在十字路口</a><time>2026-12-21</time></li>
-    <li><a href="notes/2026-12-20.html">2026年12月20日</a><time>2026-12-20</time></li>
-    <li><a href="notes/2026-12-18-cold.html">冷……好冷！</a><time>2026-12-18</time></li>
-    <li><a href="notes/2026-12-17-on-writing.html">关于写作</a><time>2026-12-17</time></li>
-    <li><a href="notes/2026-12-15-haruhi-wardrobe.html">凉宫春日的衣橱</a><time>2026-12-15</time></li>
-    <li><a href="notes/2026-12-14-anime-hobby.html">动画的个人爱好</a><time>2026-12-14</time></li>
-    </ul>
+  <div class="filter-bar">
+    <div class="filter-pills">
+      <button type="button" class="pill active" data-filter="all">全部</button>
+      <button type="button" class="pill" data-filter="随笔">随笔</button>
+      <button type="button" class="pill" data-filter="动画">动画</button>
+      <button type="button" class="pill" data-filter="日常">日常</button>
+    </div>
+    <span class="result-count" id="note-count" data-unit="篇杂记">7 篇杂记</span>
+  </div>
+
+  <ul class="entry-list">
+    <li data-cat="随笔" data-search="考试症候群 焦虑 期末 考试 随笔">
+      <a class="entry-row" href="notes/2026-12-24-exam-syndrome.html">
+        <span class="entry-date">2026-12-24</span>
+        <span class="entry-main">
+          <span class="entry-title">考试症候群</span>
+          <span class="entry-desc">事实就是我确实有很严重的考前焦虑情况，当然考后也是如此。一想到助教和老师一边叹气一边在我的试卷上画叉就禁不住地叹气也是自然的反应。</span>
+        </span>
+        <span class="entry-tag">随笔</span>
+      </a>
+    </li>
+    <li data-cat="随笔" data-search="站在十字路口 未来 数学 互联网 随笔">
+      <a class="entry-row" href="notes/2026-12-21-crossroads.html">
+        <span class="entry-date">2026-12-21</span>
+        <span class="entry-main">
+          <span class="entry-title">站在十字路口</span>
+          <span class="entry-desc">这已经不是个令人意外的事情，就是频繁地浏览互联网对与一个人身心健康百害而无一益。我当然也明白这个道理，但是谁能忍住不拿起手机刷刷刷呢。</span>
+        </span>
+        <span class="entry-tag">随笔</span>
+      </a>
+    </li>
+    <li data-cat="日常" data-search="2026年12月20日 日记 讨论班 数理逻辑 日常">
+      <a class="entry-row" href="notes/2026-12-20.html">
+        <span class="entry-date">2026-12-20</span>
+        <span class="entry-main">
+          <span class="entry-title">2026年12月20日</span>
+          <span class="entry-desc">这个标题的含义绝非暗示这是篇日记，毕竟在我看来写日记是一种习惯性的做法，而这种习惯我是从来都没有养成过。之后的内容倒的确是当日的记录。</span>
+        </span>
+        <span class="entry-tag is-amber">日常</span>
+      </a>
+    </li>
+    <li data-cat="日常" data-search="冷 好冷 凉风 冬天 日常">
+      <a class="entry-row" href="notes/2026-12-18-cold.html">
+        <span class="entry-date">2026-12-18</span>
+        <span class="entry-main">
+          <span class="entry-title">冷……好冷！</span>
+          <span class="entry-desc">起因是一阵凉风。</span>
+        </span>
+        <span class="entry-tag is-amber">日常</span>
+      </a>
+    </li>
+    <li data-cat="随笔" data-search="关于写作 写作 理论 随笔">
+      <a class="entry-row" href="notes/2026-12-17-on-writing.html">
+        <span class="entry-date">2026-12-17</span>
+        <span class="entry-main">
+          <span class="entry-title">关于写作</span>
+          <span class="entry-desc">虽然让我这种半吊子中的半吊子，也就是四分之一吊子来谈论写作理论，不说是贻笑大方也只能说是庸人自扰。</span>
+        </span>
+        <span class="entry-tag">随笔</span>
+      </a>
+    </li>
+    <li data-cat="动画" data-search="凉宫春日的衣橱 凉宫春日 穿搭 动画">
+      <a class="entry-row" href="notes/2026-12-15-haruhi-wardrobe.html">
+        <span class="entry-date">2026-12-15</span>
+        <span class="entry-main">
+          <span class="entry-title">凉宫春日的衣橱</span>
+          <span class="entry-desc">好吧对女孩子的穿搭评头论足似乎不是个很礼貌的行为，但是管他呢，我爱怎么做怎么做。</span>
+        </span>
+        <span class="entry-tag is-blue">动画</span>
+      </a>
+    </li>
+    <li data-cat="动画" data-search="动画的个人爱好 守护甜心 齐木楠雄 凉宫春日 动画">
+      <a class="entry-row" href="notes/2026-12-14-anime-hobby.html">
+        <span class="entry-date">2026-12-14</span>
+        <span class="entry-main">
+          <span class="entry-title">动画的个人爱好</span>
+          <span class="entry-desc">虽然表现上我是个天天看今敏，押井守的小众逼哥（这两位其实一点也不小众），但是其实我是个忠实的校园动漫爱好者。</span>
+        </span>
+        <span class="entry-tag is-blue">动画</span>
+      </a>
+    </li>
+  </ul>
+
+  <p class="empty-state" id="note-empty" style="display:none">没有找到匹配的杂记。</p>
 
   <footer>© 2026 KojikaLiao</footer>
 

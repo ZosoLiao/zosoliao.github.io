@@ -27,22 +27,50 @@
 
 <main>
 
-  <h1>小说</h1>
+  <div class="toolbar">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input id="note-search" class="search-input" type="search" placeholder="搜索标题或内容…">
+    </div>
+  </div>
 
-  <ul class="shelf">
-    <li class="book" style="--spine:#4a6b78">
-      <a href="novels/yige-dongji-de-xiawu.html">
-        <div class="cover"><span>一个冬季的下午</span></div>
-        <div class="bookmeta"><small>同人 · 约 8500 字</small></div>
-      </a>
-    </li>
-    <li class="book" style="--spine:#b4552a">
-      <a href="novels/yici-qiyu.html">
-        <div class="cover"><span>凉宫春日的退潮</span></div>
-        <div class="bookmeta"><small>同人 · 4 节 · 1.0 万字</small></div>
+  <div class="filter-bar">
+    <div class="filter-pills">
+      <button type="button" class="pill active" data-filter="all">全部</button>
+      <button type="button" class="pill" data-filter="同人">同人</button>
+    </div>
+    <span class="result-count" id="note-count" data-unit="篇小说">2 篇小说</span>
+  </div>
+
+  <a class="featured-card" href="novels/yige-dongji-de-xiawu.html" data-cat="同人" data-search="一个冬季的下午 杨柳春天中的一日 同人 小说">
+    <div class="featured-media">
+      <div class="featured-cover"><span>一个冬季的下午</span></div>
+    </div>
+    <div class="featured-body">
+      <div class="featured-meta">
+        <span class="badge">同人 · 约 8500 字</span>
+        <span class="featured-year">2026-12-25</span>
+      </div>
+      <h2 class="featured-title">一个冬季的下午</h2>
+      <p class="featured-desc">“大家都有过下厨的经历吧，诶，被热油溅到的感觉总是不太好的。据说父母做饭不好吃的人厨艺都会相对好一点，仔细想想似乎也是这样……”</p>
+      <span class="featured-tags">同人 · 连载中</span>
+    </div>
+  </a>
+
+  <ul class="entry-list">
+    <li data-cat="同人" data-search="凉宫春日的退潮 一次奇遇 凉宫春日 阿虚 同人">
+      <a class="entry-row" href="novels/yici-qiyu.html">
+        <span class="entry-date">2026-12-20</span>
+        <span class="entry-main">
+          <span class="entry-title">凉宫春日的退潮</span>
+          <span class="entry-desc">“阿虚，分析作业给我抄一下”春日冷不丁地发话。</span>
+        </span>
+        <span class="entry-tag is-amber">同人</span>
       </a>
     </li>
   </ul>
+
+  <p class="empty-state" id="note-empty" style="display:none">没有找到匹配的小说。</p>
 
   <footer>© 2026 KojikaLiao</footer>
 
