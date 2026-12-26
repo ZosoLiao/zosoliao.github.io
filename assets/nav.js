@@ -161,6 +161,9 @@
     if (nextMain.querySelector('.comments')) {
       await runScript(new URL('assets/comments.js', siteBase).href);
     }
+    if (window.initSiteUI) {
+      window.initSiteUI();
+    }
   }
 
   document.addEventListener('click', function (e) {

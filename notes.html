@@ -27,71 +27,121 @@
 
 <main>
 
-  <h1>笔记</h1>
+  <div class="toolbar">
+    <div class="search-wrap">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.35-4.35"/></svg>
+      <input id="note-search" class="search-input" type="search" placeholder="搜索标题、科目或简介…">
+    </div>
+  </div>
 
-  <h2>复变函数</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/complex-analysis.html" target="_blank" rel="noopener">
+  <div class="filter-bar">
+    <div class="filter-pills">
+      <button type="button" class="pill active" data-filter="all">全部</button>
+      <button type="button" class="pill" data-filter="复变函数">复变函数</button>
+      <button type="button" class="pill" data-filter="数理逻辑">数理逻辑</button>
+      <button type="button" class="pill" data-filter="数学分析">数学分析</button>
+      <button type="button" class="pill" data-filter="实变函数">实变函数</button>
+      <button type="button" class="pill" data-filter="泛函分析">泛函分析</button>
+      <button type="button" class="pill" data-filter="抽象代数">抽象代数</button>
+      <button type="button" class="pill" data-filter="常微分方程">常微分方程</button>
+    </div>
+    <span class="result-count" id="note-count">8 篇笔记</span>
+  </div>
+
+  <a class="featured-card" href="notes/math/complex-analysis.html" data-cat="复变函数" data-search="复变函数 conway complex analysis 笔记">
+    <div class="featured-media">
       <img src="assets/covers/complex-analysis.webp" alt="复变函数 封面" loading="lazy">
-      <span>复变函数<small class="math-kind">笔记</small></span>
-    </a>
-    <a class="math-card" href="notes/math/complex-exercises.html" target="_blank" rel="noopener">
-      <img src="assets/covers/complex-exercises.webp" alt="复变函数习题 封面" loading="lazy">
-      <span>复变函数习题<small class="math-kind">习题</small></span>
-    </a>
-  </div>
+    </div>
+    <div class="featured-body">
+      <div class="featured-meta">
+        <span class="badge">笔记 · 持续更新</span>
+        <span class="featured-year">2026</span>
+      </div>
+      <h2 class="featured-title">复变函数</h2>
+      <p class="featured-desc">这是份不完整的笔记，如果寒假我有闲可能会把Conway剩下的部分更完，说不定还会写点conway2的内容。</p>
+      <span class="featured-tags">复变函数 · Conway</span>
+    </div>
+  </a>
 
-  <h2>数理逻辑</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/mathematical-logic.html" target="_blank" rel="noopener">
-      <img src="assets/covers/mathematical-logic.webp" alt="数理逻辑 封面" loading="lazy">
-      <span>数理逻辑<small class="math-kind">笔记</small></span>
-    </a>
-  </div>
+  <ul class="entry-list">
+    <li data-cat="数理逻辑" data-search="数理逻辑 mathematical logic 笔记">
+      <a class="entry-row" href="notes/math/mathematical-logic.html">
+        <span class="entry-date">2026-12-26</span>
+        <span class="entry-main">
+          <span class="entry-title">数理逻辑</span>
+          <span class="entry-desc">总地来说这是门有趣的课，虽然学到最后我感觉似乎也并没有真正地学到什么现实性的东西，但是至少是值得一读的。</span>
+        </span>
+        <span class="entry-tag is-blue">数理逻辑</span>
+      </a>
+    </li>
+    <li data-cat="数学分析" data-search="数学分析下 mathematical analysis 期末复习 笔记">
+      <a class="entry-row" href="notes/math/mathematical-analysis-2.html">
+        <span class="entry-date">2026-12-25</span>
+        <span class="entry-main">
+          <span class="entry-title">数学分析下</span>
+          <span class="entry-desc">这是一篇完全由AI写的笔记，只是供我期末复习用。毕竟数学分析是门内容很多很混杂，同时教材也不太行的课</span>
+        </span>
+        <span class="entry-tag is-blue">数学分析</span>
+      </a>
+    </li>
+    <li data-cat="复变函数" data-search="复变函数习题 complex exercises 习题">
+      <a class="entry-row" href="notes/math/complex-exercises.html">
+        <span class="entry-date">2026-12-19</span>
+        <span class="entry-main">
+          <span class="entry-title">复变函数习题</span>
+          <span class="entry-desc">复变函数配套习题整理稿。</span>
+        </span>
+        <span class="entry-tag">习题</span>
+      </a>
+    </li>
+    <li data-cat="实变函数" data-search="实变函数 real analysis 笔记">
+      <a class="entry-row" href="notes/math/real-analysis.html">
+        <span class="entry-date">2026</span>
+        <span class="entry-main">
+          <span class="entry-title">实变函数</span>
+          <span class="entry-desc">待补充内容。</span>
+        </span>
+        <span class="entry-tag">实变函数</span>
+      </a>
+    </li>
+    <li data-cat="泛函分析" data-search="泛函分析 functional analysis 笔记">
+      <a class="entry-row" href="notes/math/functional-analysis.html">
+        <span class="entry-date">2026</span>
+        <span class="entry-main">
+          <span class="entry-title">泛函分析</span>
+          <span class="entry-desc">待补充内容。</span>
+        </span>
+        <span class="entry-tag">泛函分析</span>
+      </a>
+    </li>
+    <li data-cat="抽象代数" data-search="抽象代数 abstract algebra 笔记">
+      <a class="entry-row" href="notes/math/abstract-algebra.html">
+        <span class="entry-date">2026</span>
+        <span class="entry-main">
+          <span class="entry-title">抽象代数</span>
+          <span class="entry-desc">待补充内容。</span>
+        </span>
+        <span class="entry-tag">抽象代数</span>
+      </a>
+    </li>
+    <li data-cat="常微分方程" data-search="常微分方程 ode ordinary differential equations 笔记">
+      <a class="entry-row" href="notes/math/ode.html">
+        <span class="entry-date">2026</span>
+        <span class="entry-main">
+          <span class="entry-title">常微分方程</span>
+          <span class="entry-desc">待补充内容。</span>
+        </span>
+        <span class="entry-tag">常微分方程</span>
+      </a>
+    </li>
+  </ul>
 
-  <h2>实变函数</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/real-analysis.html" target="_blank" rel="noopener">
-      <img src="assets/covers/real-analysis.webp" alt="实变函数 封面" loading="lazy">
-      <span>实变函数<small class="math-kind">笔记</small></span>
-    </a>
-  </div>
-
-  <h2>泛函分析</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/functional-analysis.html" target="_blank" rel="noopener">
-      <img src="assets/covers/functional-analysis.webp" alt="泛函分析 封面" loading="lazy">
-      <span>泛函分析<small class="math-kind">笔记</small></span>
-    </a>
-  </div>
-
-  <h2>抽象代数</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/abstract-algebra.html" target="_blank" rel="noopener">
-      <img src="assets/covers/abstract-algebra.webp" alt="抽象代数 封面" loading="lazy">
-      <span>抽象代数<small class="math-kind">笔记</small></span>
-    </a>
-  </div>
-
-  <h2>常微分方程</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/ode.html" target="_blank" rel="noopener">
-      <img src="assets/covers/ode.webp" alt="常微分方程 封面" loading="lazy">
-      <span>常微分方程<small class="math-kind">笔记</small></span>
-    </a>
-  </div>
-
-  <h2>数学分析</h2>
-  <div class="math-grid">
-    <a class="math-card" href="notes/math/mathematical-analysis-2.html" target="_blank" rel="noopener">
-      <img src="assets/covers/mathematical-analysis-2.webp" alt="数学分析下 封面" loading="lazy">
-      <span>数学分析下<small class="math-kind">笔记</small></span>
-    </a>
-  </div>
+  <p class="empty-state" id="note-empty" style="display:none">没有找到匹配的笔记。</p>
 
   <footer>© 2026 KojikaLiao</footer>
 
 </main>
 <script src="assets/nav.js" defer></script>
+<script src="assets/site.js" defer></script>
 </body>
 </html>
