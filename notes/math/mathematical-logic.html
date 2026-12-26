@@ -25,17 +25,47 @@
   </div>
 </header>
 
-<main class="reader math-article">
-  <div class="reader-head">
-    <h1>数理逻辑</h1>
-    <a class="btn" href="mathematical-logic.pdf" download>下载 PDF</a>
-  </div>
+<main class="reader math-article has-sidebar">
+  <div class="math-layout">
+    <aside class="math-sidebar" aria-label="目录">
+<div class="math-sidebar-title">目录</div>
+<ul>
+<li class="toc-ch"><a href="#ch-star-0">一个简短的前言</a></li>
+<li class="toc-ch"><a href="#ch-1">第 1 章 · 命题逻辑</a></li>
+<li class="toc-sec"><a href="#sec-1-1">1.1 命题逻辑</a></li>
+<li class="toc-sec"><a href="#sec-1-2">1.2 命题模型</a></li>
+<li class="toc-sec"><a href="#sec-1-3">1.3 形式证明</a></li>
+<li class="toc-sec"><a href="#sec-1-4">1.4 完备性与紧性</a></li>
+<li class="toc-ch"><a href="#ch-2">第 2 章 · Turing Machine（图灵机）</a></li>
+<li class="toc-sec"><a href="#sec-2-1">2.1 Turing Machines</a></li>
+<li class="toc-sec"><a href="#sec-2-2">2.2 可判定性</a></li>
+<li class="toc-sec"><a href="#sec-2-3">2.3 停机问题</a></li>
+<li class="toc-sec"><a href="#sec-2-4">2.4 Turing 神谕机</a></li>
+<li class="toc-ch"><a href="#ch-3">第 3 章 · 一阶逻辑</a></li>
+<li class="toc-sec"><a href="#sec-3-1">3.1 一阶逻辑</a></li>
+<li class="toc-sec"><a href="#sec-3-2">3.2 一阶逻辑证明系统</a></li>
+<li class="toc-sec"><a href="#sec-3-3">3.3 完备性定理证明</a></li>
+<li class="toc-sec"><a href="#sec-3-4">3.4 公理化结构</a></li>
+<li class="toc-ch"><a href="#ch-4">第 4 章 · 算术</a></li>
+<li class="toc-sec"><a href="#sec-4-1">4.1 算术与递归函数</a></li>
+<li class="toc-sec"><a href="#sec-4-2">4.2 语法的算术化</a></li>
+<li class="toc-sec"><a href="#sec-4-3">4.3 不完备性</a></li>
+<li class="toc-ch"><a href="#ch-5">第 5 章 · 模型</a></li>
+<li class="toc-sec"><a href="#sec-5-1">5.1 超滤子</a></li>
+<li class="toc-sec"><a href="#sec-5-2">5.2 超积</a></li>
+</ul>
+</aside>
+    <div class="math-content">
+      <div class="reader-head">
+        <h1>数理逻辑</h1>
+        <a class="btn" href="mathematical-logic.pdf" download>下载 PDF</a>
+      </div>
 
-  <section class="note-thought" aria-label="随想">
-    <p>总地来说这是门有趣的课，虽然学到最后我感觉似乎也并没有真正地学到什么现实性的东西，但是至少是值得一读的。</p>
-  </section>
+      <section class="note-thought" aria-label="随想">
+        <p>总地来说这是门有趣的课，虽然学到最后我感觉似乎也并没有真正地学到什么现实性的东西，但是至少是值得一读的。</p>
+      </section>
 
-  <details class="math-toc">
+      <details class="math-toc math-toc-mobile">
 <summary>目录（点击展开）</summary>
 <ul>
 <li class="toc-ch"><a href="#ch-star-0">一个简短的前言</a></li>
@@ -64,7 +94,7 @@
 </ul>
 </details>
 
-  <article class="math-body">
+      <article class="math-body">
 <p>
 </p>
 <h2 class="math-ch" id="ch-star-0">一个简短的前言</h2>
@@ -2605,12 +2635,15 @@ $\prod_D M_i$ 并不良序（所有非标准元素构成的集合没有最小元
 <p>($\Leftarrow$) 设 $M_i$ 均为有限 $\Lang$-structure 且 $\prod_D M_i \models T$。对 $T$ 的任意有限子集 $T_0 = \{\varphi_1, \dots, \varphi_k\} \subseteq T$，合取式 $\theta := \bigwedge_{r=1}^k \varphi_r$ 满足 $\prod_D M_i \models \theta$。由 {Ł}o\'s 定理有 $\{i \in I : M_i \models \theta\} \in D$；因 $\emptyset \notin D$，该集合非空，任取其中一个 $i_0$ 即得有限模型 $M_{i_0} \models T_0$。故 $T$ 是 pseudofinite 的。$\square$</p>
 <span class="qed">□</span></div>
 <p>特别地，对任意无穷 $\Lang$-structure $M$，取 $T = \operatorname{Th}_\Lang(M)$ 并应用上述推论立得：$M$ 是伪有限结构 iff $M$ 与某族有限 $\Lang$-structure 的（非主）超积初等等价。</p>
-  </article>
+      </article>
 
-  <section class="comments" aria-label="留言"></section>
+      <section class="comments" aria-label="留言"></section>
+    </div>
+  </div>
 </main>
 <script src="../../assets/comments.js" defer></script>
 <script src="../../assets/math-render.js" defer></script>
+<script src="../../assets/math-toc.js" defer></script>
 <script src="../../assets/nav.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 </body>

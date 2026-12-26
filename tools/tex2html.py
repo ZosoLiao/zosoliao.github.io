@@ -321,24 +321,31 @@ def convert_body(tex, pdf_name):
             out.append('</li>')
         out.append(f'</{top["tag"]}>')
 
-    toc_html = ''
+    toc_items = ''
     if toc:
-        items = '\n'.join(
+        toc_items = '\n'.join(
             f'<li class="toc-{k}"><a href="#{aid}">{t}</a></li>' for k, aid, t in toc
         )
-        toc_html = f'<details class="math-toc">\n<summary>目录（点击展开）</summary>\n<ul>\n{items}\n</ul>\n</details>'
-
-    return toc_html, '\n'.join(out)
+    return toc_items, '\n'.join(out)
 
 def main():
     tex_path, out_path, title, pdf_name, thought_text = sys.argv[1:6]
     with open(tex_path, 'r', encoding='utf-8') as f:
         tex = f.read()
-    toc_html, body_html = convert_body(tex, pdf_name)
+    toc_items, body_html = convert_body(tex, pdf_name)
+    sidebar_html = (
+        f'<aside class="math-sidebar" aria-label="目录">\n<div class="math-sidebar-title">目录</div>\n<ul>\n{toc_items}\n</ul>\n</aside>'
+        if toc_items else ''
+    )
+    mobile_toc_html = (
+        f'<details class="math-toc math-toc-mobile">\n<summary>目录（点击展开）</summary>\n<ul>\n{toc_items}\n</ul>\n</details>'
+        if toc_items else ''
+    )
+    has_sidebar = ' has-sidebar' if toc_items else ''
     thought_html = (
-        f'  <section class="note-thought" aria-label="随想">\n    <p>{html.escape(thought_text)}</p>\n  </section>'
+        f'      <section class="note-thought" aria-label="随想">\n        <p>{html.escape(thought_text)}</p>\n      </section>'
         if thought_text else
-        '  <section class="note-thought" aria-label="随想"></section>'
+        '      <section class="note-thought" aria-label="随想"></section>'
     )
     page = f"""<!doctype html>
 <html lang="zh-CN">
@@ -367,24 +374,30 @@ def main():
   </div>
 </header>
 
-<main class="reader math-article">
-  <div class="reader-head">
-    <h1>{html.escape(title)}</h1>
-    <a class="btn" href="{pdf_name}" download>下载 PDF</a>
-  </div>
+<main class="reader math-article{has_sidebar}">
+  <div class="math-layout">
+    {sidebar_html}
+    <div class="math-content">
+      <div class="reader-head">
+        <h1>{html.escape(title)}</h1>
+        <a class="btn" href="{pdf_name}" download>下载 PDF</a>
+      </div>
 
 {thought_html}
 
-  {toc_html}
+      {mobile_toc_html}
 
-  <article class="math-body">
+      <article class="math-body">
 {body_html}
-  </article>
+      </article>
 
-  <section class="comments" aria-label="留言"></section>
+      <section class="comments" aria-label="留言"></section>
+    </div>
+  </div>
 </main>
 <script src="../../assets/comments.js" defer></script>
 <script src="../../assets/math-render.js" defer></script>
+<script src="../../assets/math-toc.js" defer></script>
 <script src="../../assets/nav.js" defer></script>
 <script src="../../assets/site.js" defer></script>
 </body>

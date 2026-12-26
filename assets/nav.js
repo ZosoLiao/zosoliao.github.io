@@ -164,6 +164,9 @@
     if (nextMain.querySelector('.math-body')) {
       await runScript(new URL('assets/math-render.js', siteBase).href);
     }
+    if (nextMain.querySelector('.math-sidebar')) {
+      await runScript(new URL('assets/math-toc.js', siteBase).href);
+    }
     if (nextMain.querySelector('.comments')) {
       await runScript(new URL('assets/comments.js', siteBase).href);
     }
