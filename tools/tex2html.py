@@ -13,6 +13,11 @@ ENV_LABELS = {
     "corollary": ("推论", "is-thm"),
     "example": ("例", "is-def"),
     "remark": ("注", "is-def"),
+    "note": ("注记", "is-def"),
+    "exercise": ("习题", "is-def"),
+    "problem": ("问题", "is-def"),
+    "claim": ("断言", "is-thm"),
+    "fact": ("事实", "is-thm"),
 }
 
 ACCENTS = {
@@ -155,6 +160,7 @@ def convert_body(tex, pdf_name):
     if start != -1:
         tex = tex[start + len(r'\begin{document}'):end if end != -1 else len(tex)]
     tex = strip_comments(tex)
+    tex = tex.replace(r'\\exsection', r'\\subsection*{习题精粹}')
 
     # First replace tikzpicture and tabular environments with placeholders
     blocks = []
@@ -183,8 +189,8 @@ def convert_body(tex, pdf_name):
     # Tokenize structural markers sequentially
     token_re = re.compile(
         r'\\(chapter|section|subsection)\*?\s*\{'
-        r'|\\begin\{(definition|theorem|proposition|lemma|corollary|example|remark|ProofX|proof|enumerate|itemize|center)\}'
-        r'|\\end\{(definition|theorem|proposition|lemma|corollary|example|remark|ProofX|proof|enumerate|itemize|center)\}'
+        r'|\\begin\{(definition|theorem|proposition|lemma|corollary|example|remark|note|exercise|problem|claim|fact|ProofX|proof|solution|enumerate|itemize|center)\}'
+        r'|\\end\{(definition|theorem|proposition|lemma|corollary|example|remark|note|exercise|problem|claim|fact|ProofX|proof|solution|enumerate|itemize|center)\}'
         r'|\\item(?:\s*\[[^\]]*\])?'
     )
 
@@ -275,7 +281,7 @@ def convert_body(tex, pdf_name):
                 num = f'{ch_num}.{env_num}' if ch_num else f'{env_num}'
                 title_span = f'<span class="env-title">（{format_inline(opt_title.strip(), math_store, pdf_name)}）</span>' if opt_title else ''
                 out.append(f'<div class="math-env {cls}"><div class="math-env-head">{label} {num}{title_span}</div>')
-            elif env in ('ProofX', 'proof'):
+            elif env in ('ProofX', 'proof', 'solution'):
                 out.append('<div class="math-proof"><span class="math-proof-head">证明</span>')
             elif env == 'enumerate':
                 if list_stack and list_stack[-1]['in_item']:
@@ -292,7 +298,7 @@ def convert_body(tex, pdf_name):
             env = m.group(3)
             if env in ENV_LABELS:
                 out.append('</div>')
-            elif env in ('ProofX', 'proof'):
+            elif env in ('ProofX', 'proof', 'solution'):
                 out.append('<span class="qed">□</span></div>')
             elif env in ('enumerate', 'itemize'):
                 if list_stack:

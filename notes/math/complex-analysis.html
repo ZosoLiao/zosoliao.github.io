@@ -25,23 +25,3214 @@
   </div>
 </header>
 
-<main class="reader">
-  <div class="reader-head">
-    <h1>复变函数</h1>
-    <a class="btn" href="complex-analysis.pdf" download>下载 PDF</a>
+<main class="reader math-article has-sidebar">
+  <div class="math-layout">
+    <aside class="math-sidebar" aria-label="目录">
+<div class="math-sidebar-title">目录</div>
+<ul>
+<li class="toc-ch"><a href="#ch-star-0">一些基础的定义</a></li>
+<li class="toc-ch"><a href="#ch-star-1">$\C$ 上的度量与拓扑</a></li>
+<li class="toc-ch"><a href="#ch-1">第 1 章 · 解析函数</a></li>
+<li class="toc-sec"><a href="#sec-1-1">1.1 连续性</a></li>
+<li class="toc-sec"><a href="#sec-1-2">1.2 一致收敛性</a></li>
+<li class="toc-sec"><a href="#sec-1-3">1.3 解析函数</a></li>
+<li class="toc-sec"><a href="#sec-1-4">1.4 路径，曲线与共形映射</a></li>
+<li class="toc-ch"><a href="#ch-2">第 2 章 · 复积分</a></li>
+<li class="toc-sec"><a href="#sec-2-1">2.1 Riemann–Stieltjes 积分</a></li>
+<li class="toc-sec"><a href="#sec-2-2">2.2 幂级数展开</a></li>
+<li class="toc-sec"><a href="#sec-2-3">2.3 解析函数的零点</a></li>
+<li class="toc-sec"><a href="#sec-2-4">2.4 闭曲线与 Index</a></li>
+<li class="toc-sec"><a href="#sec-2-5">2.5 Cauchy 定理 &amp;amp; 积分公式</a></li>
+<li class="toc-sec"><a href="#sec-2-6">2.6 同伦版本的 Cauchy 积分公式与单连通性</a></li>
+<li class="toc-sec"><a href="#sec-2-7">2.7 数零点、开映射定理、Goursat's 定理</a></li>
+<li class="toc-ch"><a href="#ch-3">第 3 章 · 奇点 / Singularity</a></li>
+<li class="toc-sec"><a href="#sec-3-1">3.1 分类奇点</a></li>
+<li class="toc-sec"><a href="#sec-3-2">3.2 Residue. 留数</a></li>
+<li class="toc-sec"><a href="#sec-3-3">3.3 幅角原理</a></li>
+<li class="toc-ch"><a href="#ch-4">第 4 章 · 解析延拓</a></li>
+<li class="toc-sec"><a href="#sec-4-1">4.1 Schwartz 反射原理</a></li>
+<li class="toc-sec"><a href="#sec-4-2">4.2 沿着路径的解析延拓</a></li>
+<li class="toc-sec"><a href="#sec-4-3">4.3 单值性原理 (Monodromy Theorem)</a></li>
+<li class="toc-ch"><a href="#ch-5">第 5 章 · 最大模原理</a></li>
+<li class="toc-sec"><a href="#sec-5-1">5.1 最大模原理</a></li>
+<li class="toc-sec"><a href="#sec-5-2">5.2 Schwarz 引理</a></li>
+<li class="toc-sec"><a href="#sec-5-3">5.3 凸函数与 Hadamard 三圆定理</a></li>
+<li class="toc-sec"><a href="#sec-5-4">5.4 Phragmén–Lindelöf 定理</a></li>
+<li class="toc-ch"><a href="#ch-6">第 6 章 · Riemann 映射定理与解析函数空间</a></li>
+<li class="toc-sec"><a href="#sec-6-1">6.1 连续函数空间</a></li>
+<li class="toc-sec"><a href="#sec-6-2">6.2 解析函数与亚纯函数的空间</a></li>
+<li class="toc-sec"><a href="#sec-6-3">6.3 Riemann 映射定理</a></li>
+<li class="toc-ch"><a href="#ch-7">第 7 章 · 调和函数</a></li>
+<li class="toc-sec"><a href="#sec-7-1">7.1 调和函数的基本性质</a></li>
+<li class="toc-sec"><a href="#sec-7-2">7.2 圆盘上的调和函数</a></li>
+<li class="toc-sec"><a href="#sec-7-3">7.3 次调和与超调和函数</a></li>
+<li class="toc-sec"><a href="#sec-7-4">7.4 Dirichlet 问题</a></li>
+<li class="toc-sec"><a href="#sec-7-5">7.5 Green 函数</a></li>
+</ul>
+</aside>
+    <div class="math-content">
+      <div class="reader-head">
+        <h1>复变函数</h1>
+        <a class="btn" href="complex-analysis.pdf" download>下载 PDF</a>
+      </div>
+
+      <section class="note-thought" aria-label="随想">
+        <p>这是份不完整的笔记，如果寒假我有闲可能会把Conway剩下的部分更完，说不定还会写点conway2的内容。</p>
+      </section>
+
+      <details class="math-toc math-toc-mobile">
+<summary>目录（点击展开）</summary>
+<ul>
+<li class="toc-ch"><a href="#ch-star-0">一些基础的定义</a></li>
+<li class="toc-ch"><a href="#ch-star-1">$\C$ 上的度量与拓扑</a></li>
+<li class="toc-ch"><a href="#ch-1">第 1 章 · 解析函数</a></li>
+<li class="toc-sec"><a href="#sec-1-1">1.1 连续性</a></li>
+<li class="toc-sec"><a href="#sec-1-2">1.2 一致收敛性</a></li>
+<li class="toc-sec"><a href="#sec-1-3">1.3 解析函数</a></li>
+<li class="toc-sec"><a href="#sec-1-4">1.4 路径，曲线与共形映射</a></li>
+<li class="toc-ch"><a href="#ch-2">第 2 章 · 复积分</a></li>
+<li class="toc-sec"><a href="#sec-2-1">2.1 Riemann–Stieltjes 积分</a></li>
+<li class="toc-sec"><a href="#sec-2-2">2.2 幂级数展开</a></li>
+<li class="toc-sec"><a href="#sec-2-3">2.3 解析函数的零点</a></li>
+<li class="toc-sec"><a href="#sec-2-4">2.4 闭曲线与 Index</a></li>
+<li class="toc-sec"><a href="#sec-2-5">2.5 Cauchy 定理 &amp;amp; 积分公式</a></li>
+<li class="toc-sec"><a href="#sec-2-6">2.6 同伦版本的 Cauchy 积分公式与单连通性</a></li>
+<li class="toc-sec"><a href="#sec-2-7">2.7 数零点、开映射定理、Goursat's 定理</a></li>
+<li class="toc-ch"><a href="#ch-3">第 3 章 · 奇点 / Singularity</a></li>
+<li class="toc-sec"><a href="#sec-3-1">3.1 分类奇点</a></li>
+<li class="toc-sec"><a href="#sec-3-2">3.2 Residue. 留数</a></li>
+<li class="toc-sec"><a href="#sec-3-3">3.3 幅角原理</a></li>
+<li class="toc-ch"><a href="#ch-4">第 4 章 · 解析延拓</a></li>
+<li class="toc-sec"><a href="#sec-4-1">4.1 Schwartz 反射原理</a></li>
+<li class="toc-sec"><a href="#sec-4-2">4.2 沿着路径的解析延拓</a></li>
+<li class="toc-sec"><a href="#sec-4-3">4.3 单值性原理 (Monodromy Theorem)</a></li>
+<li class="toc-ch"><a href="#ch-5">第 5 章 · 最大模原理</a></li>
+<li class="toc-sec"><a href="#sec-5-1">5.1 最大模原理</a></li>
+<li class="toc-sec"><a href="#sec-5-2">5.2 Schwarz 引理</a></li>
+<li class="toc-sec"><a href="#sec-5-3">5.3 凸函数与 Hadamard 三圆定理</a></li>
+<li class="toc-sec"><a href="#sec-5-4">5.4 Phragmén–Lindelöf 定理</a></li>
+<li class="toc-ch"><a href="#ch-6">第 6 章 · Riemann 映射定理与解析函数空间</a></li>
+<li class="toc-sec"><a href="#sec-6-1">6.1 连续函数空间</a></li>
+<li class="toc-sec"><a href="#sec-6-2">6.2 解析函数与亚纯函数的空间</a></li>
+<li class="toc-sec"><a href="#sec-6-3">6.3 Riemann 映射定理</a></li>
+<li class="toc-ch"><a href="#ch-7">第 7 章 · 调和函数</a></li>
+<li class="toc-sec"><a href="#sec-7-1">7.1 调和函数的基本性质</a></li>
+<li class="toc-sec"><a href="#sec-7-2">7.2 圆盘上的调和函数</a></li>
+<li class="toc-sec"><a href="#sec-7-3">7.3 次调和与超调和函数</a></li>
+<li class="toc-sec"><a href="#sec-7-4">7.4 Dirichlet 问题</a></li>
+<li class="toc-sec"><a href="#sec-7-5">7.5 Green 函数</a></li>
+</ul>
+</details>
+
+      <article class="math-body">
+<p>
+
+\thispagestyle{empty}</p>
+<p></p>
+<div class="math-center">
+<p>
+该笔记为 2026 秋复变函数课程笔记。<br>[0.9em]
+主要参考了李智强老师的课程内容，以及<br>[0.25em]
+John B.&nbsp;Conway 的 <em>Functions of One Complex Variable I</em>。</p>
+</div>
+<p></p>
+<h2 class="math-ch" id="ch-star-0">一些基础的定义</h2>
+<p>这些定义并没有特殊的意义，只是出于严谨性的必要。
+\[
+  \C := \R\times\R = \{(a,b): a,b\in\R\},
+\]
+其中运算满足
+\[
+  (a,b)+(c,d)=(a+c,\,b+d),\qquad
+  (a,b)\times(c,d)=(ac-bd,\,ad+bc),
+\]
+则 $(\C,+,\times)$ 构成了一个 <em>field</em>。</p>
+<p>\begin{definitionstar}
+  $i:=(0,1)$ 称为虚单位。记 $(a,b)=a+ib$。
+\end{definitionstar}</p>
+<p>记 $\Real(z):=a$ 为实部，$\Imag(z):=b$ 为虚部。</p>
+<p>对 $z=a+bi$，称其共轭（<em>conjugate</em>）为 $a-bi=:\ol z$。</p>
+<p>其 <em>absolute value</em> 或 <em>norm</em> 为 $|z|:=\sqrt{z\ol z}=\sqrt{a^2+b^2}\in\R$。</p>
+<p>则可知 $z=|z|\cos\theta+i|z|\sin\theta$。</p>
+<p>\begin{definitionstar}
+  令 $z\in\C\setminus\{0\}$，其辐角
+  \[
+    \Arg(z):=\{\theta\in\R : z=|z|\cos\theta+i|z|\sin\theta\}.
+  \]</p>
+<p>辐角主值 $\arg(z)\in\Arg(z)\cap[0,2\pi)$。
+\end{definitionstar}</p>
+<p>复平面：这一部分在我看来都是些细碎的小表示，在此按下不表。
+读者在后续阅读中会自己见到或推出这些内容。</p>
+<p>
+<em>de Moivre's formula</em>
+\[
+  (\cos\theta+i\sin\theta)^n=\cos n\theta+i\sin n\theta.
+\]</p>
+<h2 class="math-ch" id="ch-star-1">$\C$ 上的度量与拓扑</h2>
+<p>实际上我更希望这些内容放在 <em>Topology</em> 那一栏中；
+读者可以选择阅读 Munkres 的 <em>Topology</em>（或我还没开始动笔写的笔记）。</p>
+<p>$(\C,d)$，其中 $d(z_1,z_2)=|z_1-z_2|$ 是一个度量空间。对 $(X,d)$ 为度量空间，</p>
+<p><strong>定义</strong>&emsp;
+$B(z,r)=\{y\in X : d(z,y)&lt;r\}$ 称为开球，<br>[0.15em]
+&ensp;$\ol B(z,r)=\{y\in X : d(z,y)\le r\}$ 称为闭球。</p>
+<p>我很欣赏那些在写教科书时将基础定义写得很清楚的人，但是作为个人的笔记我决定：
+略过那些无趣的唠叨。以下仅陈述而证明留给读者。</p>
+<p>\begin{theoremstar}[Cantor's Theorem]
+  一个度量空间 $(X,d)$ 是完备的（<em>complete</em>）iff 对任意的非空闭集序列
+  $\{F_n\}$，$F_1\supset F_2\supset\cdots\supset F_n\supset\cdots$，
+  且 $\diam F_n\to 0$，则 $\bigcap\nolimits_{n=1}^{\infty}F_n$ 包含一个单点。
+\end{theoremstar}</p>
+<p>\begin{theoremstar}[Lebesgue's Covering Theorem]
+  若 $(X,d)$ 是列紧的（亦紧的），且 $\mathscr{U}$ 是 $X$ 的一个开覆盖，
+  那么有一个 $\eps&gt;0$，s.t.\ $\forall x\in X$ 有一个 $G\in\mathscr{U}$，
+  使 $B(x,\eps)\subset G$。</p>
+<p>\end{theoremstar}</p>
+<h2 class="math-ch" id="ch-1"><span class="ch-num">CHAPTER 1</span>解析函数</h2>
+<h3 class="math-sec" id="sec-1-1"><span class="sec-num">1.1</span>连续性</h3>
+<p>这实际上也是一个拓扑概念，然而我的 ghost 告诉我将其移至本章节首肯定没错。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.1</div>
+<p>令 $(X,d)$ 与 $(\Omega,\rho)$ 为度量空间，且 $f:X\to\Omega$ 为函数。
+  若 $a\in X$ 与 $w\in\Omega$，则称 $\lim_{x\to a}f(x)=w$
+  <em>iff</em> for every $\eps&gt;0$ 都有 $\exists\,\delta&gt;0$ 使得
+  $\rho(f(x),w)&lt;\eps$ 对 $\forall\,0&lt;d(x,a)&lt;\delta$ 成立。
+  $f$ 在点 $a$ 处连续，若 $\lim_{x\to a}f(x)=f(a)$。
+  若 $f$ 是在 $X$ 上每一点处连续的，则称 $f$ 是 $X\to\Omega$ 的一个连续函数。</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 1.2</div>
+<p>一个函数 $f:(X,d)\to(\Omega,\rho)$ 一致连续，若对 $\forall\eps&gt;0$，$\exists\,\delta&gt;0$
+  s.t.\ $\rho(f(x),f(y))&lt;\eps$ 对所有 $d(x,y)&lt;\delta$ 成立。</p>
+<p>称 $f$ 为 <em>Lipschitz function</em>，若存在常数 $M$
+  s.t.\ $\rho(f(x),f(y))\le M\,d(x,y)$ 对 $\forall x,y\in X$ 成立。</p>
+</div>
+<p><strong>定义</strong>&emsp; $x\in X$ 到一个集合 $A$ 的距离为
+\[
+  d(x,A)=\inf\{d(x,a): a\in A\}.
+\]</p>
+<p>当然类似我们也能定义集合间的距离。
+\[
+  d(A,B)=\inf\{d(a,b): a\in A,\ b\in B\}.
+\]</p>
+<h3 class="math-sec" id="sec-1-2"><span class="sec-num">1.2</span>一致收敛性</h3>
+<p>考虑 $f,f_1,\ldots$ 是一列 $X\to\Omega$ 的函数。</p>
+<p>$\{f_n\}$ 一致收敛到 $f$（记为 $f=u\text{-}\lim f_n$），
+若对 $\forall\eps&gt;0$ 有一个 $N$ 为自然数
+s.t.\ $\rho(f(x),f_n(x))&lt;\eps$ 对所有 $x\in X$，$n\ge N$ 成立。
+即
+\[
+  \sup\{\rho(f(x),f_n(x)) : x\in X\}\le\eps,\qquad n\ge N.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.3<span class="env-title">（Weierstrass M-Test）</span></div>
+<p>令 $u_n:X\to\C$ 是一个函数 s.t.\ $|u_n(x)|\le M_n$ 对 $\forall x\in X$ 成立。
+  若 $\sum_{n=1}^{\infty}M_n&lt;\infty$，则 $\sum_{n=1}^{\infty}u_n$ 一致收敛。</p>
+</div>
+<h3 class="math-sec" id="sec-1-3"><span class="sec-num">1.3</span>解析函数</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 1.4</div>
+<p>若 $G$ 是一个开集，$G\subset\C$ 与 $f:G\to\C$，则 $f$ 在 $G$ 中某 $a$ 处可微
+  （<em>differentiable</em>），若
+  \[
+    \lim_{h\to 0}\frac{f(a+h)-f(a)}{h}
+  \]
+  存在。这个值表示为 $f'(a)$，称为 $f$ 在 $a$ 处的导数。</p>
+<p>若 $f$ 在每一点 $a\in G$ 处均可导（可微），则称 $f$ 在 $G$ 上可微。</p>
+</div>
+<p>当然我们也有其他称呼：
+若 $f'(a)$ 连续，则称 $f$ 连续可微；
+$f'(a)$ 可微，则称 $f$ 二阶可微，etc.</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.5</div>
+<p>$f:G\to\C$ 称为解析的，若 $f$ 是 $G$ 上连续可微的。</p>
+</div>
+<p>对于复空间 $\C$，其上面的函数的特性是相对于实函数而言十分固定的，
+但至少到现在这些定义似乎与之前在数学分析中学的没什么两样。</p>
+<p>我都默认读者已经熟悉幂级数的相关运算。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.6</div>
+<p>令 $f(z):=\sum_{n=0}^{\infty}a_n(z-a)^n$ 有一个收敛半径 $R&gt;0$，则</p>
+<p>a). 对每个 $k\ge 1$，
+  $$\sum_{n=k}^{\infty}n(n-1)\cdots(n-k+1)\,a_n\,(z-a)^{n-k}
+    \tag*{(1.6)}$$
+  有收敛半径 $R$；</p>
+<p>(b). $f$ 在 $B(a,R)$ 上无穷阶可微，进一步的
+  \[
+    f^{(k)}(z)\ \text{由 (1.6) 给出},\qquad k\ge 1,\ |z-a|&lt;R;
+  \]</p>
+<p>(c). 对 $n\ge 0$，
+  \[
+    a_n=\frac{1}{n!}f^{(n)}(a).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>a).</strong> 只需证明对 $k=1$ 成立，即 $\sum_{n=1}^{\infty}n\,a_n(z-a)^{n-1}$ 有收敛半径 $R$。
+  $$\begin{aligned}
+&amp;\textbf{(1.6)}\quad \frac{1}{R}=\limsup_{n\to\infty}|a_n|^{\frac1n},
+    \qquad\text{而}\quad \lim_{n\to\infty}n^{\frac{1}{n-1}}=1,\\
+    &amp;\Longrightarrow\quad \limsup_{n\to\infty}|a_n\cdot n|^{\frac{1}{n-1}}
+    =\frac{1}{R}.
+\end{aligned}$$</p>
+<p><strong>b)</strong> 对 $|z-a|&lt;R$，记
+  \[
+    g(z):=\sum_{n=1}^{\infty}n\,a_n(z-a)^{n-1},\qquad
+    S_n(z):=\sum_{k=0}^{n}a_k(z-a)^k,\qquad
+    R_n(z):=\sum_{k=n+1}^{\infty}a_k(z-a)^k .
+  \]</p>
+<p>对固定的 $w\in B(a,R)$，考虑 $\delta_0&gt;0$ s.t.\ $\ol B(w,\delta_0)\subset B(a,R)$。</p>
+<p>则对 $z\in B(w,\delta_0)$，
+  \[
+    \frac{f(z)-f(w)}{z-w}-g(w)
+    =\left(\frac{S_n(z)-S_n(w)}{z-w}-S_n'(w)\right)
+    +\bigl(S_n'(w)-g(w)\bigr)
+    +\left(\frac{R_n(z)-R_n(w)}{z-w}\right),
+  \]
+  而
+  \[
+    \left|\frac{R_n(z)-R_n(w)}{z-w}\right|
+    =\left|\sum_{k=n+1}^{\infty}a_k\,\frac{(z-a)^k-(w-a)^k}{z-w}\right|
+    \le\sum_{k=n+1}^{\infty}|a_k|\cdot k\,R^{k-1},
+  \]
+  其中最后一步用了 $\left|\frac{(z-a)^k-(w-a)^k}{z-w}\right|\le kR^{k-1}$
+  （因为 $|z-a|,|w-a|\le R$）。</p>
+<p>则因后者收敛，$\exists N_1$ s.t.\ $n&gt;N_1$，
+  $\left|\dfrac{R_n(z)-R_n(w)}{z-w}\right|&lt;\dfrac{\eps}{3}$。</p>
+<p>同理，因 $S_n'(w)\to g(w)$，$\exists N_2$ s.t.\ $n&gt;N_2$，
+  $|S_n'(w)-g(w)|&lt;\dfrac{\eps}{3}$。</p>
+<p>而对第一个式子：取 $n&gt;\max(N_1,N_2)$ 并固定，对这个 $n$ 可选取 $0&lt;\delta\le\delta_0$ s.t.
+  \[
+    \left|\frac{S_n(z)-S_n(w)}{z-w}-S_n'(w)\right|&lt;\frac{\eps}{3}
+    \qquad(|z-w|&lt;\delta).
+  \]
+  于是对 $|z-w|&lt;\delta$，三者相加即证。$\Rightarrow f'(w)=g(w)$。</p>
+<p><strong>c).</strong> 为 b) 的直接推论。$\square$</p>
+<span class="qed">□</span></div>
+<p>于是我们得到幂级数都是解析的。
+接下来的推论略显突兀，但是必要的。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.7</div>
+<p>$G$ 开且连通，且 $f:G\to\C$ 可微，$f'(z)=0$ 对 $\forall z\in G$ 成立，
+  则 $f$ 是常值函数。</p>
+</div>
+<p>证明留给读者。（这不是显然的！）</p>
+<p>我们定义：
+\[
+  e^z=\sum_{n=0}^{\infty}\frac{1}{n!}z^n
+  \qquad(\text{则其收敛半径为 }\infty)
+\]
+\[
+  \cos z=1-\frac{z^2}{2!}+\frac{z^4}{4!}-\cdots=\frac12\bigl(e^{iz}+e^{-iz}\bigr),
+\]
+\[
+  \sin z=z-\frac{z^3}{3!}+\frac{z^5}{5!}-\cdots=\frac{1}{2i}\bigl(e^{iz}-e^{-iz}\bigr).
+\]</p>
+<p>则有如下性质：
+\[
+  \frac{\mathrm{d}}{\mathrm{d}z}e^z=e^z,\qquad
+  e^{iz}=\cos z+i\sin z,\qquad
+  \cos^2z+\sin^2z=1,
+\]
+\[
+  z=|z|e^{i\theta},\qquad \theta=\arg(z).
+\]
+（不难发现 $e^{i\theta}$，$\theta\in[0,2\pi]$ 即为单位圆周。）</p>
+<p>
+一个函数称为有周期 $c$ 的，若 $f(z+c)=f(z)$ 对 $\forall z\in\C$ 成立。
+则若 $e^c=1$，显然 $e^z$ 有周期 $c$。（显然，$c=2k\pi i$！）</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>则若我们用 $\Imag(z)=(2k+1)\pi$，$k\in\mathbb Z$ 分割平面，
+则每条条带中间 $e^z$ 的表现都是相同。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.8</div>
+<p>若 $G$ 是一个连通开集，$G\subset\C$，且 $f:G\to\C$ 是连续函数，s.t.\ $z=\exp(f(z))$，
+  则称 $f$ 是一个对数分支。</p>
+</div>
+<p>则并不难看出，若对整个 $\C$ 定义，则 $f$ 是不解析的。
+（这是因为 $f$ 一定会在某位置跳跃到虚部 $\pm2\pi i$ 的位置。）但若令
+\[
+  G:=\C-\{z\in\R : z\le 0\},
+\]
+则 $f$ 是解析的。对在这个 $G$ 上的对数称为对数主支，即
+\[
+  f(re^{i\theta})=\log|r|+i\theta,\qquad \theta\in(-\pi,\pi).
+\]</p>
+<p>不难发现，连通性在讨论解析函数时起到了一个重要的作用。
+比如命题 1.3.4 就在 $G$ 不连通时不成立。</p>
+<p>我们称一个连通开子集为一个区域（<em>region</em>）。
+给定一个 $Z\subset X$，$Z$ 的一个连通分支为 $Z$ 的一个极大连通子集。</p>
+<p>如果读者已经修过数学分析 III 的话，肯定不禁思考复数域中的微分和常规的多元微积分的区别。
+毕竟他们还是十分相像的。</p>
+<p>我们令 $u(x,y)=\Real f(x+iy)$，$v(x,y)=\Imag f(x+iy)$，则两者为实函数。
+则
+\[
+  \frac{f(z+h)-f(z)}{h}=\frac{f(x+h+iy)-f(x+iy)}{h}.
+\]
+考虑 $h$ 从实轴与虚轴的逼近。</p>
+<p><strong>实轴逼近时：</strong>
+\[
+  \frac{f(z+h)-f(z)}{h}
+  =\frac{u(x+h,y)-u(x,y)}{h}+i\,\frac{v(x+h,y)-v(x,y)}{h},
+\]
+则 $f'(z)=u_x(x,y)+i\,v_x(x,y)$。</p>
+<p><strong>虚轴逼近时：</strong>
+$$\begin{aligned}
+\frac{f(z+ih)-f(z)}{ih}
+  &amp;=-i\,\frac{u(x,y+h)-u(x,y)}{h}+\frac{v(x,y+h)-v(x,y)}{h}\\
+  &amp;=-i\,\frac{\partial u}{\partial y}(x,y)+\frac{\partial v}{\partial y}(x,y)
+  =-i\,u_y(x,y)+v_y(x,y).
+\end{aligned}$$</p>
+<p>则我们得到 $v_x(x,y)=-u_y(x,y)$，$u_x(x,y)=v_y(x,y)$。
+这组方程称为 Cauchy-Riemann \mbox{方程}：
+$$\frac{\partial u}{\partial x}=\frac{\partial v}{\partial y},\qquad
+  -\frac{\partial u}{\partial y}=\frac{\partial v}{\partial x}
+  \tag*{(1.9)}$$</p>
+<p>若再进行一次微分操作可以得到
+$$\frac{\partial^2u}{\partial x^2}+\frac{\partial^2u}{\partial y^2}=0
+  \tag*{(1.10)}$$
+满足 (1.10) 的实函数被称为是\mbox{调和}的。</p>
+<p>$u,v$ 满足 $f=u+iv$ 解析 $\Rightarrow$ 一定满足 Cauchy-Riemann 方程。
+但反之也是成立的（为什么是“但”？）。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.9</div>
+<p>令 $u,v$ 为区域 $G$ 上的实值函数，且 $u,v$ 有连续偏导数。
+  则 $f:G\to\C$ 由 $f(z)=u(z)+iv(z)$ 定义时，$f$ 解析 iff $u,v$ 满足 Cauchy-Riemann 方程。</p>
+</div>
+<p>若对一个 $u$ 为实值函数，$\exists v$ s.t.\ $f=u+iv$ 解析，
+则称 $v$ 为 $u$ 的\mbox{调和}共轭；则 $u$ 存在\mbox{调和}共轭 $\Rightarrow$ $u$ \mbox{调和}。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.10</div>
+<p>令 $G$ 是个单连通区域，则若 $u:G\to\R$ \mbox{调和}，则 $u$ 存在\mbox{调和}共轭。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>设 $G$ 是单连通区域，$u:G\to\R$ \mbox{调和}（故 $u\in C^2$）。取定 $z_0\in G$，
+  对 $z\in G$ 定义
+  \[
+    v(z):=\int_{z_0}^{z}\bigl(-u_y\,\mathrm dx+u_x\,\mathrm dy\bigr).
+  \]
+  沿 $G$ 内任一条连接 $z_0$ 与 $z$ 的分段光滑路径积分。</p>
+<p><strong>第一步：积分与路径无关。</strong> 记 $\omega:=-u_y\,\mathrm dx+u_x\,\mathrm dy$，
+  即 $P=-u_y$，$Q=u_x$。由 $\Delta u=0$，
+  \[
+    \frac{\partial Q}{\partial x}-\frac{\partial P}{\partial y}
+    =u_{xx}+u_{yy}=0,
+  \]
+  故 $\omega$ 是闭形式。$G$ 单连通，闭形式在 $G$ 上必恰当
+  （这是多元微积分的标准结论：单连通区域上的闭形式沿任意闭曲线积分为 $0$），
+  于是沿不同路径的积分相同，$v$ 在 $G$ 上良定义且 $C^1$。</p>
+<p><strong>第二步：$(u,v)$ 满足 Cauchy-Riemann 方程。</strong> 由 $\mathrm dv=\omega$ 得
+  \[
+    v_x=-u_y,\qquad v_y=u_x .
+  \]
+  这与 $u_x=v_y$、$u_y=-v_x$ 是同一组条件。又 $u,v$ 都 $C^1$，
+  故由定理 1.3.6，$f:=u+iv$ 在 $G$ 上解析。</p>
+<p>\textbf{第三步：$v$ \mbox{调和}。} $v$ 是解析函数的虚部，由 (1.10) 它满足 Laplace 方程，
+  即 $v$ \mbox{调和}。故 $v$ 是 $u$ 的\mbox{调和}共轭。$\square$</p>
+<span class="qed">□</span></div>
+<p>
+<strong>Remark</strong>&emsp;
+单连通的条件是必须的。取 $G=\C\setminus\{0\}$，$u(z)=\log|z|$ 在 $G$ 上\mbox{调和}，
+但它在 $G$ 上没有\mbox{调和}共轭。</p>
+<p>若存在 $v$，则 $v_x=-u_y$、$v_y=u_x$，即
+$\mathrm dv=-u_y\,\mathrm dx+u_x\,\mathrm dy$。
+但沿单位圆 $z=e^{it}$（$t:0\to2\pi$）走一圈，
+由 $u_x=\dfrac{x}{r^2}=\cos t$、$u_y=\dfrac{y}{r^2}=\sin t$（$r=|z|$）得
+\[
+  \int_{|z|=1}\bigl(-u_y\,\mathrm dx+u_x\,\mathrm dy\bigr)
+  =\int_0^{2\pi}\bigl(\sin^2t+\cos^2t\bigr)\,\mathrm dt=2\pi\neq0 .
+\]
+而恰当形式沿闭曲线的积分必为 $0$：
+$\oint\mathrm dv=v\bigl(z(2\pi)\bigr)-v\bigl(z(0)\bigr)=0$。矛盾。</p>
+<p>直观上，$\log|z|$ 的“共轭”就是辐角 $\theta$，绕原点转一圈 $\theta$ 会多出 $2\pi$，
+不是单值函数；单连通排除了这种“绕洞”的情形。</p>
+<h3 class="math-sec" id="sec-1-4"><span class="sec-num">1.4</span>路径，曲线与共形映射</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 1.11</div>
+<p>考虑 $\gamma:[a,b]\to\C$，$\gamma(t)=(x(t),y(t))$，$a,b\in\R$。
+  若 $\gamma\in C^0$ 则称 $\gamma$ 是连续曲线。</p>
+<p>$\gamma\in C^1$ 且 $\gamma'(t)=(x'(t),y'(t))\neq(0,0)$，则称为 <em>smooth path</em>。</p>
+<p>若 $\exists\,a=x_0&lt;x_1&lt;\cdots&lt;x_n=b$ s.t.\ $\gamma|_{[x_i,x_{i+1}]}$ smooth，
+  则称 $\gamma$ <em>piecewise smooth</em>。</p>
+<p>对 $\gamma$ 若
+  \[
+    \int_a^b\sqrt{x'(t)^2+y'(t)^2}\,\mathrm{d}t&lt;+\infty
+  \]
+  有定义，则称 $\gamma$ 是可求长曲线。</p>
+</div>
+<p>对 smooth 的 $\gamma(t)$ 可以定义
+\[
+  \gamma'(t)=\lim_{h\to0}\frac{\gamma(t+h)-\gamma(t)}{h}.
+\]</p>
+<p>对 $\gamma_1,\gamma_2$ smooth，且 $\gamma_1(t_1)=\gamma_2(t_2)=:z_0$，
+则称 $\gamma_1$ 与 $\gamma_2$ 在 $z_0$ 处夹角为
+\[
+  \arg\gamma_2'(t_2)-\arg\gamma_1'(t_1).
+\]</p>
+<p>对于 $f:G\to\C$ 解析，与 $\gamma$ 为 $G$ 中一条 <em>smooth path</em>，
+则 $\sigma=f\circ\gamma$ 也是 <em>smooth path</em>，且
+\[
+  \sigma'(t_0)=f'(\gamma(t_0))\cdot\gamma'(t_0)=f'(z_0)\cdot\gamma'(t_0)
+\]
+（前提是两者均为非 $0$），则
+\[
+  \arg\sigma'(t_0)=\arg f'(z_0)+\arg\gamma'(t_0).
+\]</p>
+<p>现在我们考虑 $f$ 同时在 $\gamma_1$ 与 $\gamma_2$ 上的作用。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.12</div>
+<p>若 $f:G\to\C$ 是解析函数，则 $f$ 在每个 $z_0$ 处保持角度，
+  其中 $z_0\in G$ 且 $f'(z_0)\neq0$。</p>
+</div>
+<p>一个映射 $f:G\to\C$ 若保持角度，且 $\lim_{z\to a}\frac{|f(z)-f(a)|}{|z-a|}$ 存在，
+被称为共形映射。</p>
+<p>我们考虑一类映射。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.13</div>
+<p>一个形如 $S(z)=\frac{az+b}{cz+d}$ 的映射被称为线性分式变换。
+  若 $a,b,c,d$ 满足 $ad-bc\neq0$，则 $S(z)$ 称为 <em>Möbius transformation</em>。</p>
+<p>$S(z)=z+a$ 被称为平移（<em>translation</em>）；
+  $S(z)=az$，$a&gt;0$ 被称为扩张（<em>dilation</em>）；
+  $S(z)=e^{i\theta}z$ 被称为旋转（<em>rotation</em>）；
+  $S(z)=\frac{1}{z}$ 被称为反演（<em>inversion</em>）。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.14</div>
+<p>若 $S$ 是 <em>Möbius transformation</em>，则 $S$ 是 <em>translation</em>、
+  <em>dilation</em>、<em>rotation</em>、<em>inversion</em> 的复合。</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 1.15</div>
+<p>对 $z_1\in\C_\infty$，$(z_1,z_2,z_3,z_4)$ 称为其交比，是 $z_1$ 在
+  <em>Möbius transformation</em> $\varphi$ 下的像，其中
+  $\varphi(z_2)=1$，$\varphi(z_3)=0$，$\varphi(z_4)=\infty$。</p>
+</div>
+<p>其实这应该是大一几何课的内容，以下性质只供唤起读者满是尘封的记忆。</p>
+<p>对 Möbius 变换 $T$ 有：</p>
+<ol>
+<p>\renewcommand{\labelenumi}{\textcircled{\scriptsize\arabic{enumi}}}</p>
+<li>
+$T$ 可逆，即存在 <em>Möbius transformation</em> $S$ s.t.\ $S\circ T(z)=z$
+        对 $\forall z\in\C_\infty$ 成立；
+</li>
+<li>
+$T$ 保持交比，即 $(z_1,z_2,z_3,z_4)=(Tz_1,Tz_2,Tz_3,Tz_4)$；
+</li>
+<li>
+若有 $\C_\infty$ 中的不同点 $z_1,z_2,z_3,z_4$ 与 $w_1,w_2,w_3,w_4$，则
+        有唯一的 <em>Möbius transformation</em> $S$ s.t.\ $S(z_i)=w_i$，$i=1,2,3,4$；
+</li>
+<li>
+对 $\C_\infty$ 中不同的点 $z_1,z_2,z_3,z_4$，
+        $(z_1,z_2,z_3,z_4)\in\R$ iff $z_1,z_2,z_3,z_4$ 在一个圆上。
+</li>
+</ol>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.16</div>
+<p><em>Möbius transformation</em> 将圆映射到圆。</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 1.17</div>
+<p>令 $\Gamma$ 是穿过 $z_2,z_3,z_4$ 的圆，则 $z,z^*\in\C_\infty$ 被称为关于 $\Gamma$ 对称，若
+  \[
+    (z,z_2,z_3,z_4)=\overline{(z^*,z_2,z_3,z_4)} .
+  \]</p>
+</div>
+<p>对称性不依赖 $z_2,z_3,z_4$ 的证明留给读者。
+我们将 $\Gamma$ 上有序点对 $(z,z^*)$ 称为 $\Gamma$ 的一个定向。</p>
+<p>
+<strong>1.20（对称性原理）</strong>&emsp;
+若 <em>Möbius transformation</em> $T$ 将 $\Gamma_1\to\Gamma_2$，
+则 $T$ 将关于 $\Gamma_1$ 对称的点对映射到关于 $\Gamma_2$ 对称的点对。</p>
+<p>我们称 $z$ 在定向 $(z_1,z_2,z_3)$ 下的圆 $\Gamma$ 右侧，若
+\[
+  \{z:\Imag(z,z_1,z_2,z_3)&gt;0\};
+\]
+左侧，若
+\[
+  \{z:\Imag(z,z_1,z_2,z_3)&lt;0\}.
+\]</p>
+<p>
+<strong>1.21（定向原理）</strong>&emsp;
+令 $\Gamma_1,\Gamma_2$ 是 $\C_\infty$ 中的两个圆，
+且 $T$ 为 <em>Möbius transformation</em> s.t.\ $T(\Gamma_1)=\Gamma_2$。
+令 $(z_1,z_2,z_3)$ 是 $\Gamma_1$ 的一个定向，
+则 $(Tz_1,Tz_2,Tz_3)$ 为 $\Gamma_2$ 的一个定向，且 $T$ 将 $\Gamma_1$ 左侧映射到
+$\Gamma_2$ 左侧，$\Gamma_1$ 右侧映射到 $\Gamma_2$ 右侧。</p>
+<p>最后为下一章作一点铺垫。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.18</div>
+<p>一个 <em>Jordan curve</em> $\gamma:[0,1]\to\C$ 是一条连续曲线，
+  且 $\gamma(0)=\gamma(1)$，$\forall\,0&lt;s&lt;t\le1$，$\gamma(t)\neq\gamma(s)$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.19<span class="env-title">（Jordan 曲线定理）</span></div>
+<p>令 $\gamma$ 为平面 $\C$ 上的一条 <em>Jordan curve</em>。那么 $\gamma$ 的像的补集
+  由两个不同的连通分支组成。其中一个分支是有界的，另外一个是无界的。
+  $\gamma$ 的像就是任何一个分支的边界。</p>
+</div>
+<p>思考题：找到 Jordan 的原始证明并完善它。</p>
+<h2 class="math-ch" id="ch-2"><span class="ch-num">CHAPTER 2</span>复积分</h2>
+<p>这一章我们终于要接触一些有意思的事情了。</p>
+<h3 class="math-sec" id="sec-2-1"><span class="sec-num">2.1</span>Riemann–Stieltjes 积分</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 2.1</div>
+<p>一个函数 $\gamma:[a,b]\to\C$（$[a,b]\subset\R$）称为有界变差，
+  如果存在常数 $M&gt;0$ s.t.\ 对 $\forall$ 划分 $P:\ a=t_0&lt;t_1&lt;\cdots&lt;t_m=b$ 有
+  \[
+    v(\gamma;P)=\sum_{k=1}^{m}|\gamma(t_k)-\gamma(t_{k-1})|\le M .
+  \]
+  $\gamma$ 的全变差 $V(\gamma)$ 定义为
+  \[
+    V(\gamma):=\sup\{v(\gamma;P): P\ \text{是}\ [a,b]\ \text{的一个划分}\}.
+  \]
+  显然，$V(\gamma)\le M&lt;\infty$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.2</div>
+<p>若 $\gamma:[a,b]\to\C$ 是 <em>piecewise smooth</em> 的，则 $\gamma$ 有界变差，且
+  \[
+    V(\gamma)=\int_a^b|\gamma'(t)|\,\mathrm dt .
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.3</div>
+<p>令 $\gamma:[a,b]\to\C$ 有界变差，且 $f:[a,b]\to\C$ 连续，则有一个复数 $I$
+  s.t.\ $\forall\eps&gt;0$，$\exists\,\delta&gt;0$ s.t.\ 当 $P=\{t_0&lt;t_1&lt;\cdots&lt;t_m\}$ 是
+  $[a,b]$ 的一个划分、且 $\|P\|=\max\{|t_k-t_{k-1}|:1\le k\le m\}&lt;\delta$ 时，
+  \[
+    \Bigl|I-\sum_{k=1}^{m}f(\tau_k)\bigl(\gamma(t_k)-\gamma(t_{k-1})\bigr)\Bigr|&lt;\eps
+  \]
+  对任意 $t_{k-1}\le\tau_k\le t_k$ 成立。</p>
+</div>
+<p>这个 $I$ 称为 $f$ 在 $\gamma$ 上的 Riemann–Stieltjes 积分，记为
+\[
+  I=\int_a^b f\,\mathrm d\gamma=\int_a^b f(t)\,\mathrm d\gamma(t).
+\]</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>$f$ 连续 $\Rightarrow$ $f$ 一致连续，则可以找到一列 $\delta_1&gt;\delta_2&gt;\cdots$
+  s.t.\ $|s-t|&lt;\delta_m$ 时 $|f(s)-f(t)|&lt;1/m$。</p>
+<p>记 $\mathcal P_m$ 为所有 $\|P\|&lt;\delta_m$ 的划分的集合，再记
+  \[
+    F_m=\overline{\Bigl\{\sum_{k=1}^{n}f(\tau_k)\bigl[\gamma(t_k)-\gamma(t_{k-1})\bigr]:
+    \ P\in\mathcal P_m,\ t_{k-1}\le\tau_k\le t_k\Bigr\}} .
+  \]
+  则只需说明：
+  \[
+    F_1\supset F_2\supset\cdots\supset F_m\supset\cdots\quad(\text{这是显然的！}),
+    \qquad \operatorname{diam}F_m\le\frac{2}{m}V(\gamma).
+  \]
+  则由 Cantor 定理 $\bigcap_{i=1}^{\infty}F_i=\{I\}$，$I$ 即为所求。</p>
+<p>记 $S(P)=\sum_{k=1}^{n}f(\tau_k)\bigl[\gamma(t_k)-\gamma(t_{k-1})\bigr]$。
+  与 $Q$ 为 $P$ 的加细，考虑 $|S(P_1)-S(Q_1)|$，则读者不难判断
+  \[
+    |S(P_1)-S(Q_1)|&lt;\frac{1}{m}V(\gamma).
+  \]
+  则对 $P,R\in\mathcal P_m$，取其共同加细 $Q$ 有
+  \[
+    |S(P)-S(R)|\le|S(P)-S(Q)|+|S(Q)-S(R)|&lt;\frac{2}{m}V(\gamma).
+  \]
+  即证。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.4</div>
+<p>若 $\gamma$ 是 <em>piecewise smooth</em> 且 $f:[a,b]\to\C$ 连续，则
+  \[
+    \int_a^b f\,\mathrm d\gamma=\int_a^b f(t)\,\gamma'(t)\,\mathrm dt .
+  \]</p>
+</div>
+<p>从上一章我们已知 $f\circ\gamma$ 为 $[a,b]\to\C$ 上的一个连续函数。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.5</div>
+<p>若 $\gamma:[a,b]\to\C$ 可求长，且 $f$ 是定义在 $\gamma$ 上的连续函数，
+  则 $f$ 沿 $\gamma$ 的积分是
+  \[
+    \int_a^b f\bigl(\gamma(t)\bigr)\,\mathrm d\gamma(t).
+  \]
+  同样能写为
+  \[
+    \int_\gamma f=\int_\gamma f(z)\,\mathrm dz .
+  \]</p>
+</div>
+<p>对于这个定义，似乎并不是十分令人满意：若 $\gamma_1$ 和 $\gamma_2$ 共享一样的路径，
+但表达式并不同。是否有 $\int_{\gamma_1}f(z)\,\mathrm dz=\int_{\gamma_2}f(z)\,\mathrm dz$？</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.6</div>
+<p>若 $\gamma:[a,b]\to\C$ 可求长，$\varphi:[c,d]\to[a,b]$ 连续不减，
+  $\varphi(c)=a$，$\varphi(d)=b$，则对任意 $f$ 在 $\gamma$ 上连续，
+  \[
+    \int_\gamma f=\int_{\gamma\circ\varphi}f .
+  \]</p>
+</div>
+<p>在 Conway 的书中将 <em>curve</em> 与 <em>path</em> 作了一个区分，即 <em>curve</em>
+是一个 <em>path</em> 的等价类。但在使用中我们大可不必经过这样复杂的考虑。</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 2.7<span class="env-title">（多边形逼近）</span></div>
+<p>设 $\gamma:[a,b]\to\C$ 可求长，$f$ 在 $\gamma$ 上连续。则存在一列折线（因而是分段光滑的曲线）
+  $\{\gamma_n\}$，使得
+  \[
+    \int_{\gamma_n}f\,\mathrm d\gamma_n\longrightarrow\int_\gamma f\,\mathrm d\gamma
+    \qquad(n\to\infty),
+  \]
+  且 $V(\gamma_n)\le V(\gamma)$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取划分 $P_n:\ a=t_0&lt;t_1&lt;\cdots&lt;t_m=b$ 使 $\|P_n\|\to0$，令 $\gamma_n$ 为以
+  $\gamma(t_0),\ldots,\gamma(t_m)$ 为顶点的折线。记 $V_k$ 为 $\gamma|_{[t_{k-1},t_k]}$ 的全变差，
+  则 $V_k\ge|\gamma(t_k)-\gamma(t_{k-1})|$，且 $\sum_k V_k\to V(\gamma)$。于是
+  $$\begin{aligned}
+\Bigl|\int_\gamma f\,\mathrm d\gamma-\int_{\gamma_n}f\,\mathrm d\gamma_n\Bigr|
+    &amp;\le\sum_{k}\int_{t_{k-1}}^{t_k}\bigl|f(\gamma(t))-f(\gamma(t_{k-1}))\bigr|\,|\mathrm d\gamma|\\
+    &amp;\quad+\max_{\gamma}|f|\cdot\Bigl(V(\gamma)-\sum_{k}\bigl|\gamma(t_k)-\gamma(t_{k-1})\bigr|\Bigr).
+\end{aligned}$$
+  由 $f$ 在紧集 $\gamma([a,b])$ 上一致连续，第一项当 $\|P_n\|\to0$ 时趋于 $0$；
+  第二项中 $\sum_k|\gamma(t_k)-\gamma(t_{k-1})|\to V(\gamma)$，故也趋于 $0$。
+  又折线的长度不超过原曲线的变差，即 $V(\gamma_n)\le V(\gamma)$。$\square$</p>
+<span class="qed">□</span></div>
+<p>作为 Section 1 的结束：我们称 $F$ 是 $f$ 的原函数，若 $F'=f$。
+则对 $\gamma$ 从 $\alpha$ 开始到 $\beta$ 结束，
+\[
+  \int_\gamma f=F(\beta)-F(\alpha).
+\]
+这似乎没什么新奇的，但实际上我们会发现实际情况会复杂得多：
+因为并非所有函数都有原函数。</p>
+<h3 class="math-sec" id="sec-2-2"><span class="sec-num">2.2</span>幂级数展开</h3>
+<p>令人惊讶的是，到这里课程已经过半。而我好像什么都还没学。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.8</div>
+<p>令 $\varphi:[a,b]\times[c,d]\to\C$ 为一个连续函数，并定义
+  \[
+    g(t):=\int_a^b\varphi(s,t)\,\mathrm ds,\qquad t\in[c,d].
+  \]
+  则 $g$ 连续。进一步的，若 $\dfrac{\partial\varphi(s,t)}{\partial t}$ 存在且连续，
+  则 $g$ 连续可微，且
+  \[
+    g'(t)=\int_a^b\frac{\partial\varphi}{\partial t}(s,t)\,\mathrm ds .
+  \]</p>
+</div>
+<p>通过命题 2.2.1 我们可以得到
+\[
+  \int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mathrm ds=2\pi,\qquad |z|&lt;1 .
+\]</p>
+<p>事实上，记 $\varphi(s,t)=\dfrac{e^{is}}{e^{is}-tz}$，则
+$g(0)=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}}\,\mathrm ds=2\pi$，且
+\[
+  g'(t)=\int_0^{2\pi}\frac{e^{is}\cdot z}{(e^{is}-tz)^2}\,\mathrm ds ,
+\]
+而 $\dfrac{e^{is}\cdot z}{(e^{is}-tz)^2}=i\Bigl(\dfrac{z}{e^{is}-tz}\Bigr)'$，
+$\Rightarrow$ $g'(t)=0$ 对 $\forall t\in[0,d]$ 成立
+$\Rightarrow$ $g(1)=2\pi=\displaystyle\int_0^{2\pi}\frac{e^{is}}{e^{is}-z}\,\mathrm ds$。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.9</div>
+<p>令 $f:G\to\C$ 解析，且 $\ol B(a,r)\subset G$（$r&gt;0$），若
+  $\gamma(t):=a+re^{it}$（$0\le t\le2\pi$），则
+  \[
+    f(z)=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-z}\,\mathrm dw
+    \qquad(|z-a|&lt;r).
+  \]</p>
+</div>
+<p>这是 Cauchy 积分公式的一个推论，但我们暂时用不上牛刀。</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>不妨令 $a=0$，$r=1$。
+  \[
+    f(z)=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-z}\,\mathrm dw
+    =\frac{1}{2\pi}\int_0^{2\pi}\frac{f(e^{is})\,e^{is}}{e^{is}-z}\,\mathrm ds .
+  \]
+  只需
+  \[
+    \int_0^{2\pi}\Bigl[\frac{f(e^{is})\,e^{is}}{e^{is}-z}-f(z)\Bigr]\,\mathrm ds=0 .
+  \]</p>
+<p>我们考虑
+  \[
+    \varphi(s,t)=\frac{f\bigl(z+t(e^{is}-z)\bigr)\,e^{is}}{e^{is}-z}-f(z).
+  \]
+  我的理解是把函数从圆上收缩到 $z$ 上的过程，只要证明在这个变化中
+  $\int_0^{2\pi}\varphi(s,t)\,\mathrm ds$ 不变。</p>
+<p>则 $\int_0^{2\pi}\varphi(s,0)\,\mathrm ds=0$，而
+  \[
+    \int_0^{2\pi}\frac{\partial\varphi}{\partial t}(s,t)\,\mathrm ds
+    =\int_0^{2\pi}e^{is}\,f'\bigl(z+t(e^{is}-z)\bigr)\,\mathrm ds=0
+  \]
+  （有原函数）。$\Rightarrow$
+  \[
+    \int_0^{2\pi}\varphi(s,0)\,\mathrm ds=\int_0^{2\pi}\varphi(s,1)\,\mathrm ds=0 ,
+  \]
+  原式即证。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">引理 2.10</div>
+<p>令 $\gamma$ 是可求长曲线，$\gamma\subset\C$，$F_n,F$ 为 $\gamma$ 的像上的连续函数，
+  若 $F=u\text{-}\lim F_n$，则
+  \[
+    \int_\gamma F=\lim_{n\to\infty}\int_\gamma F_n .
+  \]</p>
+</div>
+<p>有了以上知识，我们最后可以推出 $f$ 的幂级数展开。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.11</div>
+<p>令 $f$ 在 $B(a,R)$ 中解析，则
+  \[
+    f(z)=\sum_{n=0}^{\infty}a_n(z-a)^n\qquad(z\in B(a,R))
+  \]
+  成立，其中 $a_n=\dfrac{1}{n!}f^{(n)}(a)$，且该级数收敛半径 $\ge R$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取 $0&lt;r&lt;R$，则 $\ol B(a,r)\subset B(a,R)$。对 $\gamma=a+re^{it}$（$0\le t\le2\pi$），
+  \[
+    f(z)=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-z}\,\mathrm dw .
+  \]
+  记 $M=\max\{|f(w)|:|w-a|=r\}$。</p>
+<p>考虑
+  \[
+    \sum_{n=0}^{\infty}\frac{(z-a)^n}{(w-a)^n}=\frac{w-a}{w-z}
+  \]
+  （这个级数显然是收敛的），则
+  \[
+    \frac{f(w)}{w-z}=\sum_{n=0}^{\infty}\frac{f(w)}{(w-a)^{n+1}}\,(z-a)^n .
+  \]
+  因
+  \[
+    \Bigl|\frac{f(w)}{(w-a)^{n+1}}(z-a)^n\Bigr|
+    \le\frac{M}{r}\Bigl(\frac{|z-a|}{r}\Bigr)^n ,
+  \]
+  则由 $M$-test，$\sum\limits_{n=0}^{\infty}\dfrac{f(w)}{(w-a)^{n+1}}(z-a)^n$ 一致收敛。
+  $\Rightarrow$
+  \[
+    f(z)=\frac{1}{2\pi i}\int_\gamma\sum_{n=0}^{\infty}
+    \frac{f(w)}{(w-a)^{n+1}}(z-a)^n\,\mathrm dw
+    =\sum_{n=0}^{\infty}\frac{1}{2\pi i}\int_\gamma
+    \frac{f(w)}{(w-a)^{n+1}}\,\mathrm dw\cdot(z-a)^n .
+  \]
+  令 $a_n=\dfrac{1}{2\pi i}\displaystyle\int_\gamma\dfrac{f(w)}{(w-a)^{n+1}}\,\mathrm dw$，
+  则上式对 $|z-a|\le r$ 内收敛。</p>
+<p>经过简单运算，$a_n=\dfrac{1}{n!}f^{(n)}(a)$，且 $\forall r&lt;R$ 级数均收敛。
+  $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.12</div>
+<p>若 $f:G\to\C$ 解析，则 $f$ 无穷阶可导。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.13</div>
+<p>若 $f:G\to\C$ 解析，且 $\ol B(a,r)\subset G$，则
+  \[
+    f^{(n)}(a)=\frac{n!}{2\pi i}\int_\gamma\frac{f(w)}{(w-a)^{n+1}}\,\mathrm dw .
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.14<span class="env-title">（Cauchy 估计）</span></div>
+<p>令 $f$ 在 $B(a,R)$ 上解析，且 $|f(z)|\le M$ 对 $\forall z\in B(a,R)$ 成立，则
+  \[
+    |f^{(n)}(a)|\le\frac{n!\,M}{R^n}.
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.15</div>
+<p>若 $f$ 是 $B(a,R)$ 上的解析函数，$\gamma$ 为 $B(a,R)$ 中一闭曲线，则 $f$ 有原函数，
+  且
+  \[
+    \int_\gamma f\,\mathrm d\gamma=0,\qquad \int_\gamma f=0 .
+  \]</p>
+</div>
+<h3 class="math-sec" id="sec-2-3"><span class="sec-num">2.3</span>解析函数的零点</h3>
+<p>如果我的记忆还清晰，那么李老师先讲了 Cauchy 积分公式，再讲了零点，
+但我感觉零点这章先讲比较好。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.16</div>
+<p>若 $f:G\to\C$ 解析，且 $a\in G$ 满足 $f(a)=0$，则 $a$ 是 $f$ 的一个 $m$ 阶零点
+  （$m\ge1$），若有一个 $g:G\to\C$ s.t.
+  \[
+    f(z)=(z-a)^m g(z),\qquad g(a)\neq0 .
+  \]</p>
+</div>
+<p>
+如果读者还碰巧记得代数基本定理的话，它告诉我们：任何无零点的多项式是常数。
+那么，如果我们能对一个多项式进行拆分，就得到了代数基本定理的另一种说法。
+但在这之前，我们先回到零点的讨论。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.17</div>
+<p>一个整函数（<em>entire function</em>）是一个在整个 $\C$ 上有定义且解析的函数 $f$。</p>
+</div>
+<p>我个人会更偏向叫它 <em>entire function</em>。整函数听起来就像 $f(z)\in\mathbb Z$ 一样。</p>
+<p>则由定理 2.2.4，</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.18</div>
+<p>若 $f$ 是一个 <em>entire function</em>，那么 $f$ 有幂级数展开，其收敛半径为 $\infty$：
+  \[
+    f(z)=\sum_{n=0}^{\infty}a_n z^n .
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.19<span class="env-title">（Liouville's Theorem）</span></div>
+<p>若 $f$ 是有界 <em>entire function</em>，那么 $f$ 是常值函数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>由 Cauchy 估计（取 $n=1$），$|f'(z)|\le\dfrac{M}{R}$；由 $R$ 的任意性，
+  $f'(z)=0$，$\Rightarrow$ $f$ 为常数。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.20<span class="env-title">（代数基本定理）</span></div>
+<p>若 $p(z)$ 是个非常数多项式，则 $\exists\,a\in\C$ s.t.\ $p(a)=0$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>我们来利用反证法：假设 $\forall z\in\C$，$p(z)\neq0$（$p(z)$ 显然是整函数！），
+  则 $f(z)=\dfrac{1}{p(z)}$ 是一个整函数。又 $\lim\limits_{z\to\infty}p(z)=\infty$ $\Rightarrow$ $\lim\limits_{z\to\infty}f(z)=0$，
+  则 $f(z)$ 一定有最大值 $\Rightarrow$ 由 Liouville 定理，$f$ 为常数 $\Rightarrow$ $p$ 为常数，
+  矛盾！$\square$</p>
+<span class="qed">□</span></div>
+<p>推论 2.3.6 是使用多次代数基本定理的直接推论：</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.21</div>
+<p>设 $p(z)$ 为多项式，$a_1,\ldots,a_m$ 为其零点，$a_j$ 为 $k_j$ 阶零点，则
+  \[
+    p(z)=c(z-a_1)^{k_1}\cdots(z-a_m)^{k_m},\qquad k_1+\cdots+k_m=\deg(p)
+  \]
+  （$c$ 为常数）。</p>
+</div>
+<p>接下来我们会给出解析函数零点分布的一些性质。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.22</div>
+<p>令 $G$ 是连通开集，令 $f:G\to\C$ 解析，则 TFAE：</p>
+<ol>
+<p>\renewcommand{\labelenumi}{\alph{enumi})}</p>
+<li>
+$f\equiv0$；
+</li>
+<li>
+$\exists\,a\in G$，$f^{(n)}(a)=0$ 对 $\forall n\ge0$ 成立；
+</li>
+<li>
+$\{z\in G: f(z)=0\}$ 在 $G$ 中有一个聚点。
+</li>
+</ol>
+</div>
+<p>这告诉我们 $f$ 的零点是离散的。</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>a)$\Rightarrow$c)、a)$\Rightarrow$b) 是显然的。</p>
+<p><strong>c)$\Rightarrow$b)</strong> 令 $a\in G$ 为 $Z:=\{z\in G: f(z)=0\}$ 的一个极限点
+  （则 $f(a)=0$）。考虑 $R$ s.t.\ $B(a,R)\subset G$，则 $f$ 在 $B(a,R)$ 中有无穷多个零点。</p>
+<p>利用反证法：若 $\exists n$ 使 $f(a)=f'(a)=\cdots=f^{(n-1)}(a)=0$，而 $f^{(n)}(a)\neq0$，
+  则考虑 $f$ 的一个幂级数展开
+  \[
+    f(z)=\sum_{k=n}^{\infty}a_k(z-a)^k .
+  \]
+  则 $g(z)=\sum_{k=n}^{\infty}a_k(z-a)^{k-n}$ 为 $G$ 中解析函数，
+  \[
+    f(z)=(z-a)^n g(z),\qquad g(a)\neq0 ,
+  \]
+  则 $\exists\,0&lt;r&lt;R$ 使 $g(z)\neq0$ 对 $\forall|z-a|&lt;r$。但 $a$ 是 $Z$ 的一个极限点，
+  矛盾！故不存在这样的 $n$。b) 即证。</p>
+<p><strong>b)$\Rightarrow$a)</strong> 记 $A=\{z\in G: f^{(n)}(z)=0\ \text{对}\ \forall n\ge0\}$。
+  则 $A\neq\varnothing$。记 $z\in\ol A$，且 $z_m$ 是一串收敛到 $z$ 的 $A$ 中的点，
+  则由导数连续性 $f^{(n)}(z)=0$，$\Rightarrow$ $z\in A$，即 $A$ 是闭集。</p>
+<p>而对 $a\in A$，考虑 $B(a,R)\subset G$，则由 $f$ 在 $a$ 处幂级数展开，
+  $f(z)=0$ 对 $\forall z\in B(a,R)$ 成立，$\Rightarrow$ $A$ 是开集。</p>
+<p>$\Rightarrow$ $A$ 在 $G$ 中既开又闭，由 $G$ 的连通性，$A=G$，即 $f\equiv0$。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.23</div>
+<p>$f,g$ 是区域 $G$ 上解析函数，则 $f\equiv g$ iff
+  $\{z\in G: f(z)=g(z)\}$ 在 $G$ 中有极限点。</p>
+</div>
+<p>我们用最大模定理结束这一节。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.24<span class="env-title">（Maximum Modulus Theorem）</span></div>
+<p>若 $G$ 是一个区域，$f:G\to\C$ 解析，且存在一个 $a\in G$ 满足
+  $|f(a)|\ge|f(z)|$ 对 $\forall z\in G$ 成立，则 $f$ 是常数。</p>
+</div>
+<p>另一种说法是：$f$ 的最大模在边界取到——这当然不够准确，因为你不知道
+$f$ 在 $\partial G$ 上是否有定义。</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>若存在这样的点，则考虑 $\ol B(a,r)\subset G$，$\gamma(t)=a+re^{it}$（$t\in[0,2\pi]$），则
+  $$\begin{aligned}
+f(a)&amp;=\frac{1}{2\pi i}\int_\gamma\frac{f(w)}{w-a}\,\mathrm dw
+    =\frac{1}{2\pi i}\int_0^{2\pi}\frac{f(a+re^{it})}{re^{it}}\cdot\mathrm d(re^{it})\\
+    &amp;=\frac{1}{2\pi i}\int_0^{2\pi}\frac{f(a+re^{it})}{re^{it}}\cdot ire^{it}\,\mathrm dt
+    =\frac{1}{2\pi}\int_0^{2\pi}f(a+re^{it})\,\mathrm dt .
+\end{aligned}$$
+  $\Rightarrow$
+  \[
+    |f(a)|\le\frac{1}{2\pi}\int_0^{2\pi}|f(a+re^{it})|\,\mathrm dt\le|f(a)| .
+  \]
+  $\Rightarrow$ 对每个满足 $\ol B(a,r)\subset G$ 的 $r$，都有 $|f|\equiv|f(a)|$ 于 $\ol B(a,r)$。
+  由下面的注，$f$ 在 $\ol B(a,r)$ 上为常数；再由 $G$ 连通，$f$ 在 $G$ 上为常数。
+  $\square$</p>
+<span class="qed">□</span></div>
+<p>
+<strong>注</strong>&emsp;
+上面用到「模为常数的解析函数是常数」。设 $|f|^2\equiv c$。若 $c=0$ 则 $f\equiv0$；
+若 $c\neq0$，把 $u=\Real f$、$v=\Imag f$ 代入 $|f|^2$ 的两个偏导数为零的等式，得
+\[
+  uu_x+vv_x=0,\qquad vu_x-uv_x=0
+\]
+（第二式由 Cauchy–Riemann 方程得到），系数行列式 $-u^2-v^2=-c^2\neq0$，
+故 $u_x=v_x=0$；再由 Cauchy–Riemann 方程 $u_y=v_y=0$，从而 $f'\equiv0$。</p>
+<h3 class="math-sec" id="sec-2-4"><span class="sec-num">2.4</span>闭曲线与 Index</h3>
+<p>对于 <em>Index</em>，有人翻译为绕卷数，其原意为指针，在此我就先使用 <em>index</em> 来表示。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.25</div>
+<p>若 $\gamma:[0,1]\to\C$ 是闭可求长曲线，且 $a\notin\gamma([0,1])$，则
+  \[
+    \frac{1}{2\pi i}\int_\gamma\frac{\mathrm dz}{z-a}
+  \]
+  是整数（整数值）。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>由引理 2.1.7，只需对分段光滑曲线证明；而分段光滑的情形可逐段处理，
+  故不妨设 $\gamma$ 是光滑曲线。考虑
+  \[
+    g(t):=\int_0^t\frac{\gamma'(s)}{\gamma(s)-a}\,\mathrm ds,\qquad 0\le t\le1,
+  \]
+  则 $g(0)=0$，$g'(t)=\dfrac{\gamma'(t)}{\gamma(t)-a}$（$0\le t\le1$）。</p>
+<p>则考虑 $e^{-g(t)}\bigl(\gamma(t)-a\bigr)$：
+  \[
+    \frac{\mathrm d}{\mathrm dt}\Bigl[e^{-g}\bigl(\gamma-a\bigr)\Bigr]
+    =-e^{-g}g'\bigl(\gamma-a\bigr)+e^{-g}\gamma'
+    =e^{-g}\bigl(-\gamma'+\gamma'\bigr)=0 .
+  \]
+  故 $e^{-g}\bigl(\gamma(t)-a\bigr)\equiv$ 常数。则
+  \[
+    e^{-g(0)}\bigl(\gamma(0)-a\bigr)=\gamma(0)-a=\gamma(1)-a
+    =e^{-g(1)}\bigl(\gamma(1)-a\bigr).
+  \]
+  而 $\gamma(t)-a\neq0$，$\Rightarrow$ $e^{-g(1)}=1$，$\Rightarrow$ $g(1)=2\pi ik$
+  对某个整数 $k$ 成立。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">定义 2.26</div>
+<p>对闭可求长曲线 $\gamma\subset\C$ 与 $a\notin\gamma$，称
+  \[
+    n(\gamma;a):=\frac{1}{2\pi i}\int_\gamma\frac{1}{z-a}\,\mathrm dz
+  \]
+  为 $\gamma$ 对应 $a$ 的 <em>index</em>，也称为绕卷数。</p>
+</div>
+<p>对闭可求长曲线 $\gamma$，下一定理说明 $\gamma$ 将 $\C$ 分为若干个连通分支，
+有且仅有一个无界。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.27</div>
+<p>令 $\gamma$ 是一个闭可求长曲线（$\gamma\subset\C$），则 $n(\gamma;a)$ 在
+  $\C\setminus\gamma$ 的每个连通分支中为常数，且 $n(\gamma;a)=0$ 对 $a$ 属于
+  $\C\setminus\gamma$ 的无界分支成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>对于第一问，只需 $f(a):=n(\gamma;a)$ 在每个连通分支中连续即可。</p>
+<p>记 $\C\setminus\gamma=G$，则对 $a\in G$，记 $r:=d(a,\gamma)$。则对
+  $\forall\,|a-b|&lt;\delta&lt;\dfrac r2$，
+  $$\begin{aligned}
+|f(a)-f(b)|
+    &amp;=\Bigl|\frac{1}{2\pi i}\int_\gamma\frac{a-b}{(z-a)(z-b)}\,\mathrm dz\Bigr|
+    \le\frac{|a-b|}{2\pi}\int_\gamma\frac{|\mathrm dz|}{|z-a|\,|z-b|}
+    &lt;\frac{2\delta}{\pi r^2}V(\gamma),
+\end{aligned}$$
+  则取 $\delta\to0$ 得 $|f(a)-f(b)|\to0$，故 $f$ 连续。</p>
+<p>而对 $U$ 是 $G$ 的一个无界分支，则一定有 $R&gt;0$，$U\supset\{z:|z|&gt;R\}$，
+  则取 $R\to\infty$ 即知 $n(\gamma;a)\to0$（即等于 $0$）。
+  $\square$</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-2-5"><span class="sec-num">2.5</span>Cauchy 定理 &amp;amp; 积分公式</h3>
+<p>在这一章开始我们从一个引理开始。</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 2.28</div>
+<p>令 $\gamma$ 是一可求长曲线，$\varphi$ 是定义在 $\gamma$ 上的连续函数。
+  则对每个 $m\ge1$ 定义
+  \[
+    F_m(z):=\int_\gamma\frac{\varphi(w)}{(w-z)^m}\,\mathrm dw\qquad(z\notin\gamma).
+  \]
+  则每个 $F_m$ 均解析，且 $F_m'(z)=mF_{m+1}(z)$ 在 $\C\setminus\gamma$ 内。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>首先我们证明 $F_m(z)$ 连续，回想对定理 2.4.3 的证明。</p>
+<p>则对固定的 $a\in G=\C\setminus\gamma$，考虑 $r$ s.t.\ $\ol B(a,r)\subset G$。
+  因 $\gamma$ 是紧的 $\Rightarrow$ $\varphi$ 是连续有界的，记其上界为 $M$。则
+  $$\begin{aligned}
+|F_m(a)-F_m(b)|
+    &amp;=\Bigl|\int_\gamma\Bigl(\frac{\varphi(w)}{(w-a)^m}-\frac{\varphi(w)}{(w-b)^m}\Bigr)\mathrm dw\Bigr|
+    \le M\int_\gamma\Bigl|\frac{1}{(w-a)^m}-\frac{1}{(w-b)^m}\Bigr|\,|\mathrm dw|\\
+    &amp;=M\int_\gamma|a-b|\Bigl(\frac{1}{|w-a|^{m-1}|w-b|}+\cdots+\frac{1}{|w-a|\,|w-b|^m}\Bigr)|\mathrm dw|\\
+    &amp;\le M\cdot V(\gamma)\cdot\delta\cdot\frac{2^m}{r^{m+1}},
+\end{aligned}$$
+  取 $\delta\to0$ 即可。则 $F_m$ 连续。</p>
+<p>下考虑其导数，则
+  \[
+    \frac{F_m(b)-F_m(a)}{b-a}
+    =\int_\gamma\frac{\varphi(w)}{b-a}\Bigl(\frac{1}{(w-b)^m}-\frac{1}{(w-a)^m}\Bigr)\mathrm dw ,
+  \]
+  右侧 $m$ 项均连续，取 $b\to a$ 即得
+  \[
+    F_m'(a)=mF_{m+1}(a).
+  \]$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.29<span class="env-title">（Cauchy 积分公式（一形式））</span></div>
+<p>令 $G$ 为 $\C$ 的开子集，$f:G\to\C$ 解析。则对 $\gamma$ 是 $G$ 中的闭可求长曲线
+  s.t.\ $n(\gamma;w)=0$ 对 $\forall w\notin G$ 成立，则对 $\forall a\in G\setminus\gamma$
+  \[
+    n(\gamma;a)f(a)=\frac{1}{2\pi i}\int_\gamma\frac{f(z)}{z-a}\,\mathrm dz .
+  \]</p>
+</div>
+<p>
+<strong>Remark</strong>&emsp;
+我们之前运用了圆盘的情况，不妨就称呼那为第零形式；当然再之后还会有二形式以及同伦形式，
+就请读者拭目以待吧。</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>我们先考虑左侧形式的一个展开：
+  \[
+    n(\gamma;a)=\frac{1}{2\pi i}\int_\gamma\frac{1}{z-a}\,\mathrm dz ,
+  \]
+  于是只需证明
+  \[
+    \int_\gamma\frac{f(z)-f(a)}{z-a}\,\mathrm dz=0 .
+  \]</p>
+<p>考虑 $\varphi:G\times G\to\C$ 为 $\varphi(z,a):=\dfrac{f(z)-f(a)}{z-a}$。
+  记 $H=\{z: n(\gamma;z)=0\}$，则 $H$ 是开集且 $\C=G\cup H$。</p>
+<p>我们在 $\C$ 上定义 $g$：
+  \[
+    g(z):=\begin{cases}
+      \displaystyle\int_\gamma\varphi(z,w)\,\mathrm dw, &amp; z\in G,\\[4pt]
+      \displaystyle\int_\gamma\frac{f(w)}{w-z}\,\mathrm dw, &amp; z\in H.
+    \end{cases}
+  \]
+  则对 $z\in G\cap H$，$g(z)$ 是单值的（自行验证）。则 $g$ 在 $H$ 与 $G$ 上均解析，
+  $\Rightarrow$ $g$ 在 $\C$ 上解析 $\Rightarrow$ $g$ 为整函数。</p>
+<p>考虑 $\lim\limits_{z\to\infty}g(z)=\lim\limits_{z\to\infty}\displaystyle\int_\gamma\frac{f(w)}{w-z}\,\mathrm dw=0$，
+  故 $g$ 有界。$\Rightarrow$ 由 Liouville 定理：$g$ 为常值 $0$。则 $g(a)=0$，定理即证。
+  $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.30<span class="env-title">（Cauchy 积分公式（二形式））</span></div>
+<p>令 $G$ 为 $\C$ 的开子集，$f:G\to\C$ 解析，令 $\gamma_1,\ldots,\gamma_m$ 为闭可求长曲线，
+  且 $\sum_{k=1}^{m}n(\gamma_k,w)=0$ 对 $\forall w\in\C\setminus G$ 成立，
+  则对 $G-\bigcup\{{\gamma_k}\}$ 中 $a$ 有
+  \[
+    f(a)\sum_{k=1}^{m}n(\gamma_k,a)=\sum_{k=1}^{m}\frac{1}{2\pi i}\int_{\gamma_k}\frac{f(z)}{z-a}\,\mathrm dz .
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>与 定理 2.5.2 的证明类似。$\square$</p>
+<span class="qed">□</span></div>
+<p>进行一些小代换，以下两个定理是显然的。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.31<span class="env-title">（Cauchy 定理（一形式））</span></div>
+<p>$G,f,\gamma_1,\ldots,\gamma_m$ 与 定理 2.5.3 中相同，则
+  \[
+    \sum_{k=1}^{m}\int_{\gamma_k}f(z)\,\mathrm dz=0 .
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.32</div>
+<p>$G,f,\gamma_1,\ldots,\gamma_m$ 与 定理 2.5.3 中定义相同，则对 $a\in G-\bigcup\{{\gamma_k}\}$，
+  $n\ge1$，
+  \[
+    f^{(n)}(a)\sum_{k=1}^{m}n(\gamma_k;a)=\sum_{k=1}^{m}\frac{n!}{2\pi i}
+    \int_{\gamma_k}\frac{f(z)}{(z-a)^{n+1}}\,\mathrm dz .
+  \]</p>
+</div>
+<p>我们由 Cauchy 定理知道：对每个 $G$ 中的闭曲线，$f$ 解析 $\Rightarrow$ $f$ 沿 $\gamma$ 积分必为 $0$。
+这是个自然想法，那就是反过来是否也成立。</p>
+<p>当然，我们惊喜地发现（到底惊喜在哪？）我们只需要一个弱得多的条件就可以保证 $f$ 的解析性：
+我们称 $T$ 是三角形，若它是多边形且有三条边（闭路径）。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.33<span class="env-title">（Morera 定理）</span></div>
+<p>令 $G$ 是个区域，且 $f:G\to\C$ 连续 s.t.\ $\int_T f=0$ 对每个三角形 $T\subset G$ 成立，
+  则 $f$ 在 $G$ 中解析。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>只需证明 $f$ 在某个开圆盘上解析。不妨令 $G=B(a,R)$。
+  则对 $z\in G$ 记 $F(z)=\int_{[a,z]}f$，则对固定的 $z_0\in G$，由假设
+  \[
+    F(z)=\int_{[a,z_0]}f+\int_{[z_0,z]}f ,
+  \]
+  \[
+    \Rightarrow\ \frac{F(z)-F(z_0)}{z-z_0}=\frac{1}{z-z_0}\int_{[z_0,z]}f ,
+  \]
+  \[
+    \Rightarrow\ \Bigl|\frac{F(z)-F(z_0)}{z-z_0}-f(z_0)\Bigr|
+    \le\sup\{|f(w)-f(z_0)|: w\in[z,z_0]\}
+  \]
+  $\Rightarrow$ $F'(z_0)$ 存在且连续，即 $F$ 在 $G$ 中解析
+  $\Rightarrow$ $F'(z)=f(z)$ 在 $G$ 中解析。$\square$</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-2-6"><span class="sec-num">2.6</span>同伦版本的 Cauchy 积分公式与单连通性</h3>
+<p>
+我们回想一下二形式柯西积分公式的条件：凭什么 $\sum_{k=1}^{m}n(\gamma_k;a)=0$？</p>
+<p>当 $m=1$ 时这并不难理解：$\gamma$ 围出的区域整个都包含在 $G$ 中。
+但对于更多的曲线，似乎内外就不是个严谨的令人满意的说法了。
+我们引入同伦的概念来描述这种「包含」的情况。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.34</div>
+<p>令 $\gamma_0,\gamma_1:[0,1]\to G$ 为 $G$ 的一个区域中的两条闭曲线。
+  则 $\gamma_0$ 同伦于 $\gamma_1$（<em>homotopic to</em>）在 $G$ 中，如果有一个连续函数
+  \[
+    H:[0,1]\times[0,1]\to G\quad\text{s.t.}\quad
+    \begin{cases}
+      H(s,0)=\gamma_0(s),\quad H(s,1)=\gamma_1(s), &amp; 0\le s\le1,\\[2pt]
+      H(0,t)=H(1,t), &amp; 0\le t\le1,
+    \end{cases}
+  \]
+  记为 $\gamma_0\sim\gamma_1$。</p>
+</div>
+<p>其中的意义通过画一张图便可理解。</p>
+<p>同伦描述了一种连续的变化。而若对 $\gamma_0$ 与 $\gamma_1$ 两者可连续地变化为对方，那么，显然
+（并不是那么显然），两者之间不存在一个被取出的点。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.35</div>
+<p>一个集合 $G$ 称为凸的（<em>convex</em>），若取任意两点 $a,b\in G$，连接 $a,b$ 的线段
+  $[a,b]$ 完全在 $G$ 中。$G$ 称为星形的（<em>star shaped</em>），若有一个点 $a\in G$
+  s.t.\ $\forall z\in G$，$[a,z]$ 完全在 $G$ 中。</p>
+</div>
+<p>对星形的 $G$，我们称其为 $a$-星形的。</p>
+<p>我们观察一个 $a$-星形的 $G$，因为我们可以比较好地给出一个同伦，将 $G$ 中任一条闭曲线映射到常数曲线；
+对于更异形的曲线，就不是那么地容易写出。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.36</div>
+<p>若 $\gamma$ 是一个闭可求长曲线 $\subseteq G$，则 $\gamma$ 同伦于 $0$，若 $\gamma$
+  同伦于一条常数曲线。</p>
+</div>
+<p>在某个很绝望的时，我注意到我之前的定义中漏写了可求长这一条件，虽然我尝试补救，
+但仍留有遗漏，请读者自行寻找。</p>
+<p>我们可以注意到一点：在之前的定义中 $\gamma_0$ 与 $\gamma_1$ 可求长是写明的，但是
+$\gamma_t$ 是否可求长并未作要求。当然，直观的观察，就可以认为 $\gamma_t$ 可求长且光滑。
+这对物理学生似乎绰绰有余，但是出于严谨性我们需要更认真地对待这个问题。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.37</div>
+<p>若 $\gamma_0$ 与 $\gamma_1\subseteq G$ 为两条闭可求长曲线，且 $\gamma_0\sim\gamma_1$，则
+  \[
+    \int_{\gamma_0}f=\int_{\gamma_1}f
+  \]
+  对任意解析 $f$ 在 $G$ 上定义成立。</p>
+</div>
+<p>其实我以前从没认真思考过这个证明。</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令 $H:I^2\to G$ 为 $\gamma_0\to\gamma_1$ 的同伦，则 $H$ 一致连续且 $H(I^2)$ 为紧集，
+  则 $d\bigl(H(I^2),\C\setminus G\bigr)=r&gt;0$，且存在一个 $n$ s.t.\
+  $\bigl|(s-s')^2+(t-t')^2\bigr|&lt;4/n^2$ $\Rightarrow$ $|H(s,t)-H(s',t')|&lt;r$。</p>
+<p>则取 $I$ 上的格子 $Z_{j,k}=H(j/n,k/n)$（$0\le j,k\le n$）与 $n^2$ 个网格
+  \[
+    I_{j,k}=\Bigl[\frac{j}{n},\frac{j+1}{n}\Bigr]\times\Bigl[\frac{k}{n},\frac{k+1}{n}\Bigr],
+    \qquad 0\le j,k\le n-1,
+  \]
+  则 $H(I_{j,k})\subseteq B(Z_{j,k},r)$。</p>
+<p>考虑多边形 $P_{j,k}=[Z_{j,k},Z_{j+1,k},Z_{j+1,k+1},Z_{j,k+1},Z_{j,k}]$，
+  则 $P_{j,k}\subset B(Z_{j,k},r)$，而
+  \[
+    \int_{P_{j,k}}f=0 .
+  \]
+  通过这些网格，我们构造了一层梯子从 $\gamma_0\to\gamma_1$。剩下证明的补全留给读者。
+  $\square$</p>
+<span class="qed">□</span></div>
+<p>
+<strong>Remark</strong>&emsp;
+这里 $r$ 的作用是什么？为了保证每个小多边形都在 $G$ 中。</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.38</div>
+<p>若 $\gamma$ 是闭可求长曲线 $\subseteq G$，s.t.\ $\gamma\sim0$，则 $n(\gamma,w)=0$
+  对 $\forall w\in\C-G$ 成立。</p>
+</div>
+<p>反之不见得成立。在 Conway 的 <em>Ex.</em> 8 中，给出了一个反例：
+$n(\gamma;a)=n(\gamma;b)=0$ 但 $\gamma\not\sim0$。我不知道如何证明。
+如果我事先学过更多拓扑就好了。</p>
+<div class="math-center">
+<p>\includegraphics[width=11cm]{fig_corr237.png}</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 2.39</div>
+<p>若 $\gamma_0,\gamma_1:[0,1]\to G$ 为 $G$ 上两条可求长曲线 s.t.\
+  $\gamma_0(0)=\gamma_1(0)=a$，$\gamma_0(1)=\gamma_1(1)=b$，且 $\gamma_0\sim\gamma_1$，
+  $H:I^2\to G$ 满足
+  \[
+    H(s,0)=\gamma_0(s),\qquad H(s,1)=\gamma_1(s),
+  \]
+  \[
+    H(0,t)=a,\qquad H(1,t)=b,
+  \]
+  则称 $\gamma_0,\gamma_1$ <em>Fix-end homotopic</em>（FEP）。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.40</div>
+<p>若 $\gamma_0,\gamma_1$ 可求长 $\subseteq G$ 且 $\gamma_0$ 与 $\gamma_1$ FEP，则
+  \[
+    \int_{\gamma_0}f=\int_{\gamma_1}f
+  \]
+  对任意解析 $f$ 在 $G$ 上定义成立。</p>
+</div>
+<p>这帮助我们确定了原函数的存在性。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.41</div>
+<p>一个开集单连通，若 $G$ 连通且每个 $G$ 中闭曲线均同伦于 $0$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.42<span class="env-title">（Cauchy 定理（Ver 4）（到底有几版？））</span></div>
+<p>若 $G$ 单连通，则 $\int_\gamma f=0$ 对任意闭可求长曲线 $\gamma$ 和解析函数 $f$ 成立。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.43</div>
+<p>若 $G$ 单连通，$f:G\to\C$ 解析，则 $f$ 在 $G$ 中有原函数。</p>
+</div>
+<p>单连通性给出的性质远多于「原函数存在」这一条。比如它帮助我们在整个集合上定义对数。</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 2.44</div>
+<p>令 $G$ 单连通，$f:G\to\C$ 解析，$f(z)\neq0$ 对 $\forall z\in G$ 成立。
+  则有一个解析的 $g$ s.t.\ $f(z)=\exp(g(z))$。若 $z_0\in G$ 且 $e^{w_0}=f(z_0)$，
+  我们可以选取 $g(z_0)=w_0$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>在看到类似于 $\ln f$ 这样的形式时，$f'/f$ 应当迅速被纳入考虑，则 $f'/f$ 一定有原函数 $g_1$。
+  可以选取常数 $c$ s.t.\ $g_1+c$ 满足所求；至于 $g(z_0)=w_0$，
+  取 $g=g_1+c+2\pi ik$ 即可。$\square$</p>
+<span class="qed">□</span></div>
+<p>
+<strong>Remark（平方根与 $n$ 次根）</strong>&emsp;
+单连通还能给出更多：若 $f$ 在 $G$ 上解析且处处非零，由推论 2.6.11 有对数分支 $g$
+（$f=e^g$），于是对任意正整数 $n$
+\[
+  f^{1/n}:=e^{g/n}
+\]
+是 $f$ 的一个 $n$ 次根（$h^n=f$），对任意 $\alpha\in\C$ 也可以定义 $f^\alpha=e^{\alpha g}$。</p>
+<p>对一般的（未必单连通的）区域，$f$ 有 $n$ 次根的充要条件是
+\[
+  \frac{1}{2\pi i}\int_\gamma\frac{f'}{f}\in n\mathbb Z
+  \qquad(\text{对每条闭曲线 }\gamma\subset G),
+\]
+即 $f\circ\gamma$ 绕 $0$ 的绕数总被 $n$ 整除；对数分支则要求它恒为 $0$。
+所以平方根的条件比对数弱：在 $G=\C^\times$ 上，$f(z)=z^2$ 有平方根 $z$，
+却没有对数分支（沿单位圆 $\int_\gamma f'/f=4\pi i\neq0$）。</p>
+<p>（$n$ 次根的障碍来自 $n$ 重分支覆盖 $w\mapsto w^n$ 在 $0$（及 $\infty$）处的分支点；
+单连通时绕数恒为 $0$，障碍自动消失。）</p>
+<p>这一招以后证 Riemann 映射定理时还会用到：把不含 $0$ 的区域开平方，可以把像压到半个平面里。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.45</div>
+<p>若 $G$ 开，则 $\gamma$ 同调于 $0$（<em>homologous to</em>），表示为 $\gamma\approx 0$，
+  若对 $\forall w\in\C-G$，$n(\gamma;w)=0$。</p>
+</div>
+<h3 class="math-sec" id="sec-2-7"><span class="sec-num">2.7</span>数零点、开映射定理、Goursat's 定理</h3>
+<p>作为结束，本章节的内容较为细碎，但同样重要。
+读过 Conway 的读者应该已经发觉这一章和 Conway 几乎一样，只能说我做不出强势改动——本好教材的行为。</p>
+<p>我们考虑一个 $f(z)=(z-a_1)\cdots(z-a_m)g(z)$，$a_1,\ldots,a_m$ 为 $G$ 中 $f$ 的零点（可重数）。
+则
+\[
+  \frac{f'(z)}{f(z)}=\frac{1}{z-a_1}+\frac{1}{z-a_2}+\cdots+\frac{1}{z-a_m}+\frac{g'(z)}{g(z)},
+  \qquad z\neq a_1,a_2,\ldots,a_m ,
+\]
+则对两边使用 Cauchy 积分公式。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.46</div>
+<p>令 $G$ 是一个区域，$f$ 为 $G$ 上一个解析函数，有零点 $a_1,\ldots,a_m$（可重数，数量与阶数相同）。
+  则对 $\gamma\subset G$ 为闭可求长曲线，
+  \[
+    \frac{1}{2\pi i}\int_\gamma\frac{f'(z)}{f(z)}\,\mathrm dz=\sum_{i=1}^{m}n(\gamma;a_i).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>由前面的式子是显然的。$\square$</p>
+<span class="qed">□</span></div>
+<p>
+<strong>Remark</strong>&emsp;
+对于 $f$ 在 $G$ 中，$f$ 可能有无穷多零点；但如果就有无穷多零点，由之前所说，其所有聚点都在 $\partial G$ 上
+（当然，$f$ 若是常数则式子显然为 $0$），则满足 $n(\gamma,a_k)\neq0$ 的 $a_k$ 只有有限个。</p>
+<p>对于一个 $\xi$，我们称 $z$ 为 $f(z)=\xi$ 的单零点，如果其阶数为 $1$。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.47</div>
+<p>假设 $f$ 在 $B(a,R)$ 上解析，并令 $\alpha=f(a)$。若 $f(z)-\alpha$ 有一个 $m$ 阶零点在 $z=a$ 处。
+  则 $\exists\,\varepsilon&gt;0$、$\delta&gt;0$ s.t.\ 对 $0&lt;|\xi-\alpha|&lt;\delta$，
+  $f(z)=\xi$ 有恰 $m$ 个单根在 $B(a,\varepsilon)$ 中。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>因各零点均为孤立零点，我可以取 $\varepsilon&gt;0$ s.t.\ $\varepsilon&lt;R/2$，在 $0&lt;|z-a|&lt;2\varepsilon$ 中
+  $f(z)=\alpha$ 无解，且 $f'(z)\neq0$ 对 $0&lt;|z-a|&lt;2\varepsilon$。</p>
+<p>则令 $\gamma(t)=a+re^{2\pi it}$，$\sigma=f\circ\gamma$，则因 $\alpha\notin f(\gamma)$，
+  $\Rightarrow \exists\,\delta&gt;0$，$B(\alpha,\delta)\cap f(\gamma)=\varnothing$。
+  则对 $\xi\in B(\alpha,\delta)\setminus\{\alpha\}$，
+  \[
+    n(\sigma;\alpha)=n(\sigma;\xi)=\sum_{k=1}^{p}n(\gamma;z_k(\xi)),
+  \]
+  $z_k(\xi)$ 为 $f(z)=\xi$ 的根。</p>
+<p>而 $n(\gamma;\cdot)$ 只能为 $0$ 或 $1$，故恰有 $m$ 个根 $z_1,\ldots,z_m$，$f(z_i)=\xi$。
+  而因 $f'(z_i)\neq0$，所有 $f(z_i)=\xi$ 的 $z_i$ 均为单根。$\square$</p>
+<span class="qed">□</span></div>
+<p>
+<strong>Remark</strong>&emsp;
+$f'(z)$ 显然是为单根服务的。而对 $\sigma=f\circ\gamma$，
+\[
+  n(\sigma;\alpha)=\frac{1}{2\pi i}\int_\sigma\frac{\mathrm dw}{w-\alpha}
+  =\frac{1}{2\pi i}\int_\gamma\frac{f'(z)}{f(z)-\alpha}\,\mathrm dz
+  =\sum n(\gamma;a_k),\qquad f(a_k)=\alpha .
+\]
+这一点我应该写在前面的。（这个定理帮助我们无视多阶零点这个略复杂的问题，对于想要作小展开的人是十分方便的。）</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.48<span class="env-title">（开映射定理）</span></div>
+<p>令 $G$ 为一区域，$f$ 是 $G$ 上的一个非常数解析函数。则对 $G$ 中开集 $U$，$f(U)$ 开。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>我们由上一定理证明知 $\varepsilon$ 可以取任意小。</p>
+<p>则对 $a\in U$ 可以取一个小 $\varepsilon$，$B(a,\varepsilon)\subseteq U$；则对应地有个 $\delta$。
+  $\forall\xi\in B(f(a),\delta)$，$B(a,\varepsilon)$ 中有一个 $\xi$ 的解，
+  即 $f(B(a,\varepsilon))\supseteq B(f(a),\delta)$，即 $f(U)$ 开。</p>
+<p>对将所有的开集映到开集的 $f$，称这样的 $f$ 为开映射。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.49<span class="env-title">（Goursat's Thm）</span></div>
+<p>令 $G$ 开集，$f:G\to\C$ 可微。则 $f$ 在 $G$ 上解析。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>不妨 $G$ 为开圆盘。我们利用 Morera 定理证明 $f$ 可微。</p>
+<p>令 $T$ 为 $[a,b,c,a]$，$\Delta$ 为 $T$ 围成的三角形内部。则 $T=\partial\Delta$。
+  考虑三角形三边中点连线得到 4 个小三角形，记为 $T_1,\ldots,T_4$，则
+  \[
+    \int_T f=\sum_{i=1}^{4}\int_{T_i}f .
+  \]
+  取 $\bigl|\int_{T_i}f\bigr|$ 最大的一条，记为 $T^{(1)}$，则内部为 $\Delta^{(1)}$，
+  \[
+    \Bigl|\int_T f\Bigr|\le 4\Bigl|\int_{T^{(1)}}f\Bigr| .
+  \]
+  不断如此操作，则
+  \[
+    \Bigl|\int_T f\Bigr|\le 4^n\Bigl|\int_{T^{(n)}}f\Bigr| .
+  \]
+  则可知每个小三角形的直径以 2 的幂次缩小。则由 Cantor 定理，
+  \[
+    \bigcap_{i=1}^{\infty}\Delta^{(i)}=z_0 .
+  \]
+  则对 $\forall\varepsilon&gt;0$，$\exists\,\delta&gt;0$，$\forall|z-z_0|&lt;\delta$，
+  \[
+    \Bigl|\frac{f(z)-f(z_0)}{z-z_0}-f'(z_0)\Bigr|&lt;\varepsilon ,
+  \]
+  $\Rightarrow |f(z)-f(z_0)-(z-z_0)f'(z_0)|&lt;\varepsilon\cdot|z-z_0|$。</p>
+<p>则对足够大的 $n$（由 Cauchy 定理），
+  \[
+    \Bigl|\int_{T^{(n)}}f\Bigr|
+    =\Bigl|\int_{T^{(n)}}\bigl(f(z)-f(z_0)-(z-z_0)f'(z_0)\bigr)\mathrm dz\Bigr|
+    \le\int_{T^{(n)}}|z-z_0|\,|\mathrm dz|\cdot\varepsilon
+    \le\varepsilon\cdot\diam\Delta^{(n)}\cdot\ell(T^{(n)})
+    =\varepsilon\cdot d\cdot\ell\cdot\Bigl(\frac14\Bigr)^n ,
+  \]
+  则 $\bigl|\int_T f\bigr|\le\varepsilon d\ell$。
+  由 $\varepsilon$ 任意性，$\int_T f=0$。即 $f$ 解析。$\square$</p>
+<span class="qed">□</span></div>
+<h2 class="math-ch" id="ch-3"><span class="ch-num">CHAPTER 3</span>奇点 / Singularity</h2>
+<h3 class="math-sec" id="sec-3-1"><span class="sec-num">3.1</span>分类奇点</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 3.1</div>
+<p>一个函数 $f$ 有一个<em>孤立奇点</em> (<em>isolated singularity</em>) 在 $z=a$ 处，若有一个 $R&gt;0$
+  s.t.\ $f$ 在 $B(a,R)\setminus\{a\}$ 中定义且解析，但不在 $B(a,R)$ 中如此。
+  点 $a$ 被称为<em>可去奇点</em>，若有一个解析函数 $g:B(a,R)\to\C$ s.t.\
+  $g(z)=f(z)$ 对 $z\in B(a,R)\setminus\{a\}$ 成立。</p>
+</div>
+<p>一个可去奇点似乎没什么特殊的意义。我指的是，这和一个解析函数直接挖去一个点有什么区别呢？</p>
+<p>但话又说回来，通常来说我们认为一个点 $a$ 可去，应满足 $\lim\limits_{z\to a}f(z)$ 存在。
+实际上不用那么强的条件。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.2</div>
+<p>若 $f$ 有一个孤立奇点为 $a$，则 $z=a$ 是可去奇点 iff
+  \[
+    \lim_{z\to a}(z-a)f(z)=0 .
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>不妨 $f$ 在 $\{z:0&lt;|z-a|&lt;R\}$ 上解析。记
+  \[
+    g(z):=\begin{cases}(z-a)f(z),&amp; z\ne a,\\ 0,&amp; z=a.\end{cases}
+  \]
+  则若 $\lim\limits_{z\to a}(z-a)f(z)=0$，则 $g$ 连续。</p>
+<p>下证 $g$ 解析。依旧我们使用 Morera 定理。
+  考虑 $T$ 为 $B(a,R)$ 的一个三角形，$\Delta$ 为其内部及边界。</p>
+<p>若 $a\notin\Delta$，则由 Cauchy 公式 $\int_T g=0$。</p>
+<p>若 $a$ 为一个端点，则 $T=[a,b,c,a]$。</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>考虑 $x\in[a,b]$，记 $T'=[a,x,y,a]$，$y\in[a,c]$，
+  则 $\int_T g=\int_{T'} g$。则因 $g$ 在闭集内一致连续，
+  对 $\forall\varepsilon&gt;0$ 可以找到一个很小的三角形 $T$，周长为 $L$，
+  $|g(z)|&lt;\varepsilon/L$ 对 $\forall z\in T$ 成立，则 $\bigl|\int_T g\bigr|&lt;\varepsilon$，
+  由 $\varepsilon$ 任意性，$\int_T g=0$。</p>
+<p>若 $a$ 为三角形内部，</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>则 $\int_T g=\int_{T_1}g+\int_{T_2}g+\int_{T_3}g=0$。</p>
+<p>综上 $g$ 解析，$\Leftarrow$ 得证；$\Rightarrow$ 则几乎是显然的，原定理得证。$\square$</p>
+<span class="qed">□</span></div>
+<p>这告诉我们，如果我们想要一个不可去的零点 (<em>honest singularity</em>)，那么要么，$|f(z)|$
+在 $a$ 附近趋向无穷（但速率不能小于 $|z-a|^{-1}$）；要么，$f(z)$ 在 $a$ 处没有极限。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 3.3</div>
+<p>若 $z=a$ 是 $f$ 的一个孤立奇点，则 $a$ 是 $f$ 的一个 <em>pole</em> 若
+  $\lim\limits_{z\to a}f(z)=\infty$。
+  若一个孤立奇点既不是可去奇点，又不是 pole，那就称其为一个<em>本性奇点</em>。</p>
+</div>
+<p>假设 $f$ 在 $z=a$ 处有一个 pole。则 $\dfrac{1}{f(z)}$ 在 $z=a$ 处有一个可去奇点。即
+\[
+  h(z)=\begin{cases}\dfrac{1}{f(z)},&amp; z\ne a,\\ 0,&amp; z=a\end{cases}
+\]
+对某些 $R&gt;0$ 在 $B(a,R)$ 中解析。则 $h(z)=(z-a)^m h_1(z)$，$h_1(a)\ne0$；
+则 $(z-a)^mf(z)=[h_1(z)]^{-1}$ 在 $z=a$ 处有一个可去奇点。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.4</div>
+<p>若 $G$ 是一个区域，$a\in G$，$f$ 在 $G-\{a\}$ 上解析，在 $z=a$ 处有一个 pole。
+  则有一个自然数 $m$ 与解析函数 $g:G\to\C$ s.t.\
+  \[
+    f(z)=\frac{g(z)}{(z-a)^m}.
+  \]</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 3.5</div>
+<p>若 $f$ 在 $z=a$ 处有一个 pole 且 $m$ 是最小的自然数 s.t.\ $f(z)(z-a)^m$ 在 $z=a$ 处有可去奇点，
+  则 $f$ 在 $z=a$ 处有个 $m$ 阶 pole。</p>
+</div>
+<p>如果 $f$ 在 $z=a$ 处有个 $m$ 阶 pole，$f=(z-a)^{-m}g(z)$。考虑 $g$ 的 Taylor 级数展开：
+\[
+  g(z)=A_m+A_{m-1}(z-a)+\cdots+A_1(z-a)^{m-1}
+  +(z-a)^m\sum_{k=0}^{\infty}a_k(z-a)^k\qquad(A_m\ne0)
+\]
+\[
+  \Rightarrow\quad
+  f(z)=\frac{A_m}{(z-a)^m}+\cdots+\frac{A_1}{z-a}+\sum_{k=0}^{\infty}a_k(z-a)^k .
+\]</p>
+<div class="math-env is-def"><div class="math-env-head">定义 3.6</div>
+<p>若 $f$ 有一个 $m$ 阶 pole 在 $z=a$ 且
+  \[
+    f(z)=A_m(z-a)^{-m}+\cdots+A_1(z-a)^{-1}+g(z),\qquad g(z)\text{ 在 }B(a,R)\text{ 中解析},
+  \]
+  则 $A_m(z-a)^{-m}+\cdots+A_1(z-a)^{-1}$ 被称为<em>奇异部分</em> (<em>singular part</em>)。</p>
+</div>
+<p>我每次看到奇异二字都心生不解，究竟是什么人会用「奇异」去形容一个对象，进一步说，
+这到底奇异在哪？</p>
+<p>为了对奇点附近也能有合适的幂级数展开，我们引入双无穷序列。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 3.7</div>
+<p>若 $\{z_n:n=0,\pm1,\pm2,\ldots\}$ 是一双无穷序列，$\sum_{n=-\infty}^{+\infty}z_n$
+  绝对收敛若 $\sum_{n=0}^{\infty}z_n+\sum_{n=0}^{\infty}z_{-n}$ 均绝对收敛；
+  在这种情况下
+  \[
+    \sum_{n=-\infty}^{+\infty}z_n=\sum_{n=0}^{\infty}z_n+\sum_{n=0}^{\infty}z_{-n}.
+  \]</p>
+<p>若 $u_n$ 是紧集 $S$ 上一个函数，$n=0,\pm1,\ldots$，且对 $\forall s\in S$
+  $\sum_{n=-\infty}^{+\infty}u_n(s)$ 绝对收敛，则其一致收敛若
+  $\sum_{n=0}^{\infty}u_n$ 与 $\sum_{n=1}^{\infty}u_{-n}$ 均一致收敛。</p>
+</div>
+<p>对 $0\le R_1&lt;R_2\le\infty$ 与 $a\in\C$ 定义一个圆环
+\[
+  \mathrm{ann}(a;R_1,R_2)=\{z:R_1&lt;|z-a|&lt;R_2\}.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.8<span class="env-title">（Laurent 级数展开）</span></div>
+<p>令 $f$ 在 $\mathrm{ann}(a;R_1,R_2)$ 中解析。则
+  \[
+    f(z)=\sum_{n=-\infty}^{\infty}a_n(z-a)^n
+  \]
+  且在 $(R_1,R_2)$（即 $R_1&lt;r_1&lt;r_2&lt;R_2$）上一致且绝对收敛；系数 $a_n$ 由公式
+  \[
+    a_n=\frac{1}{2\pi i}\int_\gamma\frac{f(z)}{(z-a)^{n+1}}\,\mathrm dz
+  \]
+  给出，$\gamma$ 为圆 $|z-a|=r$，$R_1&lt;r&lt;R_2$。进一步地，这个展开唯一。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>对 $R_1&lt;r_1&lt;r_2&lt;R_2$ 与 $\gamma_1,\gamma_2$ 为 $r_1,r_2$ 对应的圆，则
+  $\gamma_1\cup\gamma_2$ 则对 $g$ 在 $\mathrm{ann}(a;R_1,R_2)$ 中解析，
+  \[
+    \int_{\gamma_1}g=\int_{\gamma_2}g ,
+  \]
+  故 $a_n=\frac{1}{2\pi i}\int_\gamma\frac{f(z)}{(z-a)^{n+1}}\,\mathrm dz$ 为常数。</p>
+<p>则 $f_1(z)=\frac{1}{2\pi i}\int_{|w-a|=r_2}\frac{f(w)}{w-z}\,\mathrm dw$
+  是良定的，且解析在 $B(a,r_2)$ 中；
+  同理 $f_2(z)=-\frac{1}{2\pi i}\int_{|w-a|=r_1}\frac{f(w)}{w-z}\,\mathrm dw$
+  良定且解析在 $B(a,r_1)$ 中。</p>
+<p>则考虑 $\forall z$，$R_1&lt;|z-a|&lt;R_2$，取 $R_1&lt;r_1&lt;|z-a|&lt;r_2&lt;R_2$。</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>考虑一条线段连接 $\gamma_1,\gamma_2$，记为 $\lambda$，且 $\lambda$ 不通过 $z$，
+  则对闭曲线
+  \[
+    \tau=\gamma_2-\lambda-\gamma_1+\lambda \quad\text{同伦于 }0,\qquad
+    n(\lambda;z)=0,\ n(\gamma_1,z)=0 .
+  \]
+  则
+  $$\begin{aligned}
+f(z)&amp;=\frac{1}{2\pi i}\int_\tau\frac{f(w)}{w-z}\,\mathrm dw\\
+    &amp;=\frac{1}{2\pi i}\Bigl(\int_{\gamma_2}\frac{f(w)}{w-z}\,\mathrm dw
+      -\int_{\gamma_1}\frac{f(w)}{w-z}\,\mathrm dw\Bigr)
+      =f_1(z)+f_2(z).
+\end{aligned}$$</p>
+<p>首先
+  \[
+    f_1(z)=\sum_{n=0}^{\infty}a_n(z-a)^n,\qquad
+    a_n=\frac{1}{2\pi i}\int_{\gamma_2}\frac{f(z)}{(z-a)^{n+1}}\,\mathrm dz
+  \]
+  这就是普通的幂级数展开。</p>
+<p>下考虑 $f_2(z)$。对 $|z-a|&gt;r_1$，
+  \[
+    f_2(z)=-\frac{1}{2\pi i}\int_{|w-a|=r_1}\frac{f(w)}{w-z}\,\mathrm dw
+    =\frac{1}{2\pi i}\int_{|w-a|=r_1}\frac{f(w)}{z-w}\,\mathrm dw .
+  \]
+  因 $\bigl|\tfrac{w-a}{z-a}\bigr|&lt;1$，可逐项展开
+  \[
+    \frac{1}{z-w}=\frac{1}{z-a}\cdot\frac{1}{1-\frac{w-a}{z-a}}
+    =\sum_{n=0}^{\infty}\frac{(w-a)^n}{(z-a)^{n+1}},
+  \]
+  于是
+  \[
+    f_2(z)=\sum_{n=0}^{\infty}\frac{1}{(z-a)^{n+1}}\cdot
+    \frac{1}{2\pi i}\int_{|w-a|=r_1}f(w)(w-a)^n\,\mathrm dw
+    =\sum_{m=1}^{\infty}a_{-m}(z-a)^{-m},
+  \]
+  其中
+  \[
+    a_{-m}=\frac{1}{2\pi i}\int_{|w-a|=r_1}f(w)(w-a)^{m-1}\,\mathrm dw
+    =\frac{1}{2\pi i}\int_{|w-a|=r_1}\frac{f(w)}{(w-a)^{-m+1}}\,\mathrm dw .
+  \]
+  于是 $f_1,f_2$ 良定，两者均一致且绝对收敛，
+  $\Rightarrow f=\sum_{n=-\infty}^{\infty}a_n(z-a)^n$ 在 $\mathrm{ann}(a;R_1,R_2)$ 上绝对收敛。</p>
+<p>唯一性：考虑积分
+  \[
+    \frac{1}{2\pi i}\int_{|z-a|=\rho}\frac{f(z)}{(z-a)^m}\,\mathrm dz ,
+  \]
+  则由一致收敛可以逐项积分，运算得
+  \[
+    a_m=\frac{1}{2\pi i}\int_{|z-a|=\rho}\frac{f(z)}{(z-a)^{m+1}}\,\mathrm dz
+  \]
+  即证。$\square$</p>
+<span class="qed">□</span></div>
+<p>通过观察 Laurent 级数的形态，我们可以分类所有奇点。</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 3.9</div>
+<p>令 $z=a$ 是一个孤立奇点，令 $f(z)=\sum_{n=-\infty}^{\infty}a_n(z-a)^n$ 为其在
+  $\mathrm{ann}(a;0,R)$ 上的 Laurent 展开。则</p>
+<ol>
+<li>
+$z=a$ 是可去奇点 iff $a_n=0$ 对 $n\le-1$ 成立；
+</li>
+<li>
+$z=a$ 是 $m$ 阶 pole iff $a_{-m}\ne0$ 且 $a_n=0$ 对 $n\le-m-1$ 成立；
+</li>
+<li>
+$z=a$ 是本性奇点 iff 对无穷多数 $n$，$a_n\ne0$。
+</li>
+</ol>
+</div>
+<p>在作业中我证明了：对 $\lim\limits_{z\to a}|z-a|^s|f(z)|=0$，$s\in\R$，
+$f$ 的阶数也是某个整数。这也就将所有函数很好地限制在了整数阶上。</p>
+<p>对于可去奇点与 pole，我们都可以很好地刻画其局部性质：他们在局部都是某种意义上有界的。
+但对于本性奇点，其局部就复杂得多。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.10<span class="env-title">（Casorati–Weierstrass Thm）</span></div>
+<p>若 $f$ 在 $z=a$ 处有一个本性奇点，则对 $\forall\delta&gt;0$
+  \[
+    \overline{f\bigl(\mathrm{ann}(a;0,\delta)\bigr)}=\C .
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $c\in\C$ 与 $\varepsilon&gt;0$，$\forall\delta&gt;0$ 存在 $z\in\mathrm{ann}(a;0,\delta)$
+  使 $f(z)\in B(c,\varepsilon)$。
+  若其为假，则 $\lim\limits_{z\to a}|z-a|^{-1}|f(z)-c|=\infty$。
+  $\Rightarrow \dfrac{f(z)-c}{z-a}$ 在 $z=a$ 处有一个 pole，设其阶为 $m$。
+  则 $\lim\limits_{z\to a}|z-a|^m(f(z)-c)=0$，
+  则 $|z-a|^m|f(z)|\le|z-a|^m|f(z)-c|+|z-a|^m|c|$，
+  $\Rightarrow \lim\limits_{z\to a}|z-a|^m|f(z)|=0$
+  $\Rightarrow f(z)(z-a)^m$ 在 $z=a$ 处有可去奇点 $\Rightarrow f(z)$ 为本性奇点，矛盾，
+  故原命题得证。$\square$</p>
+<span class="qed">□</span></div>
+<p>这个定理告诉我们本性奇点局部上覆盖了整个平面。</p>
+<p><em>Picard</em> 大定理（还是大 <em>Picard</em> 定理）给出了一个更强的结论：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.11<span class="env-title">（Picard 大定理）</span></div>
+<p>设 $f$ 有本性奇点 $a$，则 $a$ 的任何邻域，$f$ 可以取到任意复数值任意多次，
+  除了 $1$ 个可能的例外值。</p>
+</div>
+<p>证明暂且按下不表。</p>
+<h3 class="math-sec" id="sec-3-2"><span class="sec-num">3.2</span>Residue. 留数</h3>
+<p>对于留数的探讨起源于对 $\int_\gamma f$ 的思考。
+当然我们知道 $\int_\gamma f=0$ 对 $\gamma\approx0$ 之类的公式；但对于 $\gamma\not\approx0$，该如何考虑？
+当然，若奇点可去，$\int_\gamma f=0$ 是毋庸置疑的。对于 pole 和本性奇点，现有的知识似乎就不足以解决了。
+（要是我早点知道也不至于半期考试计算题做错了……）</p>
+<div class="math-env is-def"><div class="math-env-head">定义 3.12</div>
+<p>对于 $f$ 在 $z=a$ 处有一个孤立奇点，记
+  \[
+    f(z)=\sum_{n=-\infty}^{\infty}a_n(z-a)^n
+  \]
+  为其 Laurent 展开，则 $f$ 在 $z=a$ 处的 <em>Residue</em>（留数）为系数 $a_{-1}$，记为
+  \[
+    \operatorname{Res}(f;a)=a_{-1}.
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.13</div>
+<p>令 $f$ 在 $G$ 中除了孤立奇点 $a_1,\ldots,a_m$ 处解析，若 $\gamma$ 是一个 $G$ 中闭可求长曲线
+  且 $\gamma$ 不经过 $a_1,\ldots,a_m$ 中任一点，则若 $\gamma\approx0$ 在 $G$ 中则
+  \[
+    \frac{1}{2\pi i}\int_\gamma f=\sum_{k=1}^{m}n(\gamma;a_k)\operatorname{Res}(f;a_k).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>这个证明比想象中会来得简单。考虑，在某个奇点 $a$ 附近的小圆 $\gamma_i$，
+  $\gamma_i$ 的内部只有奇点 $a_i$，则由 Laurent 级数 $a_n$ 的表达式即知
+  \[
+    \frac{1}{2\pi i}\int_{\gamma_i}f=\operatorname{Res}(f;a_i).
+  \]
+  如果进一步取 $\gamma_i$ 为 $a_i+r_i\exp(-2\pi i\cdot m_it)$，$m_i=n(\gamma;a_i)$，则
+  \[
+    \frac{1}{2\pi i}\int_{\gamma_i}f=n(\gamma;a_i)\cdot\operatorname{Res}(f;a_i).
+  \]
+  接下来的步骤几乎都是显然的。$\square$</p>
+<span class="qed">□</span></div>
+<p>当然现在我们的问题便是求出 $\operatorname{Res}(f,a)$。
+我们自然，不可能用上一节 Laurent 级数系数的表达式去求，那样就循环论证了。</p>
+<p>对于一些常见的函数（比如 $e^w$ 这样子）：
+\[
+  e^w=\sum_{k=0}^{\infty}\frac{w^k}{k!}
+  \quad\Rightarrow\quad
+  e^{\frac1z}=1+\frac1z+\frac{1}{2!z^2}+\cdots \quad\text{这样子.}
+\]</p>
+<p>考虑一个 $m$ 阶的 pole，$z=a$。$g(z)=(z-a)^mf(z)$ 有一个可去奇点 $z=a$，则
+\[
+  f(z)=\frac{b_0}{(z-a)^m}+\cdots+\frac{b_{m-1}}{(z-a)}+\sum_{k=0}^{\infty}b_{m+k}(z-a)^k ,
+\]
+则 $\operatorname{Res}(f;a)=b_{m-1}$，则不难看出</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.14</div>
+<p>假设 $f$ 在 $z=a$ 处有一个 $m$ 阶 pole 且 $g=(z-a)^mf(z)$，则
+  \[
+    \operatorname{Res}(f;a)=\frac{1}{(m-1)!}g^{(m-1)}(a).
+  \]</p>
+</div>
+<p>至于计算，我会放在习题集中。</p>
+<h3 class="math-sec" id="sec-3-3"><span class="sec-num">3.3</span>幅角原理</h3>
+<p>之前我们在数零点时有
+\[
+  \frac{1}{2\pi i}\int_\gamma\frac{f'}{f}\,\mathrm dz=\sum_{k=1}^{n}n(\gamma;z_k),
+\]
+当然这里要求 $\gamma$ 内部解析。</p>
+<p>而从之前的讨论，我可以发现解析性在 pole 上似乎也有极其类似的表达。
+如果把 $\C\to\C$ 视为 $\widehat\C\to\widehat\C$ 的话那是</p>
+<div class="math-env is-def"><div class="math-env-head">定义 3.15</div>
+<p>若 $G$ 开，$f$ 在 $G$ 上定义并解析，除了对于 pole，则称 $f$ 在 $G$ 上
+  <em>meromorphic</em>（亚纯）。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.16<span class="env-title">（幅角原理）</span></div>
+<p>令 $f$ 在 $G$ 上亚纯，有 pole $p_1,\ldots,p_m$ 与零点 $z_1,\ldots,z_n$（可重数）。
+  若 $\gamma$ 为闭可求长曲线 $\subseteq G$，$\gamma\approx0$ 且不经过 $p_i,z_j$，则
+  \[
+    \frac{1}{2\pi i}\int_\gamma\frac{f'(z)}{f(z)}\,\mathrm dz
+    =\sum_{i=1}^{n}n(\gamma;z_i)-\sum_{j=1}^{m}n(\gamma;p_j).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑
+  \[
+    f(z)=\Bigl(\prod_{j=1}^{m}\frac{1}{z-p_j}\Bigr)
+         \Bigl(\prod_{i=1}^{n}(z-z_i)\Bigr)g(z),
+  \]
+  则
+  \[
+    \frac{f'(z)}{f(z)}=\sum_{i=1}^{n}\frac{1}{z-z_i}
+    -\sum_{j=1}^{m}\frac{1}{z-p_j}+\frac{g'(z)}{g(z)},
+  \]
+  由 Cauchy 积分公式即得。$\square$</p>
+<span class="qed">□</span></div>
+<p>观察其独特的形式，那种将乘积转化为求和的方式。这当然给我们些许灵感，
+或许可以以此定义 $\log f(z)$（当然这不可能，不然 $\int\frac{f'}{f}\,\mathrm dz=0$）。
+但我们的确可以在一个小圆盘上如此定义。并因此，如果我们考虑 $\arg(f(z))$ 沿着路径的变化，
+\[
+  \frac{1}{2\pi i}\int_\gamma\frac{f'}{f}\,\mathrm dz
+\]
+恰为 $\arg(f(z))$ 的连续变化量。</p>
+<p>有了这种认识后，我们有</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.17</div>
+<p>令 $f$ 在 $G$ 上亚纯，有零点 $z_1,\ldots,z_n$ 与 pole $p_1,\ldots,p_m$（可重数），
+  若 $g$ 解析，$\gamma$ 为一个闭可求长曲线，$\gamma\approx0$ 不经过 $z_i$ 或 $p_j$，则
+  \[
+    \frac{1}{2\pi i}\int_\gamma g\cdot\frac{f'}{f}
+    =\sum_{i=1}^{n}g(z_i)n(\gamma;z_i)
+     -\sum_{j=1}^{m}g(p_j)n(\gamma;p_j).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>我们使用留数定理。
+  考虑 $H(z)=g\frac{f'}{f}$，则 $H$ 的奇点只有可能在 $z_1,\ldots,z_n$、$p_1,\ldots,p_m$。</p>
+<p>考虑 $H$ 在这些位置的留数。对 $z_i$（不妨 $z_i$ 为单零点），
+  \[
+    f(z)=(z-z_i)\varphi(z)\quad\Rightarrow\quad
+    \frac{f'}{f}=\frac{1}{z-z_i}+\frac{\varphi'}{\varphi},
+  \]
+  后者在 $z_i$ 处解析，
+  \[
+    \Rightarrow\quad g\frac{f'}{f}=\frac{g(z_i)}{z-z_i}+\frac{\varphi'(z)}{\varphi(z)}g(z),
+  \]
+  后者在 $z_i$ 处解析，$\Rightarrow\operatorname{Res}(H;z_i)=g(z_i)$。
+  同样可得 $\operatorname{Res}(H;p_j)=-g(p_j)$。
+  使用留数定理原命题即证。$\square$</p>
+<span class="qed">□</span></div>
+<p>由开映射定理我们知道若 $f$ 是一一的映射，则 $f$ 存在解析反函数。
+定理 3.3.3 给了一个求 $f^{-1}$ 的方法。
+考虑 $f:\overline{B(a,R)}\to\Omega$ 与 $f(a)=\xi\in\Omega$，
+则由定理 3.3.3 取 $g(w)=w$，则
+\[
+  \frac{1}{2\pi i}\int_\gamma\frac{w\,f'(w)}{f(w)-\xi}\,\mathrm dw
+  =\cdots=g(z)=z=f^{-1}(\xi).
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.18</div>
+<p>令 $f$ 解析，$f:\overline{B(a,R)}\to\Omega$，与 $\gamma$ 为 $|z-a|=R$，
+  则 $f^{-1}(w)$ 在 $w\in\Omega$ 上定义，且
+  \[
+    f^{-1}(w)=\frac{1}{2\pi i}\int_\gamma\frac{zf'(z)}{f(z)-w}\,\mathrm dz .
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.19<span class="env-title">（Rouché 定理）</span></div>
+<p>假设 $f,g$ 在包含 $\ol B(a,R)$ 的开集 $G$ 中亚纯，且在 $\gamma=\{z:|z-a|=R\}$ 上无零点或 pole。
+  记 $Z_f,Z_g,P_f,P_g$ 分别为 $f,g$ 在 $B(a,R)$ 内的零点数与 pole 数（计重数）。
+  若在 $\gamma$ 上满足 $|f(z)+g(z)|&lt;|f(z)|+|g(z)|$，则
+  \[
+    Z_f-P_f=Z_g-P_g .
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>因 $f,g$ 在 $\gamma$ 上无零点或 pole，两边同除以 $|g(z)|&gt;0$ 得
+  \[
+    \left|\frac{f(z)}{g(z)}+1\right|&lt;\left|\frac{f(z)}{g(z)}\right|+1\qquad(z\in\gamma).
+  \]
+  若存在 $z\in\gamma$ 使 $\dfrac{f(z)}{g(z)}=r\in[0,\infty)$，则有
+  $\bigl|\frac{f(z)}{g(z)}+1\bigr|=r+1=\bigl|\frac{f(z)}{g(z)}\bigr|+1$，矛盾。
+  故 $\dfrac{f}{g}$ 将 $\gamma$ 映射到区域 $\Omega:=\C\setminus[0,\infty)$ 中。</p>
+<p>在 $\Omega$ 上取一支解析的对数分支 $\ell$（例如 $\ell(re^{i\theta})=\log r+i\theta$，$\theta\in(0,2\pi)$）。
+  由于 $\gamma$ 紧且 $f/g$ 在 $\gamma$ 附近连续、不落入闭射线 $[0,\infty)$，存在包含 $\gamma$ 的开邻域 $U\subset G$，
+  使得 $\ell\!\left(\dfrac{f}{g}\right)$ 在 $U$ 上解析，且
+  \[
+    \frac{\mathrm d}{\mathrm dz}\ell\!\left(\frac{f(z)}{g(z)}\right)
+    =\frac{(f/g)'(z)}{(f/g)(z)} .
+  \]
+  于是 $\dfrac{(f/g)'}{f/g}$ 在 $\gamma$ 附近有良定的原函数，沿闭曲线 $\gamma$ 积分为 $0$。
+  再由辐角原理（定理 3.3.2）得
+  $$\begin{aligned}
+0
+    &amp;=\frac{1}{2\pi i}\int_\gamma\frac{(f/g)'}{f/g}\,\mathrm dz
+     =\frac{1}{2\pi i}\int_\gamma\Bigl(\frac{f'}{f}-\frac{g'}{g}\Bigr)\,\mathrm dz\\
+    &amp;=(Z_f-P_f)-(Z_g-P_g),
+\end{aligned}$$
+  即 $Z_f-P_f=Z_g-P_g$。$\square$</p>
+<span class="qed">□</span></div>
+<p>当然 $\gamma$ 是个圆是不必要的，你可以取任意的闭可求长曲线。
+但若如此，<em>Index</em> 就是应当被纳入结论的考量。</p>
+<h2 class="math-ch" id="ch-4"><span class="ch-num">CHAPTER 4</span>解析延拓</h2>
+<p>一个问题是，解析函数能否从一个小的空间延拓到一个大的平面。
+进一步地，其延拓是否唯一？</p>
+<h3 class="math-sec" id="sec-4-1"><span class="sec-num">4.1</span>Schwartz 反射原理</h3>
+<p>令 $G$ 是一个区域，$G^*=\{z:\ol z\in G\}$，$f$ 在 $G$ 上解析，
+则 $f^*(z)=\ol{f(\ol z)}$ 也解析。</p>
+<p>我们称 $G$ 关于 $\R$ 对称若 $G=G^*$：
+$$\begin{aligned}
+G_+ &amp;= \{z\in G:\Imag z&gt;0\},\\
+  G_- &amp;= \{z\in G:\Imag z&lt;0\},\\
+  G_0 &amp;= \{z\in G:\Imag z=0\}.
+\end{aligned}$$</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 4.1<span class="env-title">（Schwartz 反射原理）</span></div>
+<p>令 $G$ 为一区域，$G=G^*$，若 $f:G_+\cup G_0\to\C$ 连续，在 $G_+$ 上解析，
+  且在 $G_0$ 上 $f(x)$ 为实数，则有一个 $g:G\to\C$ s.t.\ $g(z)=f(z)$，$z\in G_+\cup G_0$。
+  （当然 $g(\ol z)=\ol{g(z)}$。）</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>在 $G_-$ 中定义 $g(z)=\ol{f(\ol z)}$，
+  $G_0\cup G_+$ 中定义 $g(z)=f(z)$，则显然 $g$ 连续。</p>
+<p>下证 $g$ 解析：
+  $g$ 在 $G_+,G_-$ 中解析是显然的，只需证明 $g$ 在 $G_0$ 处解析。</p>
+<p>固定 $x_0\in G_0\subset\R$，$R&gt;0$，只需 $g$ 在 $B(x_0,R)$ 中解析。运用 Morera 定理，
+  考虑 $T=[a,b,c,a]$ 为一个 $B(x_0,R)$ 中的三角形。
+  不妨 $T\subset G_+\cup G_0$，$[a,b]\subset G_0$。</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+<p>&ensp;</p>
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-analysis.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>用 $\Delta$ 表示 $T$ 的内部，则 $g(z)=f(z)$。
+  考虑 $[a,c]$ 与 $[b,c]$ 上的点 $\alpha,\beta$，记 $Q=[a,b,\beta,\alpha]$，
+  则 $\int_T f=\int_Q f$。</p>
+<p>则由于 $f$ 一致连续，对 $\forall\eps&gt;0$，$\exists\delta&gt;0$，
+  $\forall z,z'\in\Delta$，$|z-z'|&lt;\delta$ 有 $|f(z)-f(z')|&lt;\eps$。
+  取 $|\alpha-a|&lt;\delta$ 且 $|b-\beta|&lt;\delta$，则
+  \[
+    \bigl|f\bigl(t\beta+(1-t)\alpha\bigr)-f\bigl(tb+(1-t)a\bigr)\bigr|&lt;\eps .
+  \]
+  取 $M=\max\{|f(z)|:z\in\Delta\}$，$\ell$ 为 $T$ 的周长，
+  $$\begin{aligned}
+\Bigl|\int_{[a,b]}f+\int_{[\beta,\alpha]}f\Bigr|
+    &amp;\le |b-a|\Bigl|\int_0^1\bigl[f(tb+(1-t)a)-f(t\beta+(1-t)\alpha)\bigr]\,\mathrm dt\Bigr|\\
+    &amp;\quad+\bigl|(b-a)-(\beta-\alpha)\bigr|\Bigl|\int_0^1 f(t\beta+(1-t)\alpha)\,\mathrm dt\Bigr|\\
+    &amp;\le \eps\cdot|b-a|+2M\cdot\delta .
+\end{aligned}$$
+  而 $\bigl|\int_{[\alpha,a]}f\bigr|\le M\delta$，$\bigl|\int_{[b,\beta]}f\bigr|\le M\delta$，
+  \[
+    \Rightarrow\quad \Bigl|\int_T f\Bigr|\le \eps\ell+4M\delta .
+  \]
+  取 $\delta\to0$（再取 $\eps\to0$）得 $\int_T f=0$。即证。$\square$</p>
+<span class="qed">□</span></div>
+<p>通过 Möbius 变换，我们可以将 Schwartz 反射推广到圆上。
+考虑 $\Gamma$ 为一圆，与 $\Gamma_-$ 为圆内部，$\Gamma_0$ 为圆周，$\Gamma_+$ 为圆之外。
+对 $z\in\Gamma_-$，令 $z^*$ 为关于 $\Gamma$ 对称的点（则 $z^*$ 为 $\Gamma_+$ 中点）。
+考虑 $f$ 在 $G$ 中定义满足 $G^*=G$ 且 $f(G_0)\in\R$，$f$ 在 $G_-$ 中解析，在 $G_0$ 上连续，
+则我们可以找到 $g$ 对 $z\in G_0\cup G_-$，$g(z)=f(z)$。</p>
+<p>当然，通过证明我们知道 $f(G_0)\in\R$ 并不必要，我只需边界象在一个圆或直线上即可。</p>
+<h3 class="math-sec" id="sec-4-2"><span class="sec-num">4.2</span>沿着路径的解析延拓</h3>
+<p>我们尝试拓展，或是说拆解着函数的定义：
+对于 $f_1(z)=z$，$[0,1]\to[0,1]$ 与 $f_2(z)=z$，$[0,2]\to[0,2]$，我们称他们是不同的。
+这并不完全无法理解：一个函数应当与其定义域紧密关联。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 4.2</div>
+<p>一个 <em>function element</em>（函数元素）是一个对 $(f,G)$，
+  $G$ 是一个区域而 $f$ 是 $G$ 上解析函数。
+  对给定函数元素 $(f,G)$，定义 $f$ 在 $a$ 处的芽胞（<em>germ</em>）为所有满足：
+  \[
+    a\in D,\qquad f(z)=g(z)\text{ 对 }a\text{ 邻域中的 }z\text{ 均成立}
+  \]
+  的 $(g,D)$。记一个 <em>germ</em> 为 $[f]_a$。</p>
+</div>
+<p>并不难看出若 $(g,D)\in[f]_a$，则 $(f,G)\in[g]_a$。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 4.3</div>
+<p>令 $\gamma:[0,1]\to\C$ 为一条路径，且 $\forall t\in[0,1]$ 有一个函数元素 $(f_t,D_t)$ s.t.</p>
+<ol>
+<p>\renewcommand{\labelenumi}{\alph{enumi})}</p>
+<li>
+$\gamma(t)\in D_t$，
+</li>
+<li>
+对 $\forall t\in[0,1]$，$\exists\delta&gt;0$ s.t.
+          $|s-t|&lt;\delta \Rightarrow \gamma(s)\in D_t$ 且 $[f_s]_{\gamma(s)}=[f_t]_{\gamma(s)}$。
+</li>
+</ol>
+<p>则 $(f_1,D_1)$ 称为 $(f_0,D_0)$ 沿 $\gamma$ 的解析延拓。</p>
+</div>
+<p>我们当然希望对于同一条路径，$(f_1,D_1)$ 在 $\gamma(1)$ 处有唯一的芽胞 <em>germ</em>。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 4.4</div>
+<p>令 $\gamma:[0,1]\to\C$ 为 $a$ 至 $b$ 的一条路径，并令
+  $\{(f_t,D_t):0\le t\le1\}$ 与 $\{(g_t,B_t):0\le t\le1\}$ 为
+  s.t.\ $[f_0]_a=[g_0]_a$ 的解析延拓，则 $[f_1]_b=[g_1]_b$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>我们尝试证明，
+  \[
+    T=\{t\in[0,1]:[f_t]_{\gamma(t)}=[g_t]_{\gamma(t)}\}
+  \]
+  在 $[0,1]$ 中即开又闭。</p>
+<p>$T$ 开由定义即知。</p>
+<p>下证 $T$ 闭：设 $t$ 为 $T$ 中的一个极限点。
+  考虑 $\delta$ s.t.\ $\gamma(s)\in D_t\cap B_t$ 且 $\forall |s-t|&lt;\delta$，
+  \[
+    \begin{cases}
+      [f_s]_{\gamma(s)}=[f_t]_{\gamma(s)},\\[2pt]
+      [g_s]_{\gamma(s)}=[g_t]_{\gamma(s)}.
+    \end{cases}
+  \]
+  则一定有一个 $s\in T$。令 $G$ 为使 $\gamma(t-\delta,t+\delta)\subseteq G$ 的区域，
+  特别地 $\gamma(s)\in G$，则对 $\forall z\in G$，$f_s(z)=g_s(z)=f_t(z)=g_t(z)$，
+  而因 $G$ 的极限点均在 $B_t\cap D_t$
+  $\Rightarrow [f_t]_{\gamma(t)}=[g_t]_{\gamma(t)} \Rightarrow t\in T$，故 $T$ 闭。</p>
+<p>故 $T=[0,1]$，即 $[f_1]_b=[g_1]_b$。$\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">定义 4.5</div>
+<p>若 $\gamma:[0,1]\to G$ 为从 $a$ 到 $b$ 的路径，
+  $\{(f_t,D_t):0\le t\le1\}$ 是沿 $\gamma$ 的解析延拓，
+  则 <em>germ</em> $[f_1]_b$ 称为 $[f_0]_a$ 沿 $\gamma$ 的解析延拓。</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 4.6</div>
+<p>若 $(f,G)$ 是一个函数元素，则由 $(f,G)$ 得到的完全解析函数为所有满足：
+  \[
+    a\in G\text{，存在路径 }\gamma:a\to b\text{ s.t. }[g]_b\text{ 为 }[f]_a\text{ 沿 }\gamma\text{ 解析延拓}
+  \]
+  的 <em>germ</em> $[g]_b$ 集合 $\mathscr{F}$。</p>
+</div>
+<h3 class="math-sec" id="sec-4-3"><span class="sec-num">4.3</span>单值性原理 (Monodromy Theorem)</h3>
+<p>我们当然希望，对于 $a \to b$ 的不同曲线 $\gamma$ 与 $\sigma$，和 $(f_t, D_t)$、$(g_t, B_t)$ 为沿 $\gamma$ 与 $\sigma$ 的解析延拓，其中 $[f_0] = [g_0]$，有 $[f_1] = [g_1]$。当然，事实一向都没有那么仁慈……</p>
+<p>在经历了那么多，再迟钝的读者也会对（沿着路径）这四个字提起警惕。</p>
+<p><strong>例</strong>&emsp; 令 $D_0 = B(1; 1)$，$f_0$ 为 $D_0$ 上 $\sqrt{z}$ 的主支，令 $\gamma(t) = \exp(2\pi i t)$，$\sigma(t) = \exp(4\pi i t)$，$0 \le t \le 1$。</p>
+<ol>
+<li><strong>(a)</strong> 
+$[f_1]_1 = [-f_0]_1$，其中 $\{f_t\}$ 为沿着 $\gamma$ 的解析延拓。
+</li>
+<li><strong>(b)</strong> 
+$[g_1]_1 = [f_0]_1$，其中 $\{g_t\}$ 为沿着 $\sigma$ 的解析延拓。
+</li>
+</ol>
+<p><strong>例</strong>&emsp; 令 $D_0 = B(1; 1)$，$f_0$ 为 $D_0$ 上 $\log$ 的主支，令 $\gamma(t) = \exp(2\pi i n t)$。则对 $\{(f_t, D_t) : 0 \le t \le 1\}$ 沿着 $\gamma$，有
+\[
+  [f_1]_1 = [f_0 + 2\pi i n]_1.
+\]</p>
+<p>我们禁不住地注意到这些例子中都出现了闭曲线，由此生出一些有关同伦性质的怀疑也是相当正常的。</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 4.7</div>
+<p>令 $\gamma : [0,1] \to \C$ 为一条路径，$\{(f_t, D_t) : 0 \le t \le 1\}$ 为沿着 $\gamma$ 的解析延拓。对 $0 \le t \le 1$，令 $R(t)$ 为 $f_t$ 关于 $z = \gamma(t)$ 的级数展开的收敛半径，则要么 $R(t) \equiv \infty$，或 $R : [0,1] \to (0, \infty)$ 连续。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>若 $R(t_0) = \infty$ 对某个 $t_0$ 成立，则可以将 $f_{t_0}$ 延拓到一个 <em>entire function</em>。则 $f_s(z) = f_{t_0}(z)$ 对 $\forall z \in D_s$ 成立，$\Rightarrow R(s) = \infty$ 对 $\forall s \in [0,1]$ 成立。</p>
+<p>下设 $R(t) &lt; \infty$ 对所有 $t$ 成立。固定 $t \in [0,1]$ 与 $\tau = \gamma(t)$，记
+\[
+  f_t(z) = \sum_{n=0}^{\infty} \tau_n (z - \tau)^n.
+\]
+令 $\delta_1 &gt; 0$ 使得 $|s - t| &lt; \delta_1 \Rightarrow [f_s]_{\gamma(s)} = [f_t]_{\gamma(s)}$ 且 $\gamma(s) \in D_t \cap B(\tau, R(t))$。固定这样的 $s$，记 $\sigma = \gamma(s)$，则对 $f_s$，$f_s$ 也可被延拓到 $B(\tau, R(t)) \cap D_s$，记
+\[
+  f_s(z) = \sum_{n=0}^{\infty} \sigma_n (z - \sigma)^n.
+\]
+于是
+\[
+  R(s) \ge d\bigl(\sigma, \{z : |z - \tau| = R(t)\}\bigr) = R(t) - |\tau - \sigma|.
+\]
+因此 $R(t) - R(s) \le |\gamma(t) - \gamma(s)|$；且 $R(s) - R(t) \le |\gamma(t) - \gamma(s)|$（by symmetry），故对充分小的 $|s - t|$ 有
+\[
+  |R(s) - R(t)| \le |\gamma(t) - \gamma(s)|.
+\]
+由 $\gamma$ 的连续性可知 $R$ 连续。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">引理 4.8</div>
+<p>令 $\gamma : [0,1] \to \C$ 为一条 $a \to b$ 的路径，并令 $\{(f_t, D_t) : 0 \le t \le 1\}$ 为沿着 $\gamma$ 的解析延拓。则 $\exists\, \eps &gt; 0$，使得若 $\sigma : [0,1] \to \C$ 为从 $a$ 到 $b$ 的路径满足 $|\gamma(t) - \sigma(t)| &lt; \eps$ 对 $\forall t$ 成立，且若 $\{(g_t, B_t) : 0 \le t \le 1\}$ 是一个沿着 $\sigma$ 满足 $[g_0]_a = [f_0]_a$ 的解析延拓，则 $[g_1]_b = [f_1]_b$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>记 $R(t)$ 为 $f_t$ 在 $z = \gamma(t)$ 处级数展开的收敛半径。若 $R(t) \equiv \infty$，则 $f_0$ 可延拓为一个 <em>entire function</em> $F$；由解析延拓沿路径的唯一性，对所有 $t \in [0,1]$ 均有 $f_t = F|_{D_t}$ 及 $g_t = F|_{B_t}$，从而对任意 $\eps &gt; 0$ 均有 $[g_1]_b = [F]_b = [f_1]_b$。</p>
+<p>下设 $R(t) &lt; \infty$ 对所有 $t \in [0,1]$ 成立。由引理 4.3.1 知 $R : [0,1] \to (0, \infty)$ 连续，故存在最小值 $r = \min\{R(t) : 0 \le t \le 1\} &gt; 0$。取
+\[
+  0 &lt; \eps &lt; \frac{1}{2} r.
+\]
+对每个 $t \in [0,1]$，记 $\widetilde{D}_t = B(\gamma(t), R(t))$，并将 $f_t$ 由其在 $\gamma(t)$ 处的幂级数延拓为 $\widetilde{D}_t$ 上的解析函数 $\widetilde{f}_t$，则 $[\widetilde{f}_t]_{\gamma(t)} = [f_t]_{\gamma(t)}$。特别地，若 $\sigma : [0,1] \to \C$ 满足 $|\gamma(t) - \sigma(t)| &lt; \eps &lt; R(t)$，则对所有 $t \in [0,1]$ 均有 $\sigma(t) \in \widetilde{D}_t$。</p>
+<p>此外，对任意固定的 $t \in [0,1]$，由定义与连续性存在 $\delta_1 &gt; 0$，使得当 $s \in [0,1]$ 且 $|s - t| &lt; \delta_1$ 时，有 $\gamma(s) \in D_t \cap \widetilde{D}_t$ 及 $[f_s]_{\gamma(s)} = [f_t]_{\gamma(s)}$，从而 $[\widetilde{f}_s]_{\gamma(s)} = [\widetilde{f}_t]_{\gamma(s)}$。由于两圆盘之交 $\widetilde{D}_s \cap \widetilde{D}_t$ 是凸集（故连通），由唯一性定理知
+\[
+  \widetilde{f}_s(z) = \widetilde{f}_t(z) \quad \forall z \in \widetilde{D}_s \cap \widetilde{D}_t.
+\]</p>
+<p>现令 $\{(g_t, B_t) : 0 \le t \le 1\}$ 为沿 $\sigma$ 且满足 $[g_0]_a = [f_0]_a$ 的解析延拓，考虑集合
+\[
+  T = \bigl\{t \in [0,1] : [g_t]_{\sigma(t)} = [\widetilde{f}_t]_{\sigma(t)}\bigr\}.
+\]
+我们将证明 $T$ 在 $[0,1]$ 中非空且既开又闭。</p>
+<p><em>非空：</em>由 $\gamma(0) = \sigma(0) = a$ 及 $[g_0]_a = [f_0]_a = [\widetilde{f}_0]_a$ 可知 $0 \in T$。</p>
+<p><em>局部分析（同时用于开性与闭性）：</em>固定任意 $t \in [0,1]$，令 $W_t$ 为开集 $B_t \cap \widetilde{D}_t$ 中包含 $\sigma(t)$ 的连通分支。因 $W_t$ 开且 $\sigma$ 连续，可取充分小的 $\delta &gt; 0$（且 $\delta \le \delta_1$），使得对任意 $s \in [0,1]$ 满足 $|s - t| &lt; \delta$ 时，同时有：</p>
+<ol>
+<li><strong>(i)</strong> 
+$\sigma(s) \in W_t$；
+</li>
+<li><strong>(ii)</strong> 
+$[g_s]_{\sigma(s)} = [g_t]_{\sigma(s)}$（由 $\{(g_t, B_t)\}$ 为沿 $\sigma$ 的解析延拓保证）；
+</li>
+<li><strong>(iii)</strong> 
+$\widetilde{f}_s = \widetilde{f}_t$ 在 $\widetilde{D}_s \cap \widetilde{D}_t$ 上成立；又因 $\sigma(s) \in \widetilde{D}_s$ 且 $\sigma(s) \in W_t \subseteq \widetilde{D}_t$，故有 $[\widetilde{f}_s]_{\sigma(s)} = [\widetilde{f}_t]_{\sigma(s)}$。
+</li>
+</ol>
+<p><em>开性：</em>设 $t \in T$，即 $[g_t]_{\sigma(t)} = [\widetilde{f}_t]_{\sigma(t)}$。在连通开集 $W_t$ 上，$g_t$ 与 $\widetilde{f}_t$ 均解析且在 $\sigma(t) \in W_t$ 的邻域内相等，由唯一性定理知 $g_t = \widetilde{f}_t$ 在整个 $W_t$ 上成立。于是对任意 $|s - t| &lt; \delta$，由 (i)–(iii) 得
+\[
+  [g_s]_{\sigma(s)} = [g_t]_{\sigma(s)} = [\widetilde{f}_t]_{\sigma(s)} = [\widetilde{f}_s]_{\sigma(s)},
+\]
+故 $s \in T$。因此 $T$ 是 $[0,1]$ 中的开集。</p>
+<p><em>闭性：</em>设 $t \in \ol{T}$。按上述方式取 $W_t$ 与 $\delta &gt; 0$，则存在 $s \in T$ 满足 $|s - t| &lt; \delta$。由 (ii)–(iii) 及 $s \in T$ 得
+\[
+  [g_t]_{\sigma(s)} = [g_s]_{\sigma(s)} = [\widetilde{f}_s]_{\sigma(s)} = [\widetilde{f}_t]_{\sigma(s)}.
+\]
+因 $g_t$ 与 $\widetilde{f}_t$ 在连通开集 $W_t$ 上解析且在 $\sigma(s) \in W_t$ 的邻域内相等，由唯一性定理知 $g_t = \widetilde{f}_t$ 在整个 $W_t$ 上成立。特别地，在 $\sigma(t) \in W_t$ 处有 $[g_t]_{\sigma(t)} = [\widetilde{f}_t]_{\sigma(t)}$，故 $t \in T$。因此 $T$ 是 $[0,1]$ 中的闭集。</p>
+<p>由 $[0,1]$ 的连通性得 $T = [0,1]$。取 $t = 1$，即得 $[g_1]_b = [\widetilde{f}_1]_b = [f_1]_b$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">定义 4.9</div>
+<p>令 $(f, D)$ 为一个函数元素，$G$ 为包含 $D$ 的区域，则称 $(f, D)$ 在 $G$ 中允许<strong>无限制解析延拓</strong>，若对任意 $G$ 中路径 $\gamma$（起始点在 $D$ 中），都有 $(f, D)$ 沿着 $\gamma$ 的解析延拓。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 4.10<span class="env-title">（单值性定理 / Monodromy Theorem）</span></div>
+<p>令 $(f, D)$ 为函数元素，$G$ 为一个含 $D$ 的区域，使得 $(f, D)$ 在 $G$ 中允许无限制解析延拓。令 $a \in D, b \in G$，并令 $\gamma_0$ 与 $\gamma_1$ 为 $G$ 中从 $a$ 到 $b$ 的路径。$\{(f_t, D_t) : 0 \le t \le 1\}$、$\{(g_t, B_t) : 0 \le t \le 1\}$ 为 $(f, D)$ 对应地沿着 $\gamma_0$ 与 $\gamma_1$ 的解析延拓。则若 $\gamma_0$ 与 $\gamma_1$ 在 $G$ 中 FEP 同伦，则 $[f_1]_b = [g_1]_b$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>证明可能略显冗长，但是其实实质并不困难。考虑曲线族 $\Gamma : [0,1] \times [0,1] \to G$，使得
+\[
+  \Gamma(t, 0) = \gamma_0(t), \quad \Gamma(t, 1) = \gamma_1(t), \quad \Gamma(0, u) = a, \quad \Gamma(1, u) = b.
+\]
+记 $\gamma_u(t) := \Gamma(t, u)$，则有 $(f, D)$ 沿着 $\gamma_u$ 的路径解析延拓 $\{(h_{t,u}, D_{t,u}) : 0 \le t \le 1\}$。从而 $[g_1]_b = [h_{1,1}]_b$ 且 $[f_1]_b = [h_{1,0}]_b$。</p>
+<p>考虑集合
+\[
+  U = \{u \in [0,1] : [h_{1,u}]_b = [h_{1,0}]_b\},
+\]
+则 $U \neq \emptyset$（$0 \in U$）。</p>
+<p>因 $\Gamma$ 一致连续，$\forall \eps &gt; 0$，$\exists\, \delta &gt; 0$ 使得
+\[
+  |u - v| &lt; \delta \implies |\gamma_u(t) - \gamma_v(t)| &lt; \eps \quad (\forall t \in [0,1]).
+\]
+固定 $u$，由引理 4.3.2 知道 $\exists\, \eps &gt; 0$ 使得若 $|\gamma_u(t) - \gamma_v(t)| &lt; \eps$（对 $\forall t$），则 $[h_{1,u}]_b = [h_{1,v}]_b$。因此对固定的 $u$，$\exists\, \delta &gt; 0$，使得对 $\forall v$ 满足 $|v - u| &lt; \delta$，均有 $[h_{1,u}]_b = [h_{1,v}]_b$。故 $U$ 为开集。</p>
+<p>若 $u \in \ol{U}$，$\delta$ 也同样地选取，则 $\exists\, v \in U$ 满足 $|u - v| &lt; \delta \Rightarrow [h_{1,v}]_b = [h_{1,u}]_b \Rightarrow u \in U$，故 $U$ 为闭集。</p>
+<p>综上 $U = [0,1] \Rightarrow [h_{1,1}]_b = [h_{1,0}]_b$，即 $[g_1]_b = [f_1]_b$。</p>
+<span class="qed">□</span></div>
+<p>如下的推论是单值性定理的重要推论。</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 4.11</div>
+<p>令 $(f, D)$ 为函数元素，$G$ 为单连通区域，且 $(f, D)$ 在 $G$ 中允许无限制解析延拓，则有解析函数 $F : G \to \C$，使得 $F(z) = f(z)$ 对 $\forall z \in D$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取定 $a \in D$，记 $F(z)$ 为 $f$ 沿 $a \to z$ 解析延拓的 $f_1(z)$。因 $G$ 单连通，$f_1(z)$ 不依赖道路选取，故 $F(z)$ 良定义。解析性则由解析延拓自动给出。</p>
+<span class="qed">□</span></div>
+<p>书中之后还有一些拓扑空间的知识，但是我们先将视角转回函数族中，深入的知识在过后的复变 2 中再讲。</p>
+<h2 class="math-ch" id="ch-5"><span class="ch-num">CHAPTER 5</span>最大模原理</h2>
+<p>在第二章（定理 2.3.10）我们已经利用 Cauchy 积分公式给出了最大模原理的最初版本。本章（对应 Conway 第六章）将系统展开最大模原理的各种推广与核心应用：Schwarz 引理与单位圆盘自同构的刻画、Hadamard 三线/三圆定理，以及无界区域上的 Phragmén–Lindelöf 定理。</p>
+<h3 class="math-sec" id="sec-5-1"><span class="sec-num">5.1</span>最大模原理</h3>
+<p>首先回顾并给出利用开映射定理的极简证明：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.1<span class="env-title">（最大模原理，第一版）</span></div>
+<p>设 $G$ 是区域，$f : G \to \C$ 解析。若存在 $a \in G$ 使得 $|f(a)| \ge |f(z)|$ 对所有 $z \in G$ 成立，则 $f$ 为常值函数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>若 $f$ 非常数，则由开映射定理（定理 2.7.3），$f(G)$ 是 $\C$ 中的开集，从而包含 $f(a)$ 的某个开圆盘 $B(f(a); \delta)$。显然此圆盘内存在模严格大于 $|f(a)|$ 的点，与 $|f(a)|$ 最大矛盾。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.2<span class="env-title">（最大模原理，第二版）</span></div>
+<p>设 $G$ 是<strong>有界</strong>开集，$f : \ol{G} \to \C$ 连续且在 $G$ 上解析，则
+  \[
+    \max\{|f(z)| : z \in \ol{G}\} = \max\{|f(z)| : z \in \partial G\}.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>因 $\ol{G}$ 紧且 $|f|$ 连续，$|f|$ 在某点 $a \in \ol{G}$ 处取到最大值。若 $a \in \partial G$ 则结论已成立；若 $a \in G$，令 $U$ 为 $G$ 中包含 $a$ 的连通分支，则由定理 5.1.1 知 $f$ 在 $U$ 上为常数。因 $U$ 有界，必有 $\partial U \neq \emptyset$ 且 $\partial U \subset \partial G$；由连续性，$f$ 在 $\partial U$ 上也取同样的值，故最大值在 $\partial G$ 上取得。</p>
+<span class="qed">□</span></div>
+<p><strong>注（无界反例）</strong>&emsp; 定理 5.1.2 中 $G$ 有界的条件不可去掉。取带形区域 $G = \{z \in \C : |\Imag z| &lt; \frac{\pi}{2}\}$ 与 $f(z) = \exp(\exp z)$。在边界 $\Imag z = \pm \frac{\pi}{2}$ 上，$|f(x \pm i\frac{\pi}{2})| = |\exp(\pm i e^x)| = 1$；但在实轴上 $f(x) = \exp(e^x) \to +\infty$（$x \to +\infty$）。若要把最大模原理推广到无界区域，必须把无穷远点 $\infty$ 也纳入边界，并用上极限替代边界连续性。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 5.3</div>
+<p>设 $G \subset \C$ 开，记 $\partial_\infty G$ 为 $G$ 在扩充复平面 $\C_\infty$ 中的边界（即当 $G$ 有界时 $\partial_\infty G = \partial G$；当 $G$ 无界时 $\partial_\infty G = \partial G \cup \{\infty\}$）。对实值函数 $\varphi : G \to \R$ 与 $a \in \partial_\infty G$，定义
+  \[
+    \limsup_{z \to a} \varphi(z) = \lim_{r \to 0^+} \sup\{\varphi(z) : z \in G \cap B_\infty(a; r)\},
+  \]
+  \[
+    \liminf_{z \to a} \varphi(z) = \lim_{r \to 0^+} \inf\{\varphi(z) : z \in G \cap B_\infty(a; r)\}.
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.4<span class="env-title">（最大模原理，第三版）</span></div>
+<p>设 $G$ 是 $\C$ 中的区域，$f : G \to \C$ 解析，且存在常数 $M$ 使得对每个 $a \in \partial_\infty G$ 都有
+  \[
+    \limsup_{z \to a} |f(z)| \le M,
+  \]
+  则 $|f(z)| \le M$ 对所有 $z \in G$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>任取 $\delta &gt; 0$，令 $H = \{z \in G : |f(z)| &gt; M + \delta\}$。只需证明 $H = \emptyset$。
+  由假设，对每个 $a \in \partial_\infty G$ 存在 $\C_\infty$ 中的开邻域 $B_\infty(a; r_a)$ 使得对所有 $z \in G \cap B_\infty(a; r_a)$ 有 $|f(z)| &lt; M + \delta$，即 $H \cap B_\infty(a; r_a) = \emptyset$。由此立得两件事：其一，$\ol{H} \subset G$（$\ol{H}$ 在 $\C_\infty$ 中取闭包）；其二，因 $\infty \notin \ol{H}$（若 $G$ 无界则 $\infty \in \partial_\infty G$），故 $H$ 有界且 $\ol{H}$ 是 $G$ 中的紧子集。
+  于是 $|f|$ 在 $\ol{H}$ 上连续，并在 $H$ 上解析。若 $H \neq \emptyset$，由定理 5.1.2 知 $|f|$ 在 $\ol{H}$ 上的最大值必在 $\partial H$ 上取得。但 $\partial H \subset G$，由连续性对所有 $z \in \partial H$ 有 $|f(z)| = M + \delta$，与 $H$ 内 $|f| &gt; M + \delta$ 矛盾！故 $H = \emptyset$，即 $|f| \le M + \delta$。令 $\delta \to 0^+$ 即证。</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-5-2"><span class="sec-num">5.2</span>Schwarz 引理</h3>
+<p>令 $D = \{z \in \C : |z| &lt; 1\}$ 为开单位圆盘。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.5<span class="env-title">（Schwarz 引理）</span></div>
+<p>设 $f : D \to D$ 解析且 $f(0) = 0$，则：</p>
+<ol>
+<li><strong>(a)</strong> 
+$|f(z)| \le |z|$ 对所有 $z \in D$ 成立，且 $|f'(0)| \le 1$；
+</li>
+<li><strong>(b)</strong> 
+若存在某一点 $z_0 \in D \setminus \{0\}$ 使 $|f(z_0)| = |z_0|$，或有 $|f'(0)| = 1$，则存在常数 $c \in \C$（$|c| = 1$）使得 $f(z) = c z$ 对所有 $z \in D$ 成立。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>定义 $g : D \to \C$ 为
+  \[
+    g(z) =
+    \begin{cases}
+      \dfrac{f(z)}{z}, &amp; z \neq 0, \\[6pt]
+      f'(0), &amp; z = 0.
+    \end{cases}
+  \]
+  因 $f(0) = 0$，$0$ 是 $f(z)/z$ 的可去奇点，故 $g$ 在 $D$ 上解析。对任意 $0 &lt; r &lt; 1$，在圆周 $|z| = r$ 上有 $|g(z)| = |f(z)|/r \le 1/r$；由最大模原理（定理 5.1.2），对所有 $|z| \le r$ 有 $|g(z)| \le 1/r$。令 $r \to 1^-$ 得 $|g(z)| \le 1$ 对所有 $z \in D$ 成立，即 $|f(z)| \le |z|$ 且 $|f'(0)| = |g(0)| \le 1$。
+  若存在 $z_0 \in D \setminus \{0\}$ 使 $|g(z_0)| = 1$，或 $|g(0)| = 1$，则 $|g|$ 在 $D$ 内部取到最大值 $1$，由定理 5.1.1 知 $g \equiv c$（$|c| = 1$），即 $f(z) = c z$。</p>
+<span class="qed">□</span></div>
+<p>为了将 Schwarz 引理从固定原点推广到任意点 $a \in D$，引入单位圆盘上的标准 Möbius 变换：对 $|a| &lt; 1$，记
+\[
+  \varphi_a(z) = \frac{z - a}{1 - \ol{a} z}.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 5.6</div>
+<p>对任意 $a \in D$，$\varphi_a$ 满足以下性质：</p>
+<ol>
+<li><strong>(a)</strong> 
+$\varphi_a$ 是 $D$ 到 $D$ 的一一满解析映射，将 $\partial D$ 映到 $\partial D$，且 $\varphi_a^{-1} = \varphi_{-a}$；
+</li>
+<li><strong>(b)</strong> 
+$\varphi_a(a) = 0$，$\varphi_a'(a) = \dfrac{1}{1 - |a|^2}$，$\varphi_a'(0) = 1 - |a|^2$；
+</li>
+<li><strong>(c)</strong> 
+（<strong>Schwarz–Pick 估计</strong>）若 $f : D \to D$ 解析且 $f(a) = \alpha$，则
+    \[
+      |f'(a)| \le \frac{1 - |\alpha|^2}{1 - |a|^2},
+    \]
+    等号成立当且仅当存在 $|c| = 1$ 使 $f(z) = \varphi_{-\alpha}\bigl(c\,\varphi_a(z)\bigr)$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(a) 当 $|z| = 1$ 时，$|\varphi_a(z)| = \bigl|\frac{z - a}{z\ol{z} - \ol{a}z}\bigr| = \bigl|\frac{z - a}{\ol{z} - \ol{a}}\bigr| = 1$，且 $\varphi_a(a) = 0 \in D$，由 Möbius 变换保圆周与定向性知 $\varphi_a(D) = D$；直接代数验证即得 $\varphi_{-a} \circ \varphi_a = \mathrm{id}$。
+  (b) 直接求导得 $\varphi_a'(z) = \frac{1 - |a|^2}{(1 - \ol{a}z)^2}$，代入 $z = a, 0$ 即得。
+  (c) 令 $g = \varphi_\alpha \circ f \circ \varphi_{-a}$，则 $g : D \to D$ 解析且 $g(0) = 0$。由 Schwarz 引理（定理 5.2.1）知 $|g'(0)| \le 1$，而链式法则给出
+  \[
+    g'(0) = \varphi_\alpha'(\alpha)\,f'(a)\,\varphi_{-a}'(0) = \frac{1 - |a|^2}{1 - |\alpha|^2}\,f'(a),
+  \]
+  故 $|f'(a)| \le \frac{1 - |\alpha|^2}{1 - |a|^2}$，且等号成立 iff $g(w) = cw$（$|c| = 1$），即 $f(z) = \varphi_{-\alpha}(c\,\varphi_a(z))$。</p>
+<span class="qed">□</span></div>
+<p>由此立即得到单位圆盘全体双全纯自同构的完整刻画：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.7<span class="env-title">（单位圆盘自同构的刻画）</span></div>
+<p>设 $f : D \to D$ 是一一且满的解析函数，记 $a = f^{-1}(0) \in D$，则存在常数 $c \in \C$（$|c| = 1$）使得
+  \[
+    f(z) = c\,\varphi_a(z) = c\,\frac{z - a}{1 - \ol{a} z}, \qquad z \in D.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令 $g = f \circ \varphi_{-a}$，则 $g : D \to D$ 是一一且满的解析函数，且 $g(0) = 0$；其逆映射 $g^{-1} : D \to D$ 同样解析且 $g^{-1}(0) = 0$。对 $g$ 与 $g^{-1}$ 分别应用 Schwarz 引理（定理 5.2.1）得 $|g'(0)| \le 1$ 与 $|(g^{-1})'(0)| = 1/|g'(0)| \le 1$，故 $|g'(0)| = 1$。再由 Schwarz 引理的等号情形知 $g(w) = c w$（$|c| = 1$），从而 $f(z) = g(\varphi_a(z)) = c\,\varphi_a(z)$。</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-5-3"><span class="sec-num">5.3</span>凸函数与 Hadamard 三圆定理</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 5.8</div>
+<p>设 $[a, b] \subset \R$，函数 $f : [a, b] \to \R$ 称为<strong>凸函数</strong>，若对任意 $x, y \in [a, b]$ 与 $0 \le t \le 1$ 有
+  \[
+    f\bigl((1 - t)x + t y\bigr) \le (1 - t)f(x) + t f(y).
+  \]
+  若正值函数 $M : [a, b] \to (0, \infty)$ 满足 $\log M$ 是凸函数，则称 $M$ 是<strong>对数凸</strong>的。</p>
+</div>
+<p>等价地（取 $u = (1 - t)x + t y$，其中 $x &lt; u &lt; y$），$M$ 对数凸当且仅当对任意 $a \le x &lt; u &lt; y \le b$ 有
+\[
+  (y - x)\log M(u) \le (y - u)\log M(x) + (u - x)\log M(y),
+\]
+亦即 $M(u)^{y-x} \le M(x)^{y-u} M(y)^{u-x}$。</p>
+<p>为了在垂直带形区域上证明 Hadamard 三线定理，我们先补一个带形区域上有界解析函数的最大模引理（避免上一节 $\exp(\exp z)$ 那样增长过快的反例）。</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 5.9</div>
+<p>设 $G = \{z \in \C : a &lt; \Real z &lt; b\}$，$f : \ol{G} \to \C$ 连续且有界，在 $G$ 上解析。若 $|f(z)| \le 1$ 对所有 $z \in \partial G$ 成立，则 $|f(z)| \le 1$ 对所有 $z \in G$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>设 $|f(z)| \le B$ 对所有 $z \in \ol{G}$ 成立。对任意 $\eps &gt; 0$，考虑辅助函数
+  \[
+    g_\eps(z) = \frac{1}{1 + \eps(z - a)}.
+  \]
+  对 $z = x + iy \in \ol{G}$（$a \le x \le b$），有 $\Real\bigl(1 + \eps(z - a)\bigr) = 1 + \eps(x - a) \ge 1$，故 $g_\eps$ 在 $\ol{G}$ 上解析、$|g_\eps(z)| \le 1$，且 $|1 + \eps(z - a)| \ge \eps |y|$，从而
+  \[
+    |f(z) g_\eps(z)| \le \frac{B}{\eps |y|} \longrightarrow 0 \qquad (|y| \to \infty).
+  \]
+  于是存在 $Y &gt; 0$ 使当 $|y| \ge Y$ 时 $|f(z) g_\eps(z)| \le 1$。在有界矩形 $R = [a, b] \times [-Y, Y]$ 的边界上，$|f g_\eps| \le 1$ 处处成立；由定理 5.1.2 得 $|f(z) g_\eps(z)| \le 1$ 在整个 $R$（从而在整个 $G$）上成立。固定 $z \in G$，令 $\eps \to 0^+$ 得 $|f(z)| \le 1$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.10<span class="env-title">（Hadamard 三线定理）</span></div>
+<p>设 $G = \{z \in \C : a &lt; \Real z &lt; b\}$，$f : \ol{G} \to \C$ 连续且有界，在 $G$ 上解析。对 $x \in [a, b]$ 定义
+  \[
+    M(x) = \sup\{|f(x + iy)| : -\infty &lt; y &lt; \infty\}.
+  \]
+  则 $\log M(x)$ 在 $[a, b]$ 上是凸函数（若 $f \not\equiv 0$）；等价地，对所有 $x \in [a, b]$ 有
+  \[
+    M(x)^{b - a} \le M(a)^{b - x} M(b)^{x - a}.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>先设 $M(a) &gt; 0$ 且 $M(b) &gt; 0$。构造辅助函数
+  \[
+    g(z) = M(a)^{\frac{b - z}{b - a}}\,M(b)^{\frac{z - a}{b - a}}
+         = \exp\left(\frac{b - z}{b - a}\log M(a) + \frac{z - a}{b - a}\log M(b)\right).
+  \]
+  则 $g$ 为整函数且处处非零；对 $z = x + iy \in \ol{G}$，有 $|g(z)| = M(a)^{\frac{b-x}{b-a}} M(b)^{\frac{x-a}{b-a}}$，在 $\ol{G}$ 上有正下界（故 $1/g$ 有界），且在 $\Real z = a$ 上 $|g| = M(a)$，在 $\Real z = b$ 上 $|g| = M(b)$。因此 $f/g$ 在 $\ol{G}$ 上连续有界、在 $G$ 上解析，且在 $\partial G$ 上 $|f/g| \le 1$。由引理 5.3.2 得 $|f(z)| \le |g(z)|$ 对所有 $z \in G$ 成立，两边对 $y$ 取上确界即得 $M(x) \le M(a)^{\frac{b-x}{b-a}} M(b)^{\frac{x-a}{b-a}}$。</p>
+<p>若 $M(a) = 0$ 或 $M(b) = 0$，将 $M(a), M(b)$ 替换为 $M(a) + \delta, M(b) + \delta$（$\delta &gt; 0$）重复上述论证，再令 $\delta \to 0^+$ 即得 $f \equiv 0$。对任意子区间 $[x_1, x_2] \subset [a, b]$ 应用同一结论即知 $\log M$ 为凸函数。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 5.11</div>
+<p>在引理 5.3.2 的条件下，若 $f$ 非常数，则对所有 $z \in G$ 都有 $|f(z)| &lt; \sup_{w \in \partial G} |f(w)|$。</p>
+</div>
+<p>通过指数映射 $z = e^w$ 把带形区域映到圆环，三线定理立刻化为著名的三圆定理：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.12<span class="env-title">（Hadamard 三圆定理）</span></div>
+<p>设 $0 &lt; R_1 &lt; R_2 &lt; \infty$，$f$ 在圆环 $\mathrm{ann}(0; R_1, R_2)$ 上解析且在闭圆环 $\ol{\mathrm{ann}}(0; R_1, R_2)$ 上连续。对 $R_1 \le r \le R_2$ 定义
+  \[
+    M(r) = \max\{|f(z)| : |z| = r\}.
+  \]
+  若 $f \not\equiv 0$，则 $\log M(r)$ 是 $\log r$ 的凸函数，即对 $R_1 \le r_1 &lt; r &lt; r_2 \le R_2$ 有
+  \[
+    \log\frac{r_2}{r_1} \cdot \log M(r)
+    \le \log\frac{r_2}{r} \cdot \log M(r_1) + \log\frac{r}{r_1} \cdot \log M(r_2).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令带形 $G = \{w \in \C : \log R_1 &lt; \Real w &lt; \log R_2\}$，并定义 $F(w) = f(e^w)$。则 $F$ 在 $\ol{G}$ 上连续有界（因 $e^w$ 的像紧）、在 $G$ 上解析，且对 $x = \log r \in [\log R_1, \log R_2]$ 有
+  \[
+    \sup_{y \in \R} |F(x + iy)| = \max_{|z| = e^x} |f(z)| = M(r).
+  \]
+  对 $F$ 直接应用定理 5.3.3 即得结论。</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-5-4"><span class="sec-num">5.4</span>Phragmén–Lindelöf 定理</h3>
+<p>本节进一步回答无界区域上“边界条件可以放宽多少”的问题：即便 $f$ 在边界上某个例外点（通常是 $\infty$）附近可能无界，只要它的增长速度受到适当控制，最大模原理依然成立。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.13<span class="env-title">（Phragmén–Lindelöf 定理）</span></div>
+<p>设 $G$ 是单连通区域，$f : G \to \C$ 解析。假设存在解析函数 $\varphi : G \to \C$ 满足 $\varphi$ 处处非零且有界（设 $|\varphi(z)| \le \kappa$ 对所有 $z \in G$ 成立）。设常数 $M &gt; 0$，且 $\partial_\infty G = A \cup B$ 满足：</p>
+<ol>
+<li><strong>(a)</strong> 
+对每个 $a \in A$，$\limsup_{z \to a} |f(z)| \le M$；
+</li>
+<li><strong>(b)</strong> 
+对每个 $b \in B$ 与每个 $\eta &gt; 0$，$\limsup_{z \to b} |f(z)|\,|\varphi(z)|^\eta \le M$。
+</li>
+</ol>
+<p>则 $|f(z)| \le M$ 对所有 $z \in G$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>因 $G$ 单连通且 $\varphi$ 处处非零，由推论 2.6.11 存在解析对数分支 $g$ 使 $\varphi = e^g$，从而对任意 $\eta &gt; 0$ 可定义解析函数 $\varphi^\eta = e^{\eta g}$，且 $|\varphi(z)^\eta| = |\varphi(z)|^\eta$。定义
+  \[
+    F(z) = f(z)\,\varphi(z)^\eta\,\kappa^{-\eta}, \qquad z \in G.
+  \]
+  则 $F$ 在 $G$ 上解析。对 $a \in A$，因 $|\varphi/\kappa| \le 1$，有 $\limsup_{z \to a} |F(z)| \le \limsup_{z \to a} |f(z)| \le M$；对 $b \in B$，由 (b) 有 $\limsup_{z \to b} |F(z)| \le M \kappa^{-\eta}$（若 $\kappa \ge 1$ 则 $\le M$；一般地，在条件 (b) 中把 $\eta$ 换为任意正数即可得 $\limsup_{z \to b} |F(z)| \le M\kappa^{-\eta}$，更直接地不妨先将 $\varphi$ 除以 $\kappa$ 使 $\kappa = 1$）。于是对所有 $w \in \partial_\infty G$ 均有 $\limsup_{z \to w} |F(z)| \le M$。
+  由最大模原理第三版（定理 5.1.4）得 $|F(z)| \le M$，即
+  \[
+    |f(z)| \le M\,\kappa^\eta\,|\varphi(z)|^{-\eta}, \qquad z \in G.
+  \]
+  固定 $z \in G$（注意 $\varphi(z) \neq 0$），令 $\eta \to 0^+$ 即得 $|f(z)| \le M$。</p>
+<span class="qed">□</span></div>
+<p>下面给出角域上最常用的两个推论。</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 5.14</div>
+<p>设 $a \ge \frac{1}{2}$，$G = \bigl\{z \in \C : |\arg z| &lt; \frac{\pi}{2a}\bigr\}$（此处取主辐角 $\arg z \in (-\pi, \pi)$）。设 $f : G \to \C$ 解析，且存在常数 $M &gt; 0$ 使对每个有限边界点 $w \in \partial G$ 有 $\limsup_{z \to w} |f(z)| \le M$。若存在常数 $P &gt; 0$ 与 $b &lt; a$ 使得
+  \[
+    |f(z)| \le P \exp(|z|^b), \qquad z \in G,
+  \]
+  则 $|f(z)| \le M$ 对所有 $z \in G$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取 $c$ 满足 $b &lt; c &lt; a$（且 $c &gt; 0$）。在单连通区域 $G$ 上取 $z^c = \exp(c \log z)$（主支），并令 $\varphi(z) = \exp(-z^c)$。对 $z = r e^{i\theta} \in G$（$|\theta| &lt; \frac{\pi}{2a}$），有 $|c\theta| &lt; \frac{c\pi}{2a} &lt; \frac{\pi}{2}$，故 $\cos(c\theta) \ge \cos\frac{c\pi}{2a} =: \alpha &gt; 0$，从而
+  \[
+    |\varphi(z)| = \exp\bigl(-r^c \cos(c\theta)\bigr) \le \exp(-\alpha r^c) \le 1.
+  \]
+  因此 $\varphi$ 在 $G$ 上有界且处处非零。又对任意 $\eta &gt; 0$，
+  \[
+    |f(z)|\,|\varphi(z)|^\eta \le P \exp(r^b - \eta\alpha r^c) \longrightarrow 0 \qquad (r = |z| \to \infty),
+  \]
+  因 $c &gt; b$。取 $A = \partial G$、$B = \{\infty\}$，由定理 5.4.1 即得 $|f(z)| \le M$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 5.15</div>
+<p>在推论 5.4.2 的角域 $G$ 与边界条件下，若将增长条件放宽为：对每个 $\delta &gt; 0$ 存在常数 $P_\delta &gt; 0$ 使
+  \[
+    |f(z)| \le P_\delta \exp(\delta |z|^a), \qquad z \in G,
+  \]
+  则仍有 $|f(z)| \le M$ 对所有 $z \in G$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>对任意 $\eps &gt; 0$，令 $F(z) = f(z)\exp(-\eps z^a)$。在边界射线 $\arg z = \pm\frac{\pi}{2a}$ 上，有 $\Real(z^a) = r^a \cos(\pm\frac{\pi}{2}) = 0$，故 $|\exp(-\eps z^a)| = 1$，从而对所有 $w \in \partial G$ 仍有 $\limsup_{z \to w} |F(z)| \le M$。
+  在角域内部，先考察正实轴 $x &gt; 0$：取 $\delta = \eps/2$ 得 $|F(x)| \le P_\delta \exp(-\frac{\eps}{2} x^a) \to 0$（$x \to +\infty$），故 $|F|$ 在正实轴上有界，设界为 $M_1 \ge M$。现在将 $G$ 沿正实轴拆分为上下两个半角域 $G_+ = \{0 &lt; \arg z &lt; \frac{\pi}{2a}\}$ 与 $G_- = \{-\frac{\pi}{2a} &lt; \arg z &lt; 0\}$，每个半角域的张角为 $\frac{\pi}{2a} = \frac{\pi}{2 \cdot (2a)}$，而 $a &lt; 2a$。在 $G_+$ 与 $G_-$ 上，$F$ 的增长阶不超过 $a &lt; 2a$，由推论 5.4.2 得 $|F(z)| \le M_1$ 在整个 $G$ 上成立！
+  再由 $|F(z)|$ 在 $G$ 上有界，在 $\partial G$ 上上极限 $\le M$，直接用 $\varphi(z) = \exp(-z^c)$（或对 $F$ 在原角域 $G$ 上应用推论 5.4.2，取 $b = 0 &lt; a$）即得 $|F(z)| \le M$，即 $|f(z)| \le M |\exp(\eps z^a)|$。固定 $z \in G$，令 $\eps \to 0^+$ 得 $|f(z)| \le M$。</p>
+<span class="qed">□</span></div>
+<p><strong>注（增长阶的精确性）</strong>&emsp; 推论 5.4.3 中的临界增长阶 $a$ 是最佳的：函数 $f(z) = \exp(z^a)$ 在边界 $\arg z = \pm\frac{\pi}{2a}$ 上模恒为 $1$，但在正实轴上 $f(x) = \exp(x^a) \to +\infty$（$x \to +\infty$）。</p>
+<h2 class="math-ch" id="ch-6"><span class="ch-num">CHAPTER 6</span>Riemann 映射定理与解析函数空间</h2>
+<h3 class="math-sec" id="sec-6-1"><span class="sec-num">6.1</span>连续函数空间</h3>
+<p>我们用 $(\Omega, d)$ 来表示完备的度量空间。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.1</div>
+<p>令 $G$ 为 $\C$ 中开集，$(\Omega, d)$ 是一个完备的度量空间，则 $C(G, \Omega)$ 为所有 $G \to \Omega$ 的连续函数构成的集合。</p>
+</div>
+<p>当然，就开集 $G$ 而言，我们更愿意在一个紧集上讨论问题。下一个命题告诉我们对开集 $G$ 可以用一系列紧集逼近。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.2</div>
+<p>若 $G \subseteq \C$ 为开集，则有 $G$ 的一系列紧子集 $\{K_n\}$ 使得 $G = \bigcup_{n=1}^{\infty} K_n$。进一步地，$K_n$ 可以满足下列条件：</p>
+<ol>
+<li><strong>(a)</strong> 
+$K_n \subset \operatorname{int} K_{n+1}$（特别地，$K_n \subset K_{n+1}$）；
+</li>
+<li><strong>(b)</strong> 
+若 $K \subset G$ 且 $K$ 紧，则 $K \subset K_n$ 对某些 $n$ 成立；
+</li>
+<li><strong>(c)</strong> 
+$\C_\infty - K_n$ 的每个连通分支包含 $\C_\infty - G$ 的一个连通分支。
+</li>
+</ol>
+</div>
+<p>(c) 多多少少显得有点意义不明，这让 $K_n$ 不挖出多余的孔洞，这样在逼近时我们不至于漏掉某个奇点。</p>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取
+\[
+  K_n = \{z \in \C : |z| \le n\} \cap \Bigl\{z \in \C : d(z, \C - G) \ge \frac{1}{n}\Bigr\}.
+\]
+则 $K_n$ 有界且为两闭子集之交，故 $K_n$ 紧。</p>
+<p>同时考虑开集
+\[
+  U_n = \{z \in \C : |z| &lt; n+1\} \cap \Bigl\{z \in \C : d(z, \C - G) &gt; \frac{1}{n+1}\Bigr\},
+\]
+显然有 $K_n \subseteq U_n \subseteq \operatorname{int} K_{n+1} \subseteq K_{n+1}$。</p>
+<p>而对 $G = \bigcup_{n=1}^{\infty} K_n$（这是容易验证的），显而易见地也有 $G = \bigcup_{n=1}^{\infty} \operatorname{int} K_n$。则对 $G$ 中任一紧集 $K$，$\{\operatorname{int} K_n\}$ 构成了 $K$ 的一个开覆盖，故有有限子覆盖，再由 (a) 可知 (b) 也成立。</p>
+<p>对于 (c)，我们先考虑 $\C_\infty - K_n$ 中的无界分支，其包含无界集 $\{z : |z| &gt; n\} \cup \{\infty\}$，从而包含 $\C_\infty - G$ 中含 $\infty$ 的连通分支。</p>
+<p>对 $\C_\infty - K_n$ 的有界分支 $D$，其中任一点 $z \in D$ 必满足 $|z| \le n$，故有 $d(z, \C - G) &lt; \frac{1}{n}$。于是存在 $w \in \C - G$ 使得 $|w - z| &lt; \frac{1}{n}$，从而 $z \in B(w; \frac{1}{n}) \subseteq \C_\infty - K_n$。由连通性知 $B(w; \frac{1}{n}) \subseteq D$；再令 $D_1$ 为 $\C_\infty - G$ 中含 $w$ 的连通分支，则有 $D_1 \subseteq D$。</p>
+<span class="qed">□</span></div>
+<p>我们定义了 $C(G, \Omega)$ 为函数空间，自然地，我们希望找到一个度量。在这里我们可以看到对 $G$ 作紧集逼近的必要性。</p>
+<p>我们记
+\[
+  \rho_n(f, g) = \sup\{d(f(z), g(z)) : z \in K_n\}, \quad f, g \in C(G, \Omega).
+\]
+对整个 $G$ 上定义
+\[
+  \rho(f, g) = \sum_{n=1}^{\infty} \Bigl(\frac{1}{2}\Bigr)^n \frac{\rho_n(f, g)}{1 + \rho_n(f, g)}.
+\]
+当然，我们希望这确实是度量：</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 6.3</div>
+<p>对度量空间 $(S, d)$，
+\[
+  \mu(s, t) = \frac{d(s, t)}{1 + d(s, t)}
+\]
+也是 $S$ 中的度量。进一步地，$(S, d)$ 中的开集与 $(S, \mu)$ 中开集相同，$(S, d)$ 中的 Cauchy 列与 $(S, \mu)$ 中 Cauchy 列相同。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.4</div>
+<p>$(C(G, \Omega), \rho)$ 是一个度量空间。</p>
+</div>
+<p>我们当然希望这个度量可以不依赖于 $\{K_n\}$ 的选取。当然这不可能，但因我们其实不用考虑具体数值的计算，我们只需要拓扑性质的不变性。</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 6.5</div>
+<p>令 $\rho$ 是之前定义的度量。给定 $\eps &gt; 0$，则 $\exists\, \delta &gt; 0$ 与紧集 $K \subset G$，使得对任意 $f, g \in C(G, \Omega)$，
+\[
+  \sup\{d(f(z), g(z)) : z \in K\} &lt; \delta \implies \rho(f, g) &lt; \eps.
+\]
+反向地，若 $\delta &gt; 0$ 与紧集 $K \subset G$ 给定，则 $\exists\, \eps &gt; 0$，使得对任意 $f, g \in C(G, \Omega)$，
+\[
+  \rho(f, g) &lt; \eps \implies \sup\{d(f(z), g(z)) : z \in K\} &lt; \delta.
+\]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>若 $\eps &gt; 0$，取 $p \in \mathbb{N}$ 使得 $\sum_{n=p+1}^{\infty} (\frac{1}{2})^n &lt; \frac{1}{2}\eps$。记 $K = K_p$，并取 $\delta &gt; 0$ 使得对任意 $0 \le t &lt; \delta$ 有 $\frac{t}{1+t} &lt; \frac{1}{2}\eps$。则当 $\sup\{d(f(z), g(z)) : z \in K\} &lt; \delta$ 时，对 $1 \le n \le p$ 有 $\rho_n(f, g) \le \rho_p(f, g) &lt; \delta$，故
+\[
+  \rho(f, g)
+  = \sum_{n=1}^{p} \Bigl(\frac{1}{2}\Bigr)^n \frac{\rho_n(f, g)}{1 + \rho_n(f, g)}
+    + \sum_{n=p+1}^{\infty} \Bigl(\frac{1}{2}\Bigr)^n \frac{\rho_n(f, g)}{1 + \rho_n(f, g)}
+  &lt; \frac{\eps}{2} \sum_{n=1}^{p} \Bigl(\frac{1}{2}\Bigr)^n + \frac{\eps}{2}
+  &lt; \frac{\eps}{2} + \frac{\eps}{2} = \eps.
+\]
+前一条即证。</p>
+<p>对后一条，同样地取 $p$ 使 $K \subset K_p$，则
+\[
+  \rho_p(f, g) \ge \sup\{d(f(z), g(z)) : z \in K\}.
+\]
+取 $\eps &gt; 0$ 充分小（特别地 $2^p \eps &lt; 1$），满足对任意 $0 \le s &lt; 2^p \eps$ 有 $\frac{s}{1-s} &lt; \delta$（从而 $\frac{t}{1+t} &lt; 2^p \eps \implies t &lt; \delta$）。则由 $\rho(f, g) &lt; \eps$ 可得
+\[
+  \Bigl(\frac{1}{2}\Bigr)^p \frac{\rho_p(f, g)}{1 + \rho_p(f, g)} \le \rho(f, g) &lt; \eps
+  \implies \frac{\rho_p(f, g)}{1 + \rho_p(f, g)} &lt; 2^p \eps
+  \implies \rho_p(f, g) &lt; \delta.
+\]
+后一条即证。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.6</div>
+<ol>
+<li><strong>(a)</strong> 
+一个集合 $O \subset (C(G, \Omega), \rho)$ 为开集 iff 对 $\forall f \in O$，有一个紧集 $K \subset G$ 与 $\delta &gt; 0$ 使得
+  \[
+    O \supset \{g \in C(G, \Omega) : d(f(z), g(z)) &lt; \delta,\; z \in K\}.
+  \]
+</li>
+<li><strong>(b)</strong> 
+一个序列 $\{f_n\} \subset C(G, \Omega)$ 收敛到 $f$ iff $\{f_n\}$ 在 $G$ 中所有紧子集上一致收敛到 $f$。（似乎是叫内闭一致收敛还是什么。）
+</li>
+</ol>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">推论 6.7</div>
+<p>在 $\rho$ 度量下，开集不依赖于 $\{K_n\}$ 的选取。</p>
+</div>
+<p>注意力敏锐的读者一定发觉我们并未利用完备性的条件。实际上，$\Omega$ 的完备性与 $C(G, \Omega)$ 紧密相关。一般地说，取 $\Omega$ 中不收敛的 Cauchy 列 $\{w_n\}$ 与 $C(G, \Omega)$ 中的常函数 $f_n(z) = w_n$，则 $\{f_n\}$ 即为一个不收敛的 Cauchy 列；反之亦然。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.8</div>
+<p>$(C(G, \Omega), \rho)$ 是完备的度量空间。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $\{f_n\}$ 是 $C(G, \Omega)$ 中的一个 Cauchy 列。则对每个紧集 $K \subset G$，$f_n$ 在 $K$ 上的限制也是一致 Cauchy 列；特别地，对每个 $z \in G$，$\{f_n(z)\}$ 是 $\Omega$ 中的一个 Cauchy 列。由 $\Omega$ 的完备性，我们得到逐点极限函数
+\[
+  f(z) = \lim_{n\to\infty} f_n(z) : G \to \Omega.
+\]
+给定 $\delta &gt; 0$ 与紧集 $K \subset G$，存在 $N$ 使得对 $\forall n, m &gt; N$ 有
+\[
+  \sup\{d(f_n(z), f_m(z)) : z \in K\} &lt; \delta.
+\]
+对固定的 $z \in K$，令 $m \to \infty$ 得 $d(f(z), f_n(z)) \le \delta &lt; 2\delta$ 对 $\forall n &gt; N$ 成立。于是
+\[
+  \sup\{d(f(z), f_n(z)) : z \in K\} \to 0 \quad (n \to \infty),
+\]
+即 $\{f_n\}$ 在 $K$ 上一致收敛到 $f$。由此可知 $f$ 在 $G$ 上每点连续（即 $f \in C(G, \Omega)$），且 $\rho(f_n, f) \to 0$。</p>
+<span class="qed">□</span></div>
+<p>其实我个人在写前一段时有点头昏，虽然简单地理解成开集等价自然可以轻松解决，但因为写过程要不停 $\eps, \delta$，搞得整个 $\Omega$ 变来变去，原本简单的结论也复杂了。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.9</div>
+<p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 称为<strong>正规的</strong>（<em>normal</em>），若 $\mathscr{F}$ 中的任一序列都有一个子序列收敛到 $C(G, \Omega)$ 中的一个函数 $f$。</p>
+</div>
+<p>这乍一看就是列紧集的定义，但这里不要求极限 $f \in \mathscr{F}$。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.10</div>
+<p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 正规 iff 其闭包 $\ol{\mathscr{F}}$ 紧。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.11</div>
+<p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 正规 iff 对 $\forall$ 紧集 $K \subset G$ 与 $\delta &gt; 0$，存在 $f_1, \dots, f_n \in \mathscr{F}$，使得对 $\forall f \in \mathscr{F}$，存在某个 $k$（$1 \le k \le n$）满足
+\[
+  \sup\{d(f(z), f_k(z)) : z \in K\} &lt; \delta.
+\]</p>
+</div>
+<p>本来棒到这里就可以结束，但书里似乎认为很有必要介绍一大堆 Arzelà–Ascoli 定理。</p>
+<p>考虑 $(X_n, d_n)$ 为度量空间（$\forall n \ge 1$），$X = \prod_{n=1}^{\infty} X_n$ 为其笛卡尔积。对 $\xi = \{x_n\}, \eta = \{y_n\} \in X$ 定义度量
+\[
+  d(\xi, \eta) = \sum_{n=1}^{\infty} \Bigl(\frac{1}{2}\Bigr)^n \frac{d_n(x_n, y_n)}{1 + d_n(x_n, y_n)}.
+\]</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.12</div>
+<p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 在 $z_0 \in G$ 处<strong>等度连续</strong>（<em>equicontinuous</em>），iff 对 $\forall \eps &gt; 0$，存在 $\delta &gt; 0$ 使得
+\[
+  |z - z_0| &lt; \delta \implies d(f(z), f(z_0)) &lt; \eps
+\]
+对 $\forall f \in \mathscr{F}$ 成立。对集合 $E \subset G$ 上的等度连续定义也类似。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.13</div>
+<p>假设 $\mathscr{F} \subset C(G, \Omega)$ 在 $G$ 中每个点处等度连续，则 $\mathscr{F}$ 在 $G$ 中每个紧集上等度连续。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.14<span class="env-title">（Arzelà–Ascoli 定理）</span></div>
+<p>一个集合 $\mathscr{F} \subset C(G, \Omega)$ 正规 iff 下列两个条件满足：</p>
+<ol>
+<li><strong>(a)</strong> 
+对每个 $z \in G$，$\{f(z) : f \in \mathscr{F}\}$ 在 $\Omega$ 中有紧的闭包；
+</li>
+<li><strong>(b)</strong> 
+$\mathscr{F}$ 在 $G$ 中每个点上等度连续。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>($\Rightarrow$) 因求值映射 $C(G, \Omega) \to \Omega : f \mapsto f(z)$ 连续，而 $\ol{\mathscr{F}}$ 紧，故 $\{f(z) : f \in \mathscr{F}\}$ 闭包紧，(a) 得证。</p>
+<p>对 (b)，考虑固定的 $z_0 \in G$ 与 $\eps &gt; 0$。取 $R &gt; 0$ 使得 $K = \ol{B}(z_0, R) \subset G$。由全有界性刻画，存在 $f_1, \dots, f_n \in \mathscr{F}$，使得对 $\forall f \in \mathscr{F}$ 存在某个 $k$（$1 \le k \le n$）满足
+\[
+  \sup\{d(f(z), f_k(z)) : z \in K\} &lt; \frac{\eps}{3}.
+\]
+又因这有限个函数 $f_1, \dots, f_n$ 在 $z_0$ 处均连续，存在 $0 &lt; \delta \le R$ 使得对 $\forall |z - z_0| &lt; \delta$ 及所有 $k = 1, \dots, n$ 均有 $d(f_k(z), f_k(z_0)) &lt; \frac{\eps}{3}$。从而对任意 $f \in \mathscr{F}$ 与 $|z - z_0| &lt; \delta$，取对应的 $k$ 得
+\[
+  d(f(z), f(z_0))
+  \le d(f(z), f_k(z)) + d(f_k(z), f_k(z_0)) + d(f_k(z_0), f(z_0))
+  &lt; \frac{\eps}{3} + \frac{\eps}{3} + \frac{\eps}{3} = \eps.
+\]
+即 $\mathscr{F}$ 在 $z_0$ 处等度连续。</p>
+<p>($\Leftarrow$) 下设 (a) 与 (b) 成立。考虑 $G$ 中的可数稠密子集 $\{z_n\} \subseteq G$（即对 $\forall z \in G, \delta &gt; 0$，$\exists z_n$ 满足 $|z - z_n| &lt; \delta$）。记
+\[
+  X_n = \ol{\{f(z_n) : f \in \mathscr{F}\}} \subset \Omega.
+\]
+由 (a) 知每个 $X_n$ 为紧度量空间，故乘积空间 $X = \prod_{n=1}^{\infty} X_n$ 为紧度量空间。（这个证明我没写是因为我太累了。）</p>
+<p>对任意 $f \in \mathscr{F}$，定义其在 $X$ 中的像为 $\widetilde{f} = \{f(z_1), f(z_2), \dots\}$。给定 $\mathscr{F}$ 中的任意序列 $\{f_k\}$，因 $X$ 紧，序列 $\{\widetilde{f}_k\}$ 在 $X$ 中有一个收敛子列（不妨仍记为 $\{\widetilde{f}_k\}$），设其极限为 $\xi = \{w_1, w_2, \dots\} \in X$，即
+\[
+  \lim_{k\to\infty} f_k(z_n) = w_n \quad (\forall n \ge 1).
+\]</p>
+<p>我们的目标是证明 $\{f_k\}$ 在 $C(G, \Omega)$ 中收敛到某个连续函数 $f$（从而自动有 $f(z_n) = w_n$）。由于 $C(G, \Omega)$ 完备，只需证明 $\{f_k\}$ 是 $C(G, \Omega)$ 中的 Cauchy 列；即对任意给定的紧集 $K \subset G$ 与 $\eps &gt; 0$，只需找到整数 $J$ 使得对所有 $j, k \ge J$ 有
+$$\sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.$$</p>
+<p>因为 $K$ 紧，$R = d(K, \partial G) &gt; 0$（若 $G = \C$ 则 $\partial G = \emptyset$，任取 $R = 1$ 即可）。令
+\[
+  K_1 = \Bigl\{z \in \C : d(z, K) \le \frac{1}{2} R\Bigr\},
+\]
+则 $K_1$ 是紧集且 $K \subset \operatorname{int} K_1 \subset K_1 \subset G$。因为 $\mathscr{F}$ 在 $G$ 的每一点处等度连续，由前面的命题知 $\mathscr{F}$ 在紧集 $K_1$ 上一致等度连续。于是可以选取 $\delta$ 满足 $0 &lt; \delta &lt; \frac{1}{2} R$，使得对所有 $f \in \mathscr{F}$，只要 $z, z' \in K_1$ 且 $|z - z'| &lt; \delta$，就有
+\[
+  d(f(z), f(z')) &lt; \frac{\eps}{3}.
+\]</p>
+<p>现令 $D = \{z_n : z_n \in K_1\}$。若 $z \in K$，由 $\{z_n\}$ 在 $G$ 中稠密，存在某个 $z_n$ 满足 $|z - z_n| &lt; \delta$；又因 $\delta &lt; \frac{1}{2} R$，有 $d(z_n, K) &lt; \frac{1}{2} R$，故 $z_n \in K_1$，即 $z_n \in D$。因此 $\{B(w; \delta) : w \in D\}$ 是 $K$ 的一个开覆盖。由 $K$ 的紧性，可以选出有限个点 $w_1, \dots, w_n \in D$ 使得
+\[
+  K \subset \bigcup_{i=1}^{n} B(w_i; \delta).
+\]</p>
+<p>因为对每个 $1 \le i \le n$，极限 $\lim_{k\to\infty} f_k(w_i)$ 都存在（从而 $\{f_k(w_i)\}$ 是 Cauchy 列），故存在整数 $J$，使得对所有 $j, k \ge J$ 与所有 $i = 1, \dots, n$ 均有
+\[
+  d(f_k(w_i), f_j(w_i)) &lt; \frac{\eps}{3}.
+\]</p>
+<p>最后，任取 $z \in K$，由覆盖关系可选出某个 $w_i$ 使得 $|w_i - z| &lt; \delta$。注意到 $z, w_i \in K_1$，于是当 $j, k \ge J$ 时，由上述两个估计与三角不等式可得
+\[
+  d(f_k(z), f_j(z))
+  \le d(f_k(z), f_k(w_i)) + d(f_k(w_i), f_j(w_i)) + d(f_j(w_i), f_j(z))
+  &lt; \frac{\eps}{3} + \frac{\eps}{3} + \frac{\eps}{3} = \eps.
+\]
+由于 $K$ 紧且函数 $z \mapsto d(f_k(z), f_j(z))$ 连续，上确界在 $K$ 上某点取得，故对所有 $j, k \ge J$ 有
+\[
+  \sup\{d(f_k(z), f_j(z)) : z \in K\} &lt; \eps.
+\]
+这就说明 $\{f_k\}$ 是 $C(G, \Omega)$ 中的 Cauchy 列，从而收敛到 $C(G, \Omega)$ 中的某个函数。Arzelà–Ascoli 定理证毕。</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-6-2"><span class="sec-num">6.2</span>解析函数与亚纯函数的空间</h3>
+<p>用 $H(G)$ 表示 $G$ 上的解析函数全体，则显然 $H(G) \subseteq C(G, \C)$。</p>
+<p>这里有个符号问题：$H$ 表示 <em>holomorphic</em>，也就是全纯。$A(G)$ 往往表示 $f : \ol{G} \to \C$，其中 $f$ 在 $G$ 上解析。</p>
+<p>我们知道 $(C(G, \C), \rho)$ 完备，我们希望 $H(G)$ 也在 $C(G, \C)$ 中闭。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.15</div>
+<p>若 $\{f_n\}$ 为 $H(G)$ 中一个序列，且 $f \in C(G, \C)$ 使得 $f_n \to f$（在 $C(G, \C)$ 中），则 $f$ 解析，且 $f_n^{(k)} \to f^{(k)}$ 对 $\forall k \ge 1$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>我们应用 Morera 定理。考虑 $T$ 为一个三角形，在一个圆盘 $D \subseteq G$ 中，则 $\{f_n\}$ 在 $T$ 上一致收敛，故
+\[
+  0 = \lim_{n\to\infty} \int_T f_n = \int_T f.
+\]
+于是 $f$ 在每个圆盘 $D \subseteq G$ 上解析，从而 $f$ 在 $G$ 上解析。</p>
+<p>为证明 $f_n^{(k)} \to f^{(k)}$，取 $D = \ol{B}(a, r) \subset G$ 与 $R &gt; r$ 使得 $\ol{B}(a, R) \subset G$。取圆周 $\gamma : |w - a| = R$，考虑
+\[
+  f_n^{(k)}(z) - f^{(k)}(z) = \frac{k!}{2\pi i} \int_\gamma \frac{f_n(w) - f(w)}{(w - z)^{k+1}}\,\mathrm{d}w.
+\]
+对 $|z - a| \le r$，有
+\[
+  \bigl|f_n^{(k)}(z) - f^{(k)}(z)\bigr| \le \frac{k!\, M_n R}{(R - r)^{k+1}},
+\]
+其中 $M_n = \sup\{|f_n(w) - f(w)| : w \in \gamma\}$，且 $\lim_{n\to\infty} M_n = 0$。故 $f_n^{(k)} \to f^{(k)}$ 在 $\ol{B}(a, r)$ 上一致收敛。进而对任意紧集 $K \subset G$，$f_n^{(k)}$ 在 $K$ 上一致收敛到 $f^{(k)}$。</p>
+<span class="qed">□</span></div>
+<p>由 $C(G, \C)$ 的完备性：</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 6.16</div>
+<p>$H(G)$ 是完备度量空间。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">推论 6.17</div>
+<p>若 $f_n : G \to \C$ 解析，且 $\sum_{n=1}^{\infty} f_n(z)$ 在每个紧集上一致收敛到 $f(z)$，则 $f$ 解析，且
+\[
+  f^{(k)}(z) = \sum_{n=1}^{\infty} f_n^{(k)}(z).
+\]</p>
+</div>
+<p>如果读者依然记得数学分析的内容的话（当然我是不太记得了，虽然过几天就要考试了），一致收敛性在实函数中并不保持解析甚至可微性。这是因为在复分析中，利用 Cauchy 积分公式我们限制了导数的范围，在实函数中我们则允许无穷大导数的出现。</p>
+<p>那么通过已知的，我们对函数的零点也有相似的结论：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.18<span class="env-title">（Hurwitz）</span></div>
+<p>令 $G$ 为一个区域，$\{f_n\} \subseteq H(G)$ 收敛到 $f \in H(G)$。若 $f \not\equiv 0$，$\ol{B}(a, R) \subset G$ 且 $f(z) \neq 0$ 对 $|z - a| = R$ 成立，则有一个 $N$ 使得对所有 $n \ge N$，$f$ 与 $f_n$ 在 $B(a, R)$ 内有相同数量的零点。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>当然我会想到用 Rouché 定理。考虑 $\delta = \inf\{|f(z)| : |z - a| = R\} &gt; 0$。则 $\exists N$ 使得 $\forall n \ge N$，在 $|z - a| = R$ 上有 $|f_n(z)| \neq 0$ 且
+\[
+  |f(z) - f_n(z)| &lt; \frac{1}{2}\delta &lt; |f(z)| \le |f(z)| + |f_n(z)|.
+\]
+则由 Rouché 定理，$f$ 与 $f_n$ 在 $B(a, R)$ 内有同样多的零点。</p>
+<span class="qed">□</span></div>
+<p>直到这里我才意识到 Rouché 定理是个多么强大的定理。</p>
+<p>下面我们考虑 $H(G)$ 中的正规族 $\mathscr{F}$。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.19</div>
+<p>一个集合 $\mathscr{F} \subset H(G)$ 是<strong>局部有界</strong>（<em>locally bounded</em>）的，若对 $\forall a \in G$ 有一个常数 $M$ 与 $r &gt; 0$ 使得
+\[
+  |f(z)| \le M
+\]
+对 $\forall f \in \mathscr{F}$ 与 $|z - a| &lt; r$ 成立。</p>
+</div>
+<p>如果考虑定义的描述，称 $\mathscr{F}$ 局部有界，即对 $\forall a \in G$ 有一个圆盘上 $\mathscr{F}$ 一致有界。则显然：</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 6.20</div>
+<p>一个集合 $\mathscr{F} \subseteq H(G)$ 局部有界 iff 对每个 $G$ 的紧子集 $K$ 有一个常数 $M$ 使得 $|f(z)| \le M$ 对 $\forall f \in \mathscr{F}$ 与 $z \in K$ 成立。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.21<span class="env-title">（Montel）</span></div>
+<p>一个函数族 $\mathscr{F} \subseteq H(G)$ 正规 iff $\mathscr{F}$ 局部有界。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>($\Rightarrow$) 考虑 $\mathscr{F}$ 正规却不局部有界，则有一个紧子集 $K \subset G$ 使得
+\[
+  \sup\{|f(z)| : f \in \mathscr{F},\; z \in K\} = \infty.
+\]
+则有序列 $\{f_n\} \subset \mathscr{F}$ 使得 $\sup\{|f_n(z)| : z \in K\} \ge n$。又因 $\mathscr{F}$ 正规，有 $f \in H(G)$ 与子列 $f_{n_k} \to f$；但 $f$ 在 $K$ 上连续，故有 $|f(z)| \le M$（$z \in K$）。于是
+\[
+  n_k \le \sup\{|f_{n_k}(z) - f(z)| : z \in K\} + M,
+\]
+右侧收敛到 $M$，矛盾！</p>
+<p>($\Leftarrow$) 下设 $\mathscr{F}$ 局部有界。考虑某一点 $a \in G$，我们希望证明 $\mathscr{F}$ 在 $a$ 处等度连续。则 $\exists r &gt; 0, M &gt; 0$ 使得 $\ol{B}(a, r) \subset G$ 且 $|f(z)| \le M$ 对 $\forall f \in \mathscr{F}$ 与 $z \in \ol{B}(a, r)$ 成立。考虑圆周 $\gamma(t) = a + r e^{it}$（$0 \le t \le 2\pi$），对 $\forall |z - a| &lt; \frac{1}{2} r$ 有
+$$\begin{aligned}
+|f(a) - f(z)|
+  &amp;= \frac{1}{2\pi} \left|\int_\gamma \frac{f(w)}{w - a}\,\mathrm{d}w - \int_\gamma \frac{f(w)}{w - z}\,\mathrm{d}w\right| \\
+  &amp;= \frac{1}{2\pi} \left|\int_\gamma \frac{(a - z) f(w)}{(w - a)(w - z)}\,\mathrm{d}w\right| \\
+  &amp;\le \frac{1}{2\pi} \cdot |a - z| \cdot 2\pi r \cdot \frac{2M}{r^2}
+   = \frac{2M}{r} |a - z|.
+\end{aligned}$$
+故取 $\delta &lt; \min\bigl\{\frac{1}{2} r, \frac{r}{2M}\eps\bigr\}$（如取 $\frac{r}{4M}\eps$ 亦可），则 $|a - z| &lt; \delta \Rightarrow |f(a) - f(z)| &lt; \eps$。即 $\mathscr{F}$ 在 $a$ 处等度连续，由 Arzelà–Ascoli 定理知 $\mathscr{F}$ 为正规族。</p>
+<span class="qed">□</span></div>
+<p>对亚纯函数族，我们记为 $M(G) \subseteq C(G, \C_\infty)$。当然我们并未定义 $\C_\infty$ 上的度量：</p>
+<ul>
+<li>
+对 $z_1, z_2 \in \C$，
+  \[
+    d(z_1, z_2) = \frac{2|z_1 - z_2|}{(1 + |z_1|^2)^{1/2}(1 + |z_2|^2)^{1/2}};
+  \]
+</li>
+<li>
+对 $z \in \C$，
+  \[
+    d(z, \infty) = \frac{2}{(1 + |z|^2)^{1/2}}.
+  \]
+</li>
+</ul>
+<p>则可以发现
+\[
+  d(z_1, z_2) = d\Bigl(\frac{1}{z_1}, \frac{1}{z_2}\Bigr), \qquad d(z, 0) = d\Bigl(\frac{1}{z}, \infty\Bigr).
+\]
+对这个度量，不难发现其有如下的性质：</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.22</div>
+<ol>
+<li><strong>(a)</strong> 
+若 $a \in \C, r &gt; 0$，则有一个 $\rho &gt; 0$ 使得 $B_\infty(a; \rho) \subset B(a; r)$；
+</li>
+<li><strong>(b)</strong> 
+对应地，对 $\rho &gt; 0$ 给定与 $a \in \C$，有一个 $r &gt; 0$ 使得 $B(a; r) \subset B_\infty(a; \rho)$；
+</li>
+<li><strong>(c)</strong> 
+若 $\rho &gt; 0$ 给定，有一个紧集 $K \subset \C$ 使得 $\C_\infty - K \subset B_\infty(\infty; \rho)$；
+</li>
+<li><strong>(d)</strong> 
+对应地，若一个紧集 $K \subset \C$ 给定，有一个数字 $\rho &gt; 0$ 使得 $B_\infty(\infty; \rho) \subset \C_\infty - K$。
+</li>
+</ol>
+</div>
+<p>当然，在普通的意义下，我们不将 $\infty$ 视为一个点，因为 $M(G)$ 也不是完备的。但是，其不完备性只体现在 $f \equiv \infty$ 上。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.23</div>
+<p>令 $\{f_n\}$ 为 $M(G)$ 中的一个序列，$f_n \to f \in C(G, \C_\infty)$，则（在每个连通分支上）要么 $f$ 亚纯，要么 $f \equiv \infty$。若每个 $f_n$ 解析，则要么 $f$ 解析，要么 $f \equiv \infty$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>先设存在一点 $a \in G$ 使得 $f(a) \neq \infty$，并令 $M = |f(a)| + 1$。由前面的命题 (a)，存在 $\rho &gt; 0$ 使得 $B_\infty(f(a); \rho) \subset B(f(a); M)$。因 $f_n \to f$，存在整数 $n_0$ 使得对所有 $n \ge n_0$ 有 $d(f_n(a), f(a)) &lt; \frac{1}{2}\rho$。又因为 $\{f, f_1, f_2, \dots\}$ 在 $C(G, \C_\infty)$ 中是紧集，由 Arzelà–Ascoli 定理知其等度连续。于是存在 $r &gt; 0$（使 $\ol{B}(a; r) \subset G$），使得 $|z - a| &lt; r$ 蕴含 $d(f_n(z), f_n(a)) &lt; \frac{1}{2}\rho$（从而对 $|z - a| \le r$ 与 $n \ge n_0$ 有 $d(f_n(z), f(a)) \le \rho$）。由 $\rho$ 的选取可知，对所有 $z \in \ol{B}(a; r)$ 与 $n \ge n_0$，
+\[
+  |f_n(z)| \le |f_n(z) - f(a)| + |f(a)| \le 2M,
+\]
+令 $n \to \infty$ 亦得 $|f(z)| \le 2M$。从而由球面度量的定义式，对所有 $z \in \ol{B}(a; r)$ 与 $n \ge n_0$ 有
+\[
+  \frac{2}{1 + 4M^2}\,|f_n(z) - f(z)| \le d(f_n(z), f(z)).
+\]
+因为 $d(f_n(z), f(z)) \to 0$ 在 $\ol{B}(a; r)$ 上一致成立，这就给出 $|f_n(z) - f(z)| \to 0$ 在 $\ol{B}(a; r)$ 上一致成立。由于序列尾部 $\{f_n\}_{n \ge n_0}$ 在 $B(a; r)$ 上有界，故 $f_n$ 在 $B(a; r)$ 内无极点，从而对 $n \ge n_0$ 均解析。由此（由定理 6.2.1）可知 $f$ 在 $B(a; r)$ 内解析。</p>
+<p>再设存在一点 $a \in G$ 使得 $f(a) = \infty$。对任意 $g \in C(G, \C_\infty)$，定义函数 $\frac{1}{g}$：当 $g(z) \notin \{0, \infty\}$ 时 $(\frac{1}{g})(z) = \frac{1}{g(z)}$；当 $g(z) = \infty$ 时 $(\frac{1}{g})(z) = 0$；当 $g(z) = 0$ 时 $(\frac{1}{g})(z) = \infty$。则 $\frac{1}{g} \in C(G, \C_\infty)$。又因 $d(z_1, z_2) = d(\frac{1}{z_1}, \frac{1}{z_2})$ 且 $d(z, 0) = d(\frac{1}{z}, \infty)$，由 $f_n \to f$ 在 $C(G, \C_\infty)$ 中可知 $\frac{1}{f_n} \to \frac{1}{f}$ 在 $C(G, \C_\infty)$ 中。此时每个 $\frac{1}{f_n}$ 都在 $G$ 上亚纯，且 $(\frac{1}{f})(a) = 0 \neq \infty$。于是应用前一段的结论，存在 $r &gt; 0$ 与整数 $n_0$，使得 $\frac{1}{f}$ 与 $\frac{1}{f_n}$（$n \ge n_0$）都在 $B(a; r)$ 上解析，且 $\frac{1}{f_n} \to \frac{1}{f}$ 在 $B(a; r)$ 上一致收敛。由唯一性定理（及 Hurwitz 定理），要么 $\frac{1}{f} \equiv 0$，要么 $\frac{1}{f}$ 在 $B(a; r)$ 内只有孤立零点。故若 $f \not\equiv \infty$，则 $\frac{1}{f} \not\equiv 0$ 且 $f$ 在 $B(a; r)$ 内亚纯。结合第一段可知，当 $f \not\equiv \infty$ 时 $f$ 在 $G$ 上亚纯。</p>
+<p>若每个 $f_n$ 都解析，则 $\frac{1}{f_n}$ 在 $B(a; r)$ 内无零点。由 Hurwitz 定理的推论，要么 $\frac{1}{f} \equiv 0$，要么 $\frac{1}{f}$ 在 $B(a; r)$ 内永不为零。但因 $f(a) = \infty$，$\frac{1}{f}$ 至少有一个零点 $a$，故 $\frac{1}{f} \equiv 0$，即 $f \equiv \infty$ 在 $B(a; r)$ 内成立。结合第一段可知，要么 $f \equiv \infty$，要么 $f$ 在 $G$ 上解析。（当 $G$ 不连通时，上述二分结论在每个连通分支上分别成立。）</p>
+<span class="qed">□</span></div>
+<p>因为在 $\C_\infty$ 中我们采取了不同的度量，则 $d(f(z), f(z'))$ 也不再等同于 $|f(z) - f(z')|$，则我们想要一个新的参数来判别正规性。</p>
+<p>回看 Montel 定理的证明，我们对 $\mathscr{F}$ 局部有界的应用在于某种 Lipschitz 性质。则对 $d(f(z), f(z'))$，我们也希望将其表为某种 $\mu(f)\cdot |z - z'|$。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.24</div>
+<p>若 $f$ 为 $G$ 上的亚纯函数，定义球面导数 $\mu(f) : G \to \R$ 为
+\[
+  \mu(f)(z) = \frac{2|f'(z)|}{1 + |f(z)|^2} \quad (\text{$z$ 不是极点}),
+\]
+\[
+  \mu(f)(a) = \lim_{z \to a} \frac{2|f'(z)|}{1 + |f(z)|^2} \quad (\text{$a$ 为极点}).
+\]</p>
+</div>
+<p>则可以得到对一阶极点 $a$，有
+\[
+  \mu(f)(a) = \frac{2}{|A|} \quad (\text{$A$ 为 Laurent 展开中 $(z - a)^{-1}$ 项系数});
+\]
+对更高阶的极点 $a$，有 $\mu(f)(a) = 0$。</p>
+<p>我们有：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.25<span class="env-title">（Marty）</span></div>
+<p>一个族 $\mathscr{F} \subset M(G)$ 在 $C(G, \C_\infty)$ 中正规 iff $\mu(\mathscr{F}) = \{\mu(f) : f \in \mathscr{F}\}$ 局部有界。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>($\Leftarrow$) 假设 $\mu(\mathscr{F})$ 局部有界，下面用 Arzelà–Ascoli 定理证明 $\mathscr{F}$ 正规。由于 $\C_\infty$ 紧，只需证明 $\mathscr{F}$ 在 $G$ 的每一点处等度连续。</p>
+<p>任取含于 $G$ 中的闭圆盘 $K$，设常数 $M &gt; 0$ 满足 $\mu(f)(z) \le M$ 对所有 $z \in K$ 与所有 $f \in \mathscr{F}$ 成立。任取 $z, z' \in K$。</p>
+<p>先设 $z, z'$ 都不是固定函数 $f \in \mathscr{F}$ 的极点，并任取 $\alpha &gt; 0$。在 $K$ 中选取点列 $w_0 = z, w_1, \dots, w_n = z'$ 满足以下四个条件：</p>
+<ol>
+<li>
+$w \in [w_{k-1}, w_k]$ 蕴含 $w$ 不是 $f$ 的极点；
+</li>
+<li>
+$\sum_{k=1}^{n} |w_k - w_{k-1}| \le 2|z - z'|$；
+</li>
+<li>
+$\left|\dfrac{1 + |f(w_{k-1})|^2}{\bigl[(1 + |f(w_k)|^2)(1 + |f(w_{k-1})|^2)\bigr]^{1/2}} - 1\right| &lt; \alpha$，$1 \le k \le n$；
+</li>
+<li>
+$\left|\dfrac{f(w_k) - f(w_{k-1})}{w_k - w_{k-1}} - f'(w_{k-1})\right| &lt; \alpha$，$1 \le k \le n$。
+</li>
+</ol>
+<p>（这样的点列存在：可在 $K$ 中选取满足 (1)、(2) 的折线 $P$，用使类似 (3)、(4) 成立的小圆盘覆盖 $P$，取有限子覆盖后在 $P$ 上取分点 $w_0, \dots, w_n$ 使每段 $[w_{k-1}, w_k]$ 落入某一个小圆盘内即可。）</p>
+<p>记 $\beta_k = \bigl[(1 + |f(w_{k-1})|^2)(1 + |f(w_k)|^2)\bigr]^{1/2}$（注意到 $\beta_k \ge 1$），则
+$$\begin{aligned}
+d(f(z), f(z'))
+  &amp;\le \sum_{k=1}^{n} d(f(w_{k-1}), f(w_k))
+   = \sum_{k=1}^{n} \frac{2}{\beta_k}\,|f(w_k) - f(w_{k-1})| \\
+  &amp;\le \sum_{k=1}^{n} \frac{2}{\beta_k}\left|\frac{f(w_k) - f(w_{k-1})}{w_k - w_{k-1}} - f'(w_{k-1})\right| |w_k - w_{k-1}|
+     + \sum_{k=1}^{n} \frac{2}{\beta_k}\,|f'(w_{k-1})|\,|w_k - w_{k-1}|.
+\end{aligned}$$
+利用 $2|f'(w_{k-1})| \le M\bigl(1 + |f(w_{k-1})|^2\bigr)$、$\beta_k \ge 1$ 以及条件 (2)–(4)，可得
+$$\begin{aligned}
+d(f(z), f(z'))
+  &amp;\le 2\alpha \sum_{k=1}^{n} \frac{1}{\beta_k}\,|w_k - w_{k-1}|
+     + M \sum_{k=1}^{n} \frac{1 + |f(w_{k-1})|^2}{\beta_k}\,|w_k - w_{k-1}| \\
+  &amp;\le (4\alpha + 2\alpha M)|z - z'| + M \sum_{k=1}^{n} |w_k - w_{k-1}| \\
+  &amp;\le (4\alpha + 2\alpha M + 2M)|z - z'|.
+\end{aligned}$$
+因为 $\alpha &gt; 0$ 任意，故当 $z, z'$ 都不是 $f$ 的极点时，有
+\[
+  d(f(z), f(z')) \le 2M|z - z'|.
+\]</p>
+<p>现设 $z'$ 是 $f$ 的极点而 $z$ 不是。对任意不是 $f$ 极点的 $w \in K$，由上式得
+\[
+  d(f(z), \infty) \le d(f(z), f(w)) + d(f(w), \infty) \le 2M|z - w| + d(f(w), \infty).
+\]
+由于极点是孤立的，可令 $w$ 经由非极点趋于 $z'$，则 $f(w) \to f(z') = \infty$ 且 $|z - w| \to |z - z'|$，从而 $d(f(z), \infty) \le 2M|z - z'|$。若 $z, z'$ 都是极点，则 $d(\infty, \infty) = 0 \le 2M|z - z'|$ 显然成立。故 $d(f(z), f(z')) \le 2M|z - z'|$ 对所有 $z, z' \in K$ 与所有 $f \in \mathscr{F}$ 均成立。</p>
+<p>因此，对任意 $a \in G$，取闭圆盘 $K = \ol{B}(a; r) \subset G$ 与 $\eps &gt; 0$，只要选取 $\delta &lt; \min\{r, \eps/(2M)\}$，则 $|z - a| &lt; \delta$ 蕴含 $d(f(z), f(a)) &lt; \eps$，且 $\delta$ 与 $f \in \mathscr{F}$ 无关。这说明 $\mathscr{F}$ 在 $G$ 的每一点处等度连续，从而在 $C(G, \C_\infty)$ 中正规。</p>
+<p>($\Rightarrow$) 下证必要性。假设 $\mathscr{F}$ 在 $C(G, \C_\infty)$ 中正规，我们要证明 $\mu(\mathscr{F})$ 局部有界，即对任意 $a \in G$ 存在闭圆盘 $K = \ol{B}(a; r) \subset G$ 使得 $\sup\{\mu(f)(z) : f \in \mathscr{F},\; z \in K\} &lt; \infty$。</p>
+<p>用反证法：假设存在 $a \in G$ 与闭圆盘 $K = \ol{B}(a; r) \subset G$ 上 $\mu(\mathscr{F})$ 无界，则存在序列 $\{f_n\} \subset \mathscr{F}$ 与 $\{z_n\} \subset K$ 使得
+\[
+  \mu(f_n)(z_n) \to \infty \quad (n \to \infty).
+\]
+特别地，不妨设每个 $f_n$ 都不是常值 $0$ 或 $\infty$（因为常函数的球面导数恒为 $0$）。由于 $\mathscr{F}$ 在 $C(G, \C_\infty)$ 中正规且 $K$ 紧，通过取子列（仍记为 $\{f_n\}$ 与 $\{z_n\}$），可设 $f_n \to f$ 于 $C(G, \C_\infty)$，且 $z_n \to z_0 \in K$。以下分两种情形导出矛盾。</p>
+<p><em>情形一：$f(z_0) \neq \infty$。</em>令 $M = |f(z_0)| + 1$。由命题 6.2.8 (a)，存在 $\rho &gt; 0$ 使得 $B_\infty(f(z_0); \rho) \subset B(f(z_0); M)$。由 $f$ 在 $z_0$ 处的连续性及 $f_n \to f$ 在紧集上的一致收敛性，存在 $\delta &gt; 0$（使 $\ol{B}(z_0; \delta) \subset G$）及整数 $n_0$，使得对所有 $z \in \ol{B}(z_0; \delta)$ 与所有 $n \ge n_0$，都有
+\[
+  d(f(z), f(z_0)) &lt; \frac{\rho}{2} \quad \text{且} \quad d(f_n(z), f(z)) &lt; \frac{\rho}{2},
+\]
+从而由三角不等式得 $d(f_n(z), f(z_0)) &lt; \rho$。因此对所有 $z \in \ol{B}(z_0; \delta)$ 与 $n \ge n_0$，有 $f_n(z) \in B(f(z_0); M) \subset \C$（故 $f_n$ 在 $B(z_0; \delta)$ 内无极点，从而解析），且
+\[
+  |f_n(z)| \le |f_n(z) - f(z_0)| + |f(z_0)| \le 2M,
+\]
+同理 $|f(z)| \le 2M$。于是对所有 $z \in \ol{B}(z_0; \delta)$ 与 $n \ge n_0$，由球面度量定义式有
+\[
+  \frac{2}{1 + 4M^2}\,|f_n(z) - f(z)| \le d(f_n(z), f(z)).
+\]
+故 $f_n \to f$ 在 $\ol{B}(z_0; \delta)$ 上按欧氏度量一致收敛。由定理 6.2.1 可知，$f$ 在 $B(z_0; \delta)$ 上解析，且 $f_n' \to f'$ 在 $\ol{B}(z_0; \delta/2)$ 上一致收敛。由于 $z_n \to z_0$，对充分大的 $n$ 有 $z_n \in \ol{B}(z_0; \delta/2)$，从而
+\[
+  \mu(f_n)(z_n) = \frac{2|f_n'(z_n)|}{1 + |f_n(z_n)|^2} \le 2|f_n'(z_n)| \longrightarrow 2|f'(z_0)| &lt; \infty,
+\]
+这与 $\mu(f_n)(z_n) \to \infty$ 矛盾。</p>
+<p><em>情形二：$f(z_0) = \infty$。</em>按定理 6.2.9 证明中的约定定义 $g_n = \frac{1}{f_n}$ 与 $g = \frac{1}{f}$。由球面度量满足 $d(z_1, z_2) = d(\frac{1}{z_1}, \frac{1}{z_2})$ 及 $d(z, 0) = d(\frac{1}{z}, \infty)$，可知 $g_n \in M(G)$、$g \in C(G, \C_\infty)$，且 $g_n \to g$ 于 $C(G, \C_\infty)$。进一步地，在任何非极点也非零点 $z$ 处，直接计算得
+\[
+  \mu(g_n)(z)
+  = \frac{2\bigl|-f_n'(z)/f_n(z)^2\bigr|}{1 + |1/f_n(z)|^2}
+  = \frac{2|f_n'(z)|}{|f_n(z)|^2 + 1}
+  = \mu(f_n)(z).
+\]
+由于 $f_n$ 的零点与极点都是孤立的，在零点与极点处取极限即知 $\mu(g_n)(z) = \mu(f_n)(z)$ 对所有 $z \in G$ 成立。而此时 $g(z_0) = 0 \neq \infty$，对 $\{g_n\}$、$g$ 与 $z_0$ 重复情形一的论证，可得 $\{\mu(g_n)(z_n)\}$ 有界（事实上趋于 $2|g'(z_0)|$），从而 $\{\mu(f_n)(z_n)\}$ 有界，矛盾！</p>
+<p>综上，$\mu(\mathscr{F})$ 在 $G$ 上局部有界。Marty 定理证毕。</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-6-3"><span class="sec-num">6.3</span>Riemann 映射定理</h3>
+<p>对于两个圆盘 $D_1, D_2$，并不难发现一个两者之间的同构。
+对两个区域，我们想要发掘其中的共性。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.26<span class="env-title">（共形等价）</span></div>
+<p>一个区域 $G_1$ 是与 $G_2$ <strong>共形等价</strong>的，如果有一个解析函数 $f : G_1 \to \C$ 使得 $f$ 是一一的且 $f(G_1) = G_2$。显然，这是个等价关系。</p>
+</div>
+<p>则由 Liouville 定理，$\C$ 与任何有界的区域不共形等价。
+同样通过一些简单的讨论可以发现单连通区域只与单连通区域共形等价。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.27<span class="env-title">（Riemann 映射定理）</span></div>
+<p>令 $G$ 为一个单连通区域，且 $G \neq \C$，并令 $a \in G$，则存在唯一的解析函数 $f : G \to \C$ 有如下性质：</p>
+<ol>
+<li><strong>(a)</strong> 
+$f(a) = 0$ 且 $f'(a) &gt; 0$；
+</li>
+<li><strong>(b)</strong> 
+$f$ 是一一的；
+</li>
+<li><strong>(c)</strong> 
+$f(G) = D = \{z : |z| &lt; 1\}$。
+</li>
+</ol>
+</div>
+<p>令人惊讶的是，我们只需用到 $G$ 的一个更特殊的性质：在 $G$ 上恒不为零的解析函数 $f$ 一定有解析平方根。于是我们只需要证明如下引理：</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 6.28</div>
+<p>令 $G$ 为一个区域，$G \neq \C$，使得每个在 $G$ 上不消失的解析函数 $f$ 有一个解析的平方根。若 $a \in G$，则有一个解析函数 $f$ 在 $G$ 上满足：</p>
+<ol>
+<li><strong>(a)</strong> 
+$f(a) = 0$ 且 $f'(a) &gt; 0$；
+</li>
+<li><strong>(b)</strong> 
+$f$ 是一一的；
+</li>
+<li><strong>(c)</strong> 
+$f(G) = D = \{z : |z| &lt; 1\}$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>定义
+  \[
+    \mathscr{F} = \{f \in H(G) : f \text{ 一一，} f(a) = 0,\; f'(a) &gt; 0,\; f(G) \subset D\}.
+  \]
+  则 $\mathscr{F}$ 局部有界（一致被 $1$ 界定），由 Montel 定理，$\mathscr{F}$ 正规。</p>
+<p>我们先假装以下两个事实成立：</p>
+<ol>
+<li><strong>(i)</strong> 
+$\mathscr{F} \neq \emptyset$；
+</li>
+<li><strong>(ii)</strong> 
+$\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$（即极限函数要么属于 $\mathscr{F}$，要么恒为 $0$）。
+</li>
+</ol>
+<p>考虑函数 $f \mapsto f'(a)$，为 $H(G)$ 到 $\C$ 的函数。由定理 6.2.1，自然这是个连续函数。又因为 $\ol{\mathscr{F}}$ 紧，则存在 $f \in \ol{\mathscr{F}}$ 使得 $f'(a) \ge g'(a)$ 对 $\forall g \in \mathscr{F}$ 成立。因为 $\mathscr{F} \neq \emptyset$ 且对任意 $g \in \mathscr{F}$ 有 $g'(a) &gt; 0$，故 $f'(a) &gt; 0$，从而 $f \not\equiv 0$；再由 (ii) 知 $f \in \mathscr{F}$。</p>
+<p>下证这样的 $f$ 即是我们想要的（即 $f(G) = D$）。用反证法：若 $f(G) \neq D$，则存在 $w \in D \setminus f(G)$（特别地 $|w| &lt; 1$，且由 $f(a) = 0$ 知 $w \neq 0$）。于是
+  \[
+    \frac{f(z) - w}{1 - \ol{w} f(z)}
+  \]
+  在 $G$ 上解析且不消失（且将 $G$ 映入 $D$）。由 $G$ 的假设，存在解析函数 $h : G \to \C$ 使得
+  \[
+    [h(z)]^2 = \frac{f(z) - w}{1 - \ol{w} f(z)},
+  \]
+  从而 $h(G) \subset D$（且 $h$ 仍一一）。再考虑
+  \[
+    g(z) = \frac{|h'(a)|}{h'(a)} \cdot \frac{h(z) - h(a)}{1 - \ol{h(a)} h(z)}.
+  \]
+  则 $g$ 是一一映射的复合（故一一），$g(a) = 0$，$g(G) \subset D$，且对 $[h(z)]^2 = \frac{f(z)-w}{1-\ol{w}f(z)}$ 在 $z = a$ 处求导得
+  \[
+    2 h(a) h'(a) = f'(a)(1 - |w|^2).
+  \]
+  由 $|h(a)|^2 = |w|$ 知 $|h(a)| = \sqrt{|w|}$，从而 $h'(a) \neq 0$，且
+  \[
+    g'(a) = \frac{|h'(a)|}{1 - |h(a)|^2}
+          = \frac{|h'(a)|}{1 - |w|}
+          = f'(a)\,\frac{1 + |w|}{2\sqrt{|w|}}
+          &gt; f'(a),
+  \]
+  （最后一步因 $0 &lt; |w| &lt; 1$ 且 $(1 - \sqrt{|w|})^2 &gt; 0$）。故 $g \in \mathscr{F}$ 且 $g'(a) &gt; f'(a)$，与 $f$ 的选取矛盾！因此 $f(G) = D$，这样的 $f$ 即为所求。</p>
+<p>下面补证 (i) 与 (ii)。</p>
+<p><strong>(i) 证明 $\mathscr{F} \neq \emptyset$：</strong>因 $G \neq \C$，任取 $b \in \C - G$。由假设存在 $G$ 上的解析函数 $g$ 使得 $[g(z)]^2 = z - b$。若 $z_1, z_2 \in G$ 满足 $g(z_1) = \pm g(z_2)$，平方得 $z_1 - b = z_2 - b$，从而 $z_1 = z_2$。特别地，$g$ 是一一的。由开映射定理，存在 $r &gt; 0$ 使得
+  \[
+    g(G) \supset B(g(a); r).
+  \]
+  我们声称 $g(G) \cap \{\zeta : |\zeta + g(a)| &lt; r\} = \emptyset$。若不然，则存在 $z \in G$ 使得 $g(z) \in B(-g(a); r)$，即
+  \[
+    |-g(z) - g(a)| = |g(z) + g(a)| &lt; r,
+  \]
+  故 $-g(z) \in B(g(a); r) \subset g(G)$。于是存在 $w \in G$ 使得 $g(w) = -g(z)$。由前一段结论知 $w = z$，从而 $g(z) = -g(z)$，即 $g(z) = 0$。于是 $z - b = [g(z)]^2 = 0$，蕴含 $b = z \in G$，矛盾！</p>
+<p>记圆盘 $U = \{\zeta : |\zeta + g(a)| &lt; r\} = B(-g(a); r)$。存在 Möbius 变换 $T$（例如 $T(\zeta) = \frac{r}{\zeta + g(a)}$）使得 $T(\C_\infty - \ol{U}) = D$。令 $g_1 = T \circ g$，则 $g_1 \in H(G)$、$g_1$ 一一且 $g_1(G) \subset D$。记 $\alpha = g_1(a) \in D$，再令 $g_2(z) = \varphi_\alpha \circ g_1(z) = \frac{g_1(z) - \alpha}{1 - \ol{\alpha} g_1(z)}$，则 $g_2$ 仍解析、一一、$g_2(G) \subset D$，且 $g_2(a) = 0$（从而 $g_2'(a) \neq 0$）。最后取 $|c| = 1$（即 $c = \frac{|g_2'(a)|}{g_2'(a)}$）并令 $g_3(z) = c\,g_2(z)$，则 $g_3$ 在 $z = a$ 处的导数为正，故 $g_3 \in \mathscr{F}$。这就证明了 (i)。</p>
+<p><strong>(ii) 证明 $\ol{\mathscr{F}} \subseteq \mathscr{F} \cup \{0\}$：</strong>设 $\{f_n\}$ 是 $\mathscr{F}$ 中的序列，且在 $H(G)$ 中收敛到 $f \in H(G)$。显然 $f(a) = \lim_{n\to\infty} f_n(a) = 0$，且因 $f_n'(a) \to f'(a)$ 有
+  \[
+    f'(a) \ge 0.
+  \]
+  任取 $z_1 \in G$，记 $\zeta = f(z_1)$ 与 $\zeta_n = f_n(z_1)$。再任取 $z_2 \in G$ 满足 $z_2 \neq z_1$，取以 $z_2$ 为中心、含于 $G$ 的闭圆盘 $K$ 使 $z_1 \notin K$。因每个 $f_n$ 都是一一的，$f_n(z) - \zeta_n$ 在 $K$ 上永不为零。而 $f_n(z) - \zeta_n \to f(z) - \zeta$ 在 $K$ 上一致收敛，由 Hurwitz 定理（的推论）知，要么 $f(z) - \zeta$ 在 $K$ 上永不为零，要么 $f(z) \equiv \zeta$ 于 $K$。
+  若 $f(z) \equiv \zeta$ 于 $K$，则由唯一性定理知 $f$ 在整个 $G$ 上恒为常数 $\zeta$；又因 $f(a) = 0$，故 $f(z) \equiv 0$。
+  否则，$f(z_2) \neq f(z_1)$ 对所有 $z_2 \neq z_1$ 成立，即 $f$ 是一一的。但一一的解析函数导数永不为零，故结合 $f'(a) \ge 0$ 得 $f'(a) &gt; 0$；又由 $|f(z)| \le 1$ 及最大模原理（因 $f$ 非常数）知 $f(G) \subset D$，故 $f \in \mathscr{F}$。这就证明了 (ii)，引理证毕。</p>
+<span class="qed">□</span></div>
+<p><strong>注（唯一性）</strong>&emsp; 至于定理 6.3.2 中的唯一性：若 $f_1, f_2$ 都满足 (a)–(c)，则 $f_1 \circ f_2^{-1}$ 是单位圆盘 $D$ 到自身的双全纯自同构，固定 $0$ 且在 $0$ 处导数为正；由定理 5.2.3（单位圆盘自同构刻画，亦即 Schwarz 引理的推论）即得 $f_1 \circ f_2^{-1} = \mathrm{id}_D$，故 $f_1 = f_2$。</p>
+<h2 class="math-ch" id="ch-7"><span class="ch-num">CHAPTER 7</span>调和函数</h2>
+<p>在第一章我们已经见过调和函数的定义——解析函数的实部与虚部都满足 Laplace 方程。这一章（对应 Conway 第十章）将系统研究调和函数的极值原理、圆盘上的 Poisson 积分公式、Harnack 定理、Perron 方法求解 Dirichlet 问题以及 Green 函数。</p>
+<h3 class="math-sec" id="sec-7-1"><span class="sec-num">7.1</span>调和函数的基本性质</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 7.1</div>
+<p>设 $G$ 是 $\C$ 中的开集，若实值函数 $u : G \to \R$ 有连续的二阶偏导数且满足 Laplace 方程
+  \[
+    \Delta u := \frac{\partial^2 u}{\partial x^2} + \frac{\partial^2 u}{\partial y^2} = 0,
+  \]
+  则称 $u$ 在 $G$ 上是<strong>调和</strong>（<em>harmonic</em>）的。若存在调和函数 $v : G \to \R$ 使 $f = u + iv$ 在 $G$ 上解析，则称 $v$ 为 $u$ 的<strong>调和共轭</strong>。</p>
+</div>
+<p>由第一章的结论（定理 1.3.7），单连通区域上的调和函数必存在调和共轭，且在连通区域上调和共轭在相差一个实常数的意义下唯一。特别地，任何调和函数在局部（任一含于 $G$ 的开圆盘 $B(a; R)$ 上）都是某个解析函数的实部。由此立得：</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 7.2</div>
+<p>若 $u : G \to \R$ 调和，则 $u \in C^\infty(G)$（即具有任意阶连续偏导数）。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.3<span class="env-title">（平均值定理）</span></div>
+<p>设 $u : G \to \R$ 调和，且闭圆盘 $\ol{B}(a; r) \subset G$，则
+  \[
+    u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取 $R &gt; r$ 使 $B(a; R) \subset G$。因圆盘 $B(a; R)$ 单连通，存在解析函数 $f : B(a; R) \to \C$ 使 $u = \Real f$。由 Cauchy 积分公式，
+  \[
+    f(a) = \frac{1}{2\pi i} \int_{|w-a|=r} \frac{f(w)}{w - a}\,\mathrm{d}w
+         = \frac{1}{2\pi} \int_0^{2\pi} f(a + r e^{i\theta})\,\mathrm{d}\theta.
+  \]
+  两边取实部即得结论。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">定义 7.4<span class="env-title">（平均值性质）</span></div>
+<p>称连续函数 $u : G \to \R$ 具有<strong>平均值性质</strong>（<em>Mean Value Property</em>，简称 MVP），若对每一点 $a \in G$ 与每个满足 $\ol{B}(a; r) \subset G$ 的 $r &gt; 0$，都有
+  \[
+    u(a) = \frac{1}{2\pi} \int_0^{2\pi} u(a + r e^{i\theta})\,\mathrm{d}\theta.
+  \]</p>
+</div>
+<p>下一节我们将证明具有平均值性质的连续函数必然是调和函数；在此之前，先注意到仅靠平均值性质本身就足以推出极值原理。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.5<span class="env-title">（极值原理，第一版）</span></div>
+<p>设 $G$ 是区域，连续函数 $u : G \to \R$ 具有平均值性质。若存在 $a \in G$ 使得 $u(a) \ge u(z)$ 对所有 $z \in G$ 成立，则 $u$ 在 $G$ 上为常值函数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>记 $M = u(a)$，令 $A = \{z \in G : u(z) = M\}$。由 $a \in A$ 知 $A \neq \emptyset$，且由 $u$ 连续知 $A$ 在 $G$ 中闭。现任取 $z_0 \in A$ 并取 $r &gt; 0$ 使 $\ol{B}(z_0; r) \subset G$。若存在 $z \in B(z_0; r)$ 使 $u(z) &lt; M$，记 $\rho = |z - z_0| &lt; r$，则由连续性，在圆周 $|w - z_0| = \rho$ 上存在包含 $z$ 的一段开弧，其上 $u &lt; M$，而圆周其余部分 $u \le M$，从而
+  \[
+    M = u(z_0) = \frac{1}{2\pi} \int_0^{2\pi} u(z_0 + \rho e^{i\theta})\,\mathrm{d}\theta &lt; M,
+  \]
+  矛盾。故 $B(z_0; r) \subset A$，即 $A$ 在 $G$ 中开。由 $G$ 连通得 $A = G$，即 $u \equiv M$。</p>
+<span class="qed">□</span></div>
+<p><strong>注（最小原理）</strong>&emsp; 对 $-u$ 应用定理 7.1.5，即得对应的<strong>极小值原理</strong>：若具有平均值性质的连续函数 $u$ 在区域 $G$ 内部某点取到最小值，则 $u$ 必为常数。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.6<span class="env-title">（极值原理，第二版）</span></div>
+<p>设 $G$ 是区域，$u, v : G \to \R$ 均连续且具有平均值性质，且对每个 $a \in \partial_\infty G$ 有
+  \[
+    \limsup_{z \to a} u(z) \le \liminf_{z \to a} v(z),
+  \]
+  其中不等式两端不同时为 $+\infty$ 或同时为 $-\infty$（特别地，当 $u, v$ 在 $G$ 上有界时自动满足）。则要么 $u(z) &lt; v(z)$ 对所有 $z \in G$ 成立，要么 $u \equiv v$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令 $w = u - v$，则 $w$ 连续且具有平均值性质，且对每个 $a \in \partial_\infty G$ 有 $\limsup_{z \to a} w(z) \le 0$。只需证明 $w \le 0$（一旦 $w \le 0$，由定理 7.1.5 即知要么 $w &lt; 0$ 要么 $w \equiv 0$）。
+  设 $M = \sup_{z \in G} w(z)$。若 $M &gt; 0$，取点列 $\{z_n\} \subset G$ 使 $w(z_n) \to M$。在紧空间 $\C_\infty$ 中取子列（仍记为 $\{z_n\}$）使 $z_n \to a \in G \cup \partial_\infty G$。若 $a \in \partial_\infty G$，则 $M = \lim w(z_n) \le \limsup_{z \to a} w(z) \le 0$，矛盾；故 $a \in G$ 且 $w(a) = M$。由定理 7.1.5 知 $w \equiv M &gt; 0$，但这与 $\limsup_{z \to b} w(z) \le 0$（$b \in \partial_\infty G$）矛盾。故 $M \le 0$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 7.7</div>
+<p>设 $G$ 是有界区域，$w : \ol{G} \to \R$ 连续，在 $G$ 上具有平均值性质，且在 $\partial G$ 上恒为 $0$，则 $w \equiv 0$。</p>
+</div>
+<h3 class="math-sec" id="sec-7-2"><span class="sec-num">7.2</span>圆盘上的调和函数</h3>
+<p>下面我们在单位圆盘 $D = B(0; 1)$ 上显式求解 Dirichlet 问题：给定边界 $\partial D$ 上的连续实函数 $f$，构造 $\ol{D}$ 上连续、$D$ 上调和且在 $\partial D$ 上等于 $f$ 的函数 $u$。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 7.8<span class="env-title">（Poisson 核）</span></div>
+<p>对 $0 \le r &lt; 1$ 与 $\theta \in \R$，定义<strong>Poisson 核</strong>为
+  \[
+    P_r(\theta) = \sum_{n=-\infty}^{\infty} r^{|n|} e^{i n \theta}.
+  \]</p>
+</div>
+<p>对 $z = r e^{i\theta} \in D$，直接计算几何级数：
+\[
+  \frac{1 + r e^{i\theta}}{1 - r e^{i\theta}}
+  = (1 + r e^{i\theta}) \sum_{n=0}^{\infty} r^n e^{i n \theta}
+  = 1 + 2 \sum_{n=1}^{\infty} r^n e^{i n \theta}.
+\]
+取实部并注意到 $2\Real(r^n e^{in\theta}) = r^n e^{in\theta} + r^n e^{-in\theta}$，立得 Poisson 核的几种常用形式：
+\[
+  P_r(\theta)
+  = \Real\left(\frac{1 + r e^{i\theta}}{1 - r e^{i\theta}}\right)
+  = \frac{1 - r^2}{1 - 2r\cos\theta + r^2}
+  = \frac{1 - |z|^2}{|1 - z|^2}.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 7.9<span class="env-title">（Poisson 核的性质）</span></div>
+<p>Poisson 核 $P_r(\theta)$ 满足：</p>
+<ol>
+<li><strong>(a)</strong> 
+$\dfrac{1}{2\pi} \displaystyle\int_{-\pi}^{\pi} P_r(\theta)\,\mathrm{d}\theta = 1$（$0 \le r &lt; 1$）；
+</li>
+<li><strong>(b)</strong> 
+$P_r(\theta) &gt; 0$ 对所有 $0 \le r &lt; 1$ 与 $\theta \in \R$ 成立；
+</li>
+<li><strong>(c)</strong> 
+$P_r(-\theta) = P_r(\theta)$，且对 $\theta \in (0, \pi]$ 是关于 $\theta$ 的严格递减函数；
+</li>
+<li><strong>(d)</strong> 
+对任意 $\delta &gt; 0$，$\lim_{r \to 1^-} P_r(\theta) = 0$ 在 $\delta \le |\theta| \le \pi$ 上一致成立。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(a) 固定 $0 \le r &lt; 1$，级数 $\sum_{n=-\infty}^{\infty} r^{|n|} e^{in\theta}$ 关于 $\theta$ 一致收敛，逐项积分仅留 $n = 0$ 项，故积分等于 $1$。
+  (b) 与 (c) 由 $P_r(\theta) = \frac{1 - r^2}{1 - 2r\cos\theta + r^2}$ 及分母 $= (1-r)^2 + 4r\sin^2(\theta/2) &gt; 0$ 立即看出。
+  (d) 当 $\delta \le |\theta| \le \pi$ 时，$P_r(\theta) \le P_r(\delta) = \frac{1 - r^2}{1 - 2r\cos\delta + r^2} \to 0$（$r \to 1^-$）。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.10<span class="env-title">（单位圆盘上的 Dirichlet 问题与 Poisson 积分公式）</span></div>
+<p>设 $f : \partial D \to \R$ 连续。定义 $u : \ol{D} \to \R$ 为
+  \[
+    u(r e^{i\theta}) =
+    \begin{cases}
+      \dfrac{1}{2\pi} \displaystyle\int_{-\pi}^{\pi} P_r(\theta - t)\,f(e^{it})\,\mathrm{d}t, &amp; 0 \le r &lt; 1, \\[10pt]
+      f(e^{i\theta}), &amp; r = 1.
+    \end{cases}
+  \]
+  则 $u$ 在 $\ol{D}$ 上连续、在 $D$ 上调和，且是满足边界条件 $u|_{\partial D} = f$ 的唯一此类函数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>唯一性：</strong>直接由推论 7.1.7 给出。</p>
+<p><strong>在 $D$ 上调和：</strong>注意到当 $z = r e^{i\theta} \in D$ 时，
+  \[
+    P_r(\theta - t) = \Real\left(\frac{1 + r e^{i(\theta - t)}}{1 - r e^{i(\theta - t)}}\right)
+                    = \Real\left(\frac{e^{it} + z}{e^{it} - z}\right).
+  \]
+  定义复函数
+  \[
+    g(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{e^{it} + z}{e^{it} - z}\,f(e^{it})\,\mathrm{d}t, \qquad z \in D.
+  \]
+  因 $f(e^{it})$ 实值，有 $u(z) = \Real g(z)$。将核在 $D$ 内展开为幂级数
+  \[
+    \frac{e^{it} + z}{e^{it} - z} = 1 + 2\sum_{n=1}^{\infty} e^{-int} z^n,
+  \]
+  在任意紧子集 $|z| \le \rho &lt; 1$ 上关于 $t$ 一致收敛，逐项积分得 $g(z)$ 在 $D$ 上可表为收敛幂级数，故 $g$ 在 $D$ 上解析，从而其实部 $u$ 在 $D$ 上调和。</p>
+<p><strong>在 $\partial D$ 处连续：</strong>固定 $\theta_0 \in [-\pi, \pi]$ 与 $\eps &gt; 0$。由 $f$ 在 $\partial D$ 上连续，存在 $\delta &gt; 0$ 使得当 $|t - \theta_0| &lt; \delta$（按模 $2\pi$ 理解）时有 $|f(e^{it}) - f(e^{i\theta_0})| &lt; \frac{\eps}{2}$。记 $M = \max_{\partial D} |f|$。利用命题 7.2.2 (a)、(b)，对 $z = r e^{i\theta} \in D$ 且 $|\theta - \theta_0| &lt; \frac{\delta}{2}$，将积分区间 $[-\pi, \pi]$（平移至 $[\theta_0 - \pi, \theta_0 + \pi]$）拆为 $|t - \theta_0| &lt; \delta$ 与 $\delta \le |t - \theta_0| \le \pi$ 两段：
+  $$\begin{aligned}
+|u(r e^{i\theta}) - f(e^{i\theta_0})|
+    &amp;\le \frac{1}{2\pi} \int_{|t - \theta_0| &lt; \delta} P_r(\theta - t)\,|f(e^{it}) - f(e^{i\theta_0})|\,\mathrm{d}t \\
+    &amp;\quad + \frac{1}{2\pi} \int_{\delta \le |t - \theta_0| \le \pi} P_r(\theta - t)\,|f(e^{it}) - f(e^{i\theta_0})|\,\mathrm{d}t.
+\end{aligned}$$
+  第一段积分严格小于 $\frac{\eps}{2} \cdot \frac{1}{2\pi} \int_{-\pi}^{\pi} P_r(\theta - t)\,\mathrm{d}t = \frac{\eps}{2}$。在第二段中，因 $|\theta - \theta_0| &lt; \frac{\delta}{2}$ 且 $|t - \theta_0| \ge \delta$，有 $|\theta - t| \ge \frac{\delta}{2}$，故由命题 7.2.2 (c) 知 $P_r(\theta - t) \le P_r(\delta/2)$，从而第二段不超过 $2M P_r(\delta/2)$。由命题 7.2.2 (d)，当 $r$ 充分接近 $1$ 时 $2M P_r(\delta/2) &lt; \frac{\eps}{2}$。综上，当 $z \in \ol{D}$ 充分接近 $e^{i\theta_0}$ 时 $|u(z) - f(e^{i\theta_0})| &lt; \eps$，即 $u$ 在 $\ol{D}$ 上连续。</p>
+<span class="qed">□</span></div>
+<p>通过平移与伸缩 $z \mapsto a + R z$，立得一般圆盘上的版本：</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 7.11<span class="env-title">（一般圆盘的 Poisson 积分与 Schwarz 公式）</span></div>
+<p>设 $u : \ol{B}(a; R) \to \R$ 连续且在 $B(a; R)$ 上调和，则对 $0 \le r &lt; R$，
+  \[
+    u(a + r e^{i\theta})
+    = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{R^2 - r^2}{R^2 - 2Rr\cos(\theta - t) + r^2}\,u(a + R e^{it})\,\mathrm{d}t.
+  \]
+  进一步地，若 $f$ 在 $B(a; R)$ 上解析且 $\Real f = u$，则存在实常数 $c = \Imag f(a)$ 使得
+  \[
+    f(z) = \frac{1}{2\pi} \int_{-\pi}^{\pi} \frac{R e^{it} + (z - a)}{R e^{it} - (z - a)}\,u(a + R e^{it})\,\mathrm{d}t + i c, \qquad z \in B(a; R).
+  \]</p>
+</div>
+<p>借助圆盘上的 Dirichlet 问题解，我们现在可以补上平均值定理的逆定理。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.12<span class="env-title">（平均值性质的逆定理）</span></div>
+<p>若连续函数 $u : G \to \R$ 具有平均值性质，则 $u$ 在 $G$ 上调和。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>调和性是局部性质。任取闭圆盘 $\ol{B}(a; R) \subset G$。由推论 7.2.4（由定理 7.2.3 平移伸缩而来），存在 $\ol{B}(a; R)$ 上的连续函数 $v$，在 $B(a; R)$ 上调和且在边界 $|z - a| = R$ 上与 $u$ 相等。于是 $w = u - v$ 在 $\ol{B}(a; R)$ 上连续、在 $B(a; R)$ 上具有平均值性质，且在边界上恒为 $0$。由推论 7.1.7 得 $w \equiv 0$，即 $u = v$ 在 $B(a; R)$ 上调和。</p>
+<span class="qed">□</span></div>
+<p>接下来推导非负调和函数最重要的定量估计与收敛定理。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.13<span class="env-title">（Harnack 不等式）</span></div>
+<p>若 $u : \ol{B}(a; R) \to \R$ 连续、在 $B(a; R)$ 上调和且 $u \ge 0$，则对任意 $0 \le r &lt; R$ 与所有 $\theta \in \R$，有
+  \[
+    \frac{R - r}{R + r}\,u(a) \le u(a + r e^{i\theta}) \le \frac{R + r}{R - r}\,u(a).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>对 $0 \le r &lt; R$ 与任意实数 $\phi$，因 $-1 \le \cos\phi \le 1$，有
+  \[
+    \frac{R - r}{R + r}
+    = \frac{R^2 - r^2}{(R + r)^2}
+    \le \frac{R^2 - r^2}{R^2 - 2Rr\cos\phi + r^2}
+    \le \frac{R^2 - r^2}{(R - r)^2}
+    = \frac{R + r}{R - r}.
+  \]
+  因 $u \ge 0$，将上式乘以 $\frac{1}{2\pi} u(a + R e^{it})$ 并对 $t \in [-\pi, \pi]$ 积分，利用推论 7.2.4 与平均值定理（定理 7.1.3）即得 Harnack 不等式。</p>
+<span class="qed">□</span></div>
+<p>记 $\mathrm{Har}(G)$ 为区域 $G$ 上全体调和函数组成的集合，视作 $C(G, \R)$（按紧集上一致收敛度量）的子空间。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.14<span class="env-title">（Harnack 定理）</span></div>
+<p>设 $G$ 是区域。</p>
+<ol>
+<li><strong>(a)</strong> 
+$\mathrm{Har}(G)$ 在 $C(G, \R)$ 中闭（因而是完备度量空间）。
+</li>
+<li><strong>(b)</strong> 
+设 $\{u_n\}$ 是 $G$ 上的单调递增调和函数列（即 $u_1 \le u_2 \le \cdots$），则以下二者必居其一：要么 $u_n(z) \to +\infty$ 在 $G$ 的每个紧子集上一致成立，要么 $\{u_n\}$ 在 $\mathrm{Har}(G)$ 中收敛到某个调和函数 $u$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>(a)</strong> 设 $\{u_n\} \subset \mathrm{Har}(G)$ 在 $G$ 的每个紧子集上一致收敛到 $u \in C(G, \R)$。对任一闭圆盘 $\ol{B}(a; r) \subset G$，在平均值等式 $u_n(a) = \frac{1}{2\pi}\int_0^{2\pi} u_n(a + re^{i\theta})\,\mathrm{d}\theta$ 两端令 $n \to \infty$（由圆周上一致收敛），得 $u$ 具有平均值性质。由定理 7.2.5 知 $u \in \mathrm{Har}(G)$。</p>
+<p><strong>(b)</strong> 对 $z \in G$，定义 $u(z) = \lim_{n\to\infty} u_n(z) \in (-\infty, +\infty]$。令
+  \[
+    A = \{z \in G : u(z) = +\infty\}, \qquad B = \{z \in G : u(z) &lt; +\infty\}.
+  \]
+  我们将证明 $A$ 与 $B$ 都是 $G$ 中的开集。任取 $a \in G$ 并取 $R &gt; 0$ 使 $\ol{B}(a; R) \subset G$。对每个 $n \ge 1$，$u_n - u_1$ 在 $B(a; R)$ 上调和且非负，由 Harnack 不等式（定理 7.2.6），对所有 $z \in \ol{B}(a; R/2)$（即 $|z - a| \le R/2$）有
+  \[
+    \frac{1}{3}\bigl(u_n(a) - u_1(a)\bigr)
+    \le u_n(z) - u_1(z)
+    \le 3\bigl(u_n(a) - u_1(a)\bigr).
+  \]
+  若 $a \in A$，则 $u_n(a) - u_1(a) \to +\infty$，由左侧不等式（以及 $u_1$ 在紧集 $\ol{B}(a; R/2)$ 上有下界）立知 $u_n(z) \to +\infty$ 在 $\ol{B}(a; R/2)$ 上一致成立，故 $B(a; R/2) \subset A$，即 $A$ 开。
+  若 $a \in B$，则 $\{u_n(a)\}$ 收敛；对任意 $m \ge n \ge 1$，对非负调和函数 $u_m - u_n$ 应用 Harnack 不等式得，对所有 $z \in \ol{B}(a; R/2)$ 有
+  \[
+    0 \le u_m(z) - u_n(z) \le 3\bigl(u_m(a) - u_n(a)\bigr).
+  \]
+  由此立知 $\{u_n\}$ 在 $\ol{B}(a; R/2)$ 上一致收敛到有限函数 $u$，故 $B(a; R/2) \subset B$，即 $B$ 开。</p>
+<p>因 $G$ 连通且 $G = A \cup B$ 为不交并，必有 $A = G$ 或 $B = G$。对任一紧集 $K \subset G$，用有限个上述闭圆盘 $\ol{B}(a_j; R_j/2)$ 覆盖 $K$：若 $A = G$，则 $u_n \to +\infty$ 在 $K$ 上一致成立；若 $B = G$，则 $\{u_n\}$ 在 $K$ 上一致收敛到 $u$，再由 (a) 知 $u \in \mathrm{Har}(G)$。</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-7-3"><span class="sec-num">7.3</span>次调和与超调和函数</h3>
+<p>为了在一般区域上求解 Dirichlet 问题，我们引入次调和函数，并建立 Perron 方法。本节中为简洁起见，仅讨论<strong>连续的</strong>次调和与超调和函数（Conway 亦采用此约定）。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 7.15</div>
+<p>设 $G$ 是开集，连续函数 $\varphi : G \to \R$ 称为<strong>次调和</strong>（<em>subharmonic</em>）的，若对每一点 $a \in G$ 与每个满足 $\ol{B}(a; r) \subset G$ 的 $r &gt; 0$，都有
+  \[
+    \varphi(a) \le \frac{1}{2\pi} \int_0^{2\pi} \varphi(a + r e^{i\theta})\,\mathrm{d}\theta.
+  \]
+  若上述不等号反向（等价地，$-\varphi$ 次调和），则称 $\varphi$ 为<strong>超调和</strong>（<em>superharmonic</em>）的。</p>
+</div>
+<p>显然，连续函数 $u$ 调和当且仅当它同时是次调和与超调和的；此外若 $f$ 解析，则 $|f|$ 与 $\log|f|$（在 $f \neq 0$ 处）都是次调和的。</p>
+<p>完全重复定理 7.1.5 与定理 7.1.6 的证明（只需把等号替换为相应的不等号），立得次调和与超调和函数的极值原理：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.16<span class="env-title">（极值原理，第三、四版）</span></div>
+<p>设 $G$ 是区域。</p>
+<ol>
+<li><strong>(a)</strong> 
+若 $\varphi : G \to \R$ 次调和且在某点 $a \in G$ 取到最大值，则 $\varphi$ 为常值函数。
+</li>
+<li><strong>(b)</strong> 
+若 $\varphi : G \to \R$ 次调和、$\psi : G \to \R$ 超调和，且对每个 $a \in \partial_\infty G$ 有 $\limsup_{z \to a} \varphi(z) \le \liminf_{z \to a} \psi(z)$（两端不同时为 $+\infty$ 或 $-\infty$），则要么 $\varphi(z) &lt; \psi(z)$ 对所有 $z \in G$ 成立，要么 $\varphi \equiv \psi$（此时二者均调和）。
+</li>
+</ol>
+</div>
+<p>次调和函数有一个非常直观的“用调和函数从上方压住”的刻画：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.17<span class="env-title">（次调和函数的比较刻画）</span></div>
+<p>连续函数 $\varphi : G \to \R$ 是次调和的，当且仅当对每个满足 $\ol{G}_1 \subset G$ 的有界子区域 $G_1$，以及每个在 $\ol{G}_1$ 上连续、在 $G_1$ 上调和的函数 $u_1$，只要 $\varphi \le u_1$ 在 $\partial G_1$ 上成立，就有 $\varphi \le u_1$ 在 $G_1$ 上成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>($\Rightarrow$) 由定理 7.3.2 (b) 对 $G_1$、$\varphi$ 与调和（从而超调和）函数 $u_1$ 应用立得。</p>
+<p>($\Leftarrow$) 任取闭圆盘 $\ol{B}(a; r) \subset G$。由推论 7.2.4，存在 $\ol{B}(a; r)$ 上连续、$B(a; r)$ 上调和的函数 $u_1$ 满足 $u_1 = \varphi$ 于 $\partial B(a; r)$。按假设有 $\varphi \le u_1$ 于 $B(a; r)$，特别地
+  \[
+    \varphi(a) \le u_1(a) = \frac{1}{2\pi} \int_0^{2\pi} u_1(a + r e^{i\theta})\,\mathrm{d}\theta
+               = \frac{1}{2\pi} \int_0^{2\pi} \varphi(a + r e^{i\theta})\,\mathrm{d}\theta,
+  \]
+  故 $\varphi$ 次调和。</p>
+<span class="qed">□</span></div>
+<p><strong>注</strong>&emsp; 上述充分性证明只用到了 $G_1$ 为开圆盘的情形，因此次调和性也是局部性质：只需对每一点 $a \in G$ 存在 $r_a &gt; 0$ 使平均值不等式对所有 $0 &lt; r &lt; r_a$ 成立即可。</p>
+<p>利用定理 7.3.3 立即得到构造新次调和函数的两个核心操作：</p>
+<div class="math-env is-thm"><div class="math-env-head">推论 7.18</div>
+<ol>
+<li><strong>(a)</strong> 
+若 $\varphi_1, \varphi_2$ 在 $G$ 上次调和，则 $\varphi(z) := \max\{\varphi_1(z), \varphi_2(z)\}$ 在 $G$ 上次调和。
+</li>
+<li><strong>(b)</strong> 
+（<strong>Poisson 修正</strong>）若 $\varphi$ 在 $G$ 上次调和，$\ol{B}(a; r) \subset G$，定义函数 $\varphi'$：在 $G \setminus B(a; r)$ 上 $\varphi' = \varphi$，在 $B(a; r)$ 上 $\varphi'$ 为以 $\varphi|_{\partial B(a; r)}$ 为边值的调和函数（由 Poisson 积分给出）。则 $\varphi'$ 在 $G$ 上次调和，且 $\varphi \le \varphi'$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(a) 显然连续，且若 $\varphi \le u_1$ 于 $\partial G_1$，则 $\varphi_1, \varphi_2 \le u_1$ 于 $\partial G_1$，从而 $\varphi_1, \varphi_2 \le u_1$ 于 $G_1$，即 $\varphi \le u_1$ 于 $G_1$。</p>
+<p>(b) $\varphi'$ 在 $G$ 上连续，且由定理 7.3.3 知 $\varphi \le \varphi'$ 于 $B(a; r)$，故在整个 $G$ 上 $\varphi \le \varphi'$。验证局部平均值不等式：对 $z \in B(a; r)$，$\varphi'$ 在其小邻域内调和；对 $z \in G \setminus \ol{B}(a; r)$，$\varphi' = \varphi$ 在其小邻域内次调和；对 $z \in \partial B(a; r)$，对充分小的 $\rho &gt; 0$ 有
+  \[
+    \varphi'(z) = \varphi(z)
+    \le \frac{1}{2\pi} \int_0^{2\pi} \varphi(z + \rho e^{i\theta})\,\mathrm{d}\theta
+    \le \frac{1}{2\pi} \int_0^{2\pi} \varphi'(z + \rho e^{i\theta})\,\mathrm{d}\theta.
+  \]
+  由定理 7.3.3 后的注可知 $\varphi'$ 在 $G$ 上次调和。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">定义 7.19<span class="env-title">（Perron 族）</span></div>
+<p>设 $G$ 是区域，$f : \partial_\infty G \to \R$ 是连续实函数。定义<strong>Perron 族</strong> $\mathscr{P}(f, G)$ 为所有满足下列条件的函数 $\varphi : G \to \R$ 的集合：</p>
+<ol>
+<li><strong>(a)</strong> 
+$\varphi$ 在 $G$ 上次调和；
+</li>
+<li><strong>(b)</strong> 
+对每个 $a \in \partial_\infty G$，$\limsup_{z \to a} \varphi(z) \le f(a)$。
+</li>
+</ol>
+</div>
+<p>由于 $\partial_\infty G$ 是 $\C_\infty$ 中的紧集，$f$ 在 $\partial_\infty G$ 上有界：记 $m = \min_{\partial_\infty G} f$，$M = \max_{\partial_\infty G} f$。常函数 $m \in \mathscr{P}(f, G)$，故 $\mathscr{P}(f, G) \neq \emptyset$；又由极值原理（定理 7.3.2 (b)），对任意 $\varphi \in \mathscr{P}(f, G)$ 有 $\varphi(z) \le M$（$\forall z \in G$）。因此逐点上确界
+\[
+  u(z) := \sup\{\varphi(z) : \varphi \in \mathscr{P}(f, G)\}, \qquad z \in G
+\]
+良定义且满足 $m \le u(z) \le M$，称为与 $(f, G)$ 伴随的<strong>Perron 函数</strong>。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.20<span class="env-title">（Perron 函数的调和性）</span></div>
+<p>对任意区域 $G$ 与连续函数 $f : \partial_\infty G \to \R$，Perron 函数 $u(z) = \sup\{\varphi(z) : \varphi \in \mathscr{P}(f, G)\}$ 在 $G$ 上调和。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>只需证 $u$ 在任意闭圆盘 $\ol{B}(a; r) \subset G$ 的内部 $B(a; r)$ 上调和。先证 $u(a)$ 可由一列在 $B(a; r)$ 上调和的 Perron 族函数逼近：
+  任取 $\varphi_n \in \mathscr{P}(f, G)$ 使 $\varphi_n(a) \to u(a)$。递推定义 $\psi_1 = \varphi_1'$，并令 $\psi_n = (\max\{\psi_{n-1}, \varphi_n\})'$，其中 $(\cdot)'$ 表示在 $B(a; r)$ 上作 Poisson 修正。由推论 7.3.4，每个 $\psi_n \in \mathscr{P}(f, G)$、在 $B(a; r)$ 上调和，且满足
+  \[
+    \varphi_n \le \psi_n \le \psi_{n+1} \le u.
+  \]
+  因为 $\{\psi_n\}$ 在 $B(a; r)$ 上单调递增且一致有上界 $M$，由 Harnack 定理（定理 7.2.7 (b)），$\{\psi_n\}$ 在 $B(a; r)$ 上内闭一致收敛到某个调和函数 $U \in \mathrm{Har}(B(a; r))$，满足 $U \le u$ 且 $U(a) = \lim \psi_n(a) = u(a)$。</p>
+<p>下面证明 $U \equiv u$ 于 $B(a; r)$。任取 $z_0 \in B(a; r)$，按同样方式构造递增序列 $\{\widetilde{\psi}_n\} \subset \mathscr{P}(f, G)$，使其在 $B(a; r)$ 上调和且 $\widetilde{\psi}_n(z_0) \to u(z_0)$。现令 $\chi_n = (\max\{\psi_n, \widetilde{\psi}_n\})'$，则 $\{\chi_n\} \subset \mathscr{P}(f, G)$ 在 $B(a; r)$ 上递增调和且 $\psi_n \le \chi_n \le u$、$\widetilde{\psi}_n \le \chi_n \le u$。再由 Harnack 定理，$\{\chi_n\}$ 收敛到某个 $V \in \mathrm{Har}(B(a; r))$，且满足
+  \[
+    U \le V \le u, \qquad U(a) = V(a) = u(a), \qquad V(z_0) = u(z_0).
+  \]
+  因 $U - V$ 在 $B(a; r)$ 上调和、非正且在 $a$ 处取到最大值 $0$，由极值原理（定理 7.1.5）得 $U \equiv V$ 于 $B(a; r)$。特别地，$U(z_0) = V(z_0) = u(z_0)$。由 $z_0 \in B(a; r)$ 的任意性得 $u = U$ 在 $B(a; r)$ 上调和。</p>
+<span class="qed">□</span></div>
+<p><strong>注（去心圆盘反例）</strong>&emsp; Perron 函数 $u$ 总是调和的，但它未必满足边界条件 $\lim_{z \to a} u(z) = f(a)$！例如取去心单位圆盘 $G = B(0; 1) \setminus \{0\}$，令 $f(0) = 1$、$f(z) = 0$（$|z| = 1$）。若存在 $G$ 上有界调和函数 $u$ 满足 $\lim_{z \to w} u(z) = 0$（$|w| = 1$）且 $\lim_{z \to 0} u(z) = 1$，则对任意 $\eps &gt; 0$，函数 $u(z) + \eps \log|z|$ 在 $G$ 上调和，在 $|z| = 1$ 处趋于 $0$，在 $z \to 0$ 时趋于 $-\infty$，由极值原理得 $u(z) \le -\eps \log|z|$；令 $\eps \to 0^+$ 得 $u(z) \le 0$，与 $\lim_{z \to 0} u(z) = 1$ 矛盾。因此 $G$ 上无解。</p>
+<h3 class="math-sec" id="sec-7-4"><span class="sec-num">7.4</span>Dirichlet 问题</h3>
+<p>上一节的反例表明，Dirichlet 问题能否对任意连续边值求解，取决于区域 $G$ 的边界几何性质。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 7.21<span class="env-title">（Dirichlet 区域）</span></div>
+<p>称区域 $G$ 为<strong>Dirichlet 区域</strong>，若对每个连续函数 $f : \partial_\infty G \to \R$，都存在唯一的连续函数 $u : \ol{G} \to \R$（闭包在 $\C_\infty$ 中取），使 $u$ 在 $G$ 上调和且 $u|_{\partial_\infty G} = f$。</p>
+</div>
+<p>为判定 Perron 函数何时在边界点 $a \in \partial_\infty G$ 处取到正确的边界值，引入局部的“障壁函数”。记 $G(a; r) = G \cap B_\infty(a; r)$（当 $a \in \C$ 时即 $G \cap B(a; r)$）。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 7.22<span class="env-title">（障壁 / Barrier）</span></div>
+<p>设 $G$ 是区域，$a \in \partial_\infty G$。称一族函数 $\{\psi_r : r &gt; 0\}$ 为 $G$ 在 $a$ 处的<strong>障壁</strong>（<em>barrier</em>），若对每个 $r &gt; 0$：</p>
+<ol>
+<li><strong>(a)</strong> 
+$\psi_r$ 在 $G(a; r)$ 上调和且 $\psi_r &gt; 0$；
+</li>
+<li><strong>(b)</strong> 
+$\lim_{z \to a} \psi_r(z) = 0$；
+</li>
+<li><strong>(c)</strong> 
+对每个 $w \in G \cap \partial B_\infty(a; r)$，有 $\lim_{z \to w} \psi_r(z) = 1$。
+</li>
+</ol>
+</div>
+<p>若 $\{\psi_r\}$ 是 $G$ 在 $a$ 处的障壁，则对每个 $r &gt; 0$，定义延拓函数 $\widetilde{\psi}_r : G \to \R$ 为
+\[
+  \widetilde{\psi}_r(z) =
+  \begin{cases}
+    \min\{\psi_r(z), 1\}, &amp; z \in G(a; r), \\
+    1, &amp; z \in G \setminus G(a; r).
+  \end{cases}
+\]
+容易验证 $\widetilde{\psi}_r$ 在 $G$ 上连续且<strong>超调和</strong>（在 $G(a; r)$ 内是两个超调和函数 $\psi_r$ 与 $1$ 的极小值；在 $G \cap \partial B_\infty(a; r)$ 上值为 $1$ 而周围 $\le 1$，局部平均值不等式自然成立），且满足 $0 &lt; \widetilde{\psi}_r \le 1$ 与 $\lim_{z \to a} \widetilde{\psi}_r(z) = 0$。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.23</div>
+<p>设 $G$ 是区域，$a \in \partial_\infty G$，且 $G$ 在 $a$ 处存在障壁 $\{\psi_r\}$。若 $f : \partial_\infty G \to \R$ 连续，$u$ 是与 $(f, G)$ 伴随的 Perron 函数，则
+  \[
+    \lim_{z \to a} u(z) = f(a).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>不妨减去常数 $f(a)$，假设 $f(a) = 0$。记 $M = \max_{\partial_\infty G} |f|$。任给 $\eps &gt; 0$，由 $f$ 在 $a$ 处连续，存在 $r &gt; 0$ 使得当 $w \in \partial_\infty G \cap B_\infty(a; r)$ 时 $|f(w)| &lt; \eps$。取对应的超调和函数 $\widetilde{\psi}_r$，记 $\widetilde{\psi} = \widetilde{\psi}_r$。</p>
+<p><strong>下界：</strong>考虑次调和函数 $\varphi_0(z) = -M\widetilde{\psi}(z) - \eps$。对 $w \in \partial_\infty G$：若 $w \in B_\infty(a; r)$，则 $\limsup_{z \to w} \varphi_0(z) \le -\eps &lt; f(w)$；若 $w \notin B_\infty(a; r)$，则对充分接近 $w$ 的 $z \in G$ 有 $\widetilde{\psi}(z) = 1$（或在 $\partial B_\infty(a; r)$ 处有 $\liminf \widetilde{\psi} = 1$，结合 $\widetilde{\psi} \le 1$ 得 $\limsup_{z \to w} (-M\widetilde{\psi}(z) - \eps) \le -M - \eps &lt; f(w)$）。故 $\varphi_0 \in \mathscr{P}(f, G)$，从而对所有 $z \in G$ 有
+  \[
+    -M\widetilde{\psi}(z) - \eps \le u(z).
+  \]</p>
+<p><strong>上界：</strong>对任意 $\varphi \in \mathscr{P}(f, G)$，比较次调和函数 $\varphi$ 与超调和函数 $M\widetilde{\psi} + \eps$ 在 $\partial_\infty G$ 上的边界行为：对 $w \in \partial_\infty G \cap B_\infty(a; r)$，有 $\limsup_{z \to w} \varphi(z) \le f(w) &lt; \eps \le \liminf_{z \to w}(M\widetilde{\psi}(z) + \eps)$；对 $w \in \partial_\infty G \setminus B_\infty(a; r)$，有 $\limsup_{z \to w} \varphi(z) \le f(w) \le M &lt; M + \eps = \liminf_{z \to w}(M\widetilde{\psi}(z) + \eps)$。由极值原理（定理 7.3.2 (b)）得 $\varphi(z) \le M\widetilde{\psi}(z) + \eps$。对 $\varphi \in \mathscr{P}(f, G)$ 取上确界得 $u(z) \le M\widetilde{\psi}(z) + \eps$。</p>
+<p>合并上下界得 $-M\widetilde{\psi}(z) - \eps \le u(z) \le M\widetilde{\psi}(z) + \eps$。因 $\lim_{z \to a} \widetilde{\psi}(z) = 0$ 且 $\eps &gt; 0$ 任意，故 $\lim_{z \to a} u(z) = 0 = f(a)$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 7.24</div>
+<p>区域 $G$ 是 Dirichlet 区域，当且仅当 $G$ 在 $\partial_\infty G$ 的每一点处都存在障壁。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>($\Leftarrow$) 由定理 7.3.6 与定理 7.4.3 立得。
+  ($\Rightarrow$) 若 $G$ 是 Dirichlet 区域，对 $a \in \partial_\infty G$ 与 $r &gt; 0$，取连续函数 $f : \partial_\infty G \to [0, 1]$ 使 $f(a) = 0$ 且在 $\partial_\infty G \setminus B_\infty(a; r)$ 上 $f \equiv 1$（当 $a \in \C$ 时可取 $f(z) = \min\{|z - a|/r, 1\}$）。记对应的 Dirichlet 解为 $u$，由极值原理知 $0 &lt; u &lt; 1$ 于 $G$；令 $\psi_r$ 为 $G(a; r)$ 上以 $u$（在 $G \cap \partial B_\infty(a; r)$ 上改成 $1$）为边值的解——更简单地，直接用 $u$ 自身经适当缩放（在 $\partial G(a; r) \cap G$ 上 $u$ 有正下界，或直接由 $G$ 为 Dirichlet 区域构造正调和函数 $\psi_r$）即得障壁（实际上，把 $u$ 限制在 $G(a; r)$ 上并取 $\widetilde{\psi}_r$ 即可在定理 7.4.3 证明中发挥同样作用；若要严格满足定义 7.4.2 (c)，只需在 $G(a; r)$ 上取 Perron 解对应边值 $0$（在 $\partial_\infty G \cap B_\infty(a; r)$ 上）与 $1$（在 $G \cap \partial B_\infty(a; r)$ 上）即可）。</p>
+<span class="qed">□</span></div>
+<p>为了得到易于检验的几何充分条件，我们需要下面这个拓扑引理。</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 7.25</div>
+<p>设 $G$ 是 $\C$ 中的区域，$S$ 是 $\C_\infty \setminus G$ 的闭连通子集，满足 $\infty \in S$ 且 $S \cap \partial_\infty G = \{a\}$（或者更一般地，只要 $S$ 是 $\C_\infty \setminus G$ 的一个含 $\infty$ 的闭连通子集）。若 $G_0$ 是 $\C_\infty \setminus S$ 中包含 $G$ 的连通分支，则 $G_0$ 是 $\C$ 中的单连通区域。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>因 $\infty \in S$，故 $G_0 \subset \C$ 是平面上的区域。设 $G_0, G_1, \dots$ 为 $\C_\infty \setminus S$ 的全部连通分支。对每个 $n \ge 1$，有 $\partial_\infty G_n \subset S$，故 $G_n \cup S = \ol{G}_n \cup S$ 连通；由于这些连通集都包含公共集合 $S$，它们的并 $\C_\infty \setminus G_0 = S \cup \bigcup_{n \ge 1} (G_n \cup S)$ 也是连通的。在复平面中，补集 $\C_\infty \setminus G_0$ 连通等价于 $G_0$ 单连通。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.26<span class="env-title">（障壁的几何充分条件）</span></div>
+<p>设 $G$ 是 $\C$ 中的区域，$a \in \partial_\infty G$。若 $\C_\infty \setminus G$ 中包含 $a$ 的连通分支不是单点集，则 $G$ 在 $a$ 处存在障壁。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>记 $S$ 为 $\C_\infty \setminus G$ 中包含 $a$ 的连通分支。因 $S$ 不退化为单点，可另取 $b \in S \setminus \{a\}$；作 Möbius 变换将 $a \mapsto 0$、$b \mapsto \infty$（共形映射保持调和性与障壁的存在性），不妨假设 $a = 0$ 且 $\infty \in S$。</p>
+<p>令 $G_0$ 为 $\C_\infty \setminus S$ 中包含 $G$ 的连通分支。由引理 7.4.5 知 $G_0$ 是单连通区域，且 $0 \notin G_0$，故在 $G_0$（从而在 $G$）上存在解析对数分支 $\ell(z) = \log z$。对每个 $r &gt; 0$，令 $\ell_r(z) = \ell(z) - \log r$。对 $z \in G(0; r) = G \cap B(0; r)$，有 $\Real(-\ell_r(z)) = \log(r/|z|) &gt; 0$，故 $-\ell_r$ 将 $G(0; r)$ 映入右半平面 $\{w : \Real w &gt; 0\}$。</p>
+<p>记 $C_r = G \cap \{z : |z| = r\}$，它是圆周 $|z| = r$ 中的开集，故可分解为至多可数个两两不交的开弧 $\gamma_k$ 之并。函数 $-\ell_r$ 将每个 $\gamma_k$ 映为虚轴上的开区间 $(i\alpha_k, i\beta_k)$（$\alpha_k &lt; \beta_k$），这些区间两两不交，且 $\gamma_k$ 的弧长为 $r(\beta_k - \alpha_k)$，故
+  \[
+    \sum_{k=1}^{\infty} (\beta_k - \alpha_k) \le 2\pi.
+  \]
+  在右半平面 $\Real w &gt; 0$ 上，取对数主支 $\log$，对每个 $k$ 定义调和函数
+  \[
+    h_k(w) = \Imag \log\frac{w - i\alpha_k}{w - i\beta_k}
+           = \arctan\frac{y - \alpha_k}{x} - \arctan\frac{y - \beta_k}{x}
+           = \int_{\alpha_k}^{\beta_k} \frac{x}{x^2 + (y - t)^2}\,\mathrm{d}t,
+  \]
+  其中 $w = x + iy$（$x &gt; 0$）。几何上 $h_k(w)$ 即点 $w$ 对线段 $[i\alpha_k, i\beta_k]$ 所张的视角，故 $0 &lt; h_k(w) &lt; \pi$，且因各区间两两不交，
+  \[
+    \sum_{k=1}^{\infty} h_k(x + iy)
+    \le \int_{-\infty}^{+\infty} \frac{x}{x^2 + (y - t)^2}\,\mathrm{d}t
+    = \pi.
+  \]
+  由 Harnack 定理（定理 7.2.7 (b)），级数 $h(w) := \sum_{k=1}^{\infty} h_k(w)$ 在右半平面上调和且 $0 &lt; h(w) \le \pi$。现在定义
+  \[
+    \psi_r(z) = \frac{1}{\pi}\,h\bigl(-\ell_r(z)\bigr), \qquad z \in G(0; r),
+  \]
+  则 $\psi_r$ 在 $G(0; r)$ 上调和且 $\psi_r &gt; 0$。下面验证障壁的另外两条性质：</p>
+<p><strong>(1) $\lim_{z \to 0} \psi_r(z) = 0$：</strong>当 $z \to 0$ 时，$x = \Real(-\ell_r(z)) = \log(r/|z|) \to +\infty$。由积分表达式，
+  \[
+    h(x + iy) = \sum_{k=1}^{\infty} \int_{\alpha_k}^{\beta_k} \frac{x}{x^2 + (y - t)^2}\,\mathrm{d}t
+              \le \frac{1}{x} \sum_{k=1}^{\infty} (\beta_k - \alpha_k)
+              \le \frac{2\pi}{x} \longrightarrow 0 \qquad (x \to +\infty),
+  \]
+  故 $\lim_{z \to 0} \psi_r(z) = 0$。</p>
+<p><strong>(2) 对 $z_0 \in G \cap \{|z| = r\}$，$\lim_{z \to z_0} \psi_r(z) = 1$：</strong>此时 $-\ell_r(z_0) = i c$ 落在某个区间 $(i\alpha_k, i\beta_k)$ 内（$\alpha_k &lt; c &lt; \beta_k$），只需证 $\lim_{w \to ic} h(w) = \pi$。直接由 $\arctan$ 表达式得 $\lim_{w \to ic} h_k(w) = \frac{\pi}{2} - (-\frac{\pi}{2}) = \pi$。对所有位于 $(i\alpha_k, i\beta_k)$ 上方的区间 $(i\alpha_j, i\beta_j)$（即 $\alpha_j \ge \beta_k$），将它们沿虚轴向下平移紧挨在 $i\beta_k$ 上方；当 $\alpha_k &lt; y &lt; \beta_k$ 时，向下平移只会增大点 $w = x + iy$ 对该区间的张角，而总长度不超过 $2\pi$，故存在 $\beta \le \beta_k + 2\pi$ 使
+  \[
+    \sum_{\alpha_j \ge \beta_k} h_j(x + iy) \le \arctan\frac{y - \beta_k}{x} - \arctan\frac{y - \beta}{x} \longrightarrow 0 \qquad (x + iy \to ic).
+  \]
+  同理，位于下方的区间之和也在 $x + iy \to ic$ 时趋于 $0$。于是 $\lim_{w \to ic} (h(w) - h_k(w)) = 0$，从而 $\lim_{w \to ic} h(w) = \pi$，即 $\lim_{z \to z_0} \psi_r(z) = 1$。综上，$\{\psi_r\}$ 是 $G$ 在 $0$ 处的障壁。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 7.27</div>
+<ol>
+<li><strong>(a)</strong> 
+若区域 $G$ 满足 $\C_\infty \setminus G$ 的任何连通分支都不退化为单点，则 $G$ 是 Dirichlet 区域。
+</li>
+<li><strong>(b)</strong> 
+任何单连通区域都是 Dirichlet 区域。
+</li>
+</ol>
+</div>
+<p><strong>注</strong>&emsp; 定理 7.4.6 的逆命题不成立：即使 $a$ 是 $\C_\infty \setminus G$ 的一个孤立单点分支，只要周围有足够“稠密”的边界弧环绕 $a$，仍可能存在障壁（见 Conway 第十章第 4 节末的反例）。</p>
+<h3 class="math-sec" id="sec-7-5"><span class="sec-num">7.5</span>Green 函数</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 7.28<span class="env-title">（Green 函数）</span></div>
+<p>设 $G$ 是 $\C$ 中的区域，$a \in G$。称函数 $g_a : G \setminus \{a\} \to \R$ 为 $G$ 的以 $a$ 为奇点的<strong>Green 函数</strong>，若满足：</p>
+<ol>
+<li><strong>(a)</strong> 
+$g_a$ 在 $G \setminus \{a\}$ 上调和；
+</li>
+<li><strong>(b)</strong> 
+$g_a(z) + \log|z - a|$ 在 $a$ 的某个圆盘邻域内可延拓为调和函数；
+</li>
+<li><strong>(c)</strong> 
+对每个 $w \in \partial_\infty G$，有 $\lim_{z \to w} g_a(z) = 0$。
+</li>
+</ol>
+</div>
+<p>关于 Green 函数有三个基本观察：</p>
+<ol>
+<li>
+<strong>唯一性：</strong>若 $g_a, h_a$ 都是以 $a$ 为奇点的 Green 函数，则由 (b) 知 $h_a - g_a$ 在 $G$ 上调和，由 (c) 知它在 $\partial_\infty G$ 上趋于 $0$，故由极值原理得 $h_a \equiv g_a$。
+</li>
+<li>
+<strong>正性：</strong>由 (b) 知 $\lim_{z \to a} g_a(z) = +\infty$；再由 (c) 与极小值原理，对所有 $z \in G \setminus \{a\}$ 有 $g_a(z) &gt; 0$。
+</li>
+<li>
+<strong>并非所有区域都有 Green 函数：</strong>例如整个复平面 $\C$ 不存在 Green 函数（若存在以 $0$ 为奇点的 $g_0 &gt; 0$，则 $-g_0$ 在 $\C \setminus \{0\}$ 上为负调和函数，利用同心圆环上的对数比较函数与极值原理可证 $-g_0$ 必为常数，与 $\lim_{z \to 0} g_0(z) = +\infty$ 矛盾）。
+</li>
+</ol>
+<p>对于单位圆盘 $D$，以 $0$ 为奇点的 Green 函数显然是 $g_0(z) = -\log|z|$。更一般地：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.29</div>
+<p>若 $G$ 是有界 Dirichlet 区域，则对每一点 $a \in G$，$G$ 都存在以 $a$ 为奇点的 Green 函数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>定义 $\partial G$ 上的连续实函数 $f(z) = \log|z - a|$。因 $G$ 是有界 Dirichlet 区域，存在 $\ol{G}$ 上连续、$G$ 上调和的函数 $u$ 满足 $u|_{\partial G} = f$。令
+  \[
+    g_a(z) = u(z) - \log|z - a|, \qquad z \in G \setminus \{a\},
+  \]
+  直接验证即知 $g_a$ 满足定义 7.5.1 的 (a)–(c)。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 7.30<span class="env-title">（Green 函数的共形不变性）</span></div>
+<p>设 $G, \Omega$ 是区域，$f : G \to \Omega$ 是共形等价映射（即一一且满的解析函数），$a \in G$，$\alpha = f(a)$。若 $g_a$ 与 $\gamma_\alpha$ 分别是 $G$ 与 $\Omega$ 上以 $a$ 和 $\alpha$ 为奇点的 Green 函数，则
+  \[
+    g_a(z) = \gamma_\alpha\bigl(f(z)\bigr), \qquad z \in G \setminus \{a\}.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令 $\varphi(z) = \gamma_\alpha(f(z))$，只需验证 $\varphi$ 满足 $G$ 上以 $a$ 为奇点的 Green 函数的三条性质，再由唯一性即得 $\varphi = g_a$。</p>
+<p><strong>(a)</strong> 调和函数与解析函数的复合仍是调和函数，故 $\varphi$ 在 $G \setminus \{a\}$ 上调和。</p>
+<p><strong>(c)</strong> 任取 $w \in \partial_\infty G$ 及点列 $\{z_n\} \subset G$ 满足 $z_n \to w$。因 $\C_\infty$ 紧，对 $\{f(z_n)\}$ 的任一收敛子列 $f(z_{n_k}) \to \widetilde{w} \in \ol{\Omega}$，必有 $\widetilde{w} \in \partial_\infty \Omega$（若 $\widetilde{w} \in \Omega$，由 $f^{-1}$ 连续得 $z_{n_k} \to f^{-1}(\widetilde{w}) \in G$，矛盾）。于是 $\gamma_\alpha(f(z_{n_k})) \to 0$。由于每个收敛子列均趋于 $0$，故 $\lim_{n\to\infty} \varphi(z_n) = 0$，即 $\lim_{z \to w} \varphi(z) = 0$。</p>
+<p><strong>(b)</strong> 将 $f$ 在 $z = a$ 处作幂级数展开：
+  \[
+    f(z) - \alpha = (z - a)\bigl[A_1 + A_2(z - a) + \cdots\bigr],
+  \]
+  其中因 $f$ 一一故 $A_1 = f'(a) \neq 0$。于是函数 $h(z) := \log\bigl|A_1 + A_2(z - a) + \cdots\bigr|$ 在 $a$ 的某圆盘邻域内调和，且
+  \[
+    \log|f(z) - \alpha| = \log|z - a| + h(z).
+  \]
+  设 $\gamma_\alpha(\zeta) = \zeta_0(\zeta) - \log|\zeta - \alpha|$，其中 $\zeta_0$ 在 $\alpha$ 的某邻域内调和，则
+  \[
+    \varphi(z) + \log|z - a| = \zeta_0(f(z)) - h(z),
+  \]
+  在 $a$ 的邻域内调和。综上 $\varphi = g_a$。</p>
+<span class="qed">□</span></div>
+<p><strong>注</strong>&emsp; 结合 Riemann 映射定理（定理 6.3.2）与定理 7.5.3，对任何非全平面的单连通区域 $G$ 及 $a \in G$，若 $f : G \to D$ 是满足 $f(a) = 0$ 的共形等价映射，则 $G$ 的 Green 函数就是 $g_a(z) = -\log|f(z)|$。</p>
+      </article>
+
+      <section class="comments" aria-label="留言"></section>
+    </div>
   </div>
-
-  <section class="note-thought" aria-label="随想">
-    <p>这是份不完整的笔记，如果寒假我有闲可能会把Conway剩下的部分更完，说不定还会写点conway2的内容。</p>
-  </section>
-
-  <div class="pdf-viewer" data-src="complex-analysis.pdf"></div>
-
-  <section class="comments" aria-label="留言"></section>
 </main>
 <script src="../../assets/comments.js" defer></script>
+<script src="../../assets/math-render.js" defer></script>
+<script src="../../assets/math-toc.js" defer></script>
 <script src="../../assets/nav.js" defer></script>
 <script src="../../assets/site.js" defer></script>
-<script src="../../assets/pdf-viewer.js" defer></script>
 </body>
 </html>

@@ -25,21 +25,323 @@
   </div>
 </header>
 
-<main class="reader">
-  <div class="reader-head">
-    <h1>复变函数习题</h1>
-    <a class="btn" href="complex-exercises.pdf" download>下载 PDF</a>
+<main class="reader math-article">
+  <div class="math-layout">
+    
+    <div class="math-content">
+      <div class="reader-head">
+        <h1>复变函数习题</h1>
+        <a class="btn" href="complex-exercises.pdf" download>下载 PDF</a>
+      </div>
+
+      <section class="note-thought" aria-label="随想"></section>
+
+      
+
+      <article class="math-body">
+<p>\input{coverpage.tex}</p>
+<div class="math-center">
+<p>{ŁARGE 复变函数&ensp;习题}</p>
+</div>
+<p></p>
+<p>在数学学习中，适当地训练是必要的。</p>
+<div class="math-env is-def"><div class="math-env-head">问题 1</div>
+<p>令 $f$ 是一个整函数，若存在常数 $M$ 与 $R&gt;0$ 与自然数 $n\ge1$ s.t.
+  \[
+    |f(z)|\le M|z|^n
+  \]
+  对 $|z|&gt;R$ 成立，试证 $f$ 是一个次数 $\le n$ 的多项式。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>[说明]
+  考虑 $f(z)=\sum_{k=0}^{\infty}a_kz^k$，
+  $a_k=\dfrac{1}{2\pi i}\int_{|z|=r}\dfrac{f(z)}{z^{k+1}}\,\mathrm dz$。
+  \[
+    \Rightarrow\ |a_k|\le\frac{\max|f(z)|}{r^k}
+    \qquad\text{而对足够大的 } r:\ |f(z)|\le M\cdot r^n
+  \]
+  \[
+    \Rightarrow\ |a_k|\le\frac{M\cdot r^n}{r^k}
+    \qquad\text{对 } k&gt;n\quad a_k=0
+  \]
+  故 $f$ 为次数 $\le n$ 的多项式。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 2</div>
+<p>找到所有整函数 $f$，使 $f(x)=e^x$（$x\in\R$）。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $g=f-e^z$，则 $g(z)=0$ 对 $\forall z\in\R$ 成立
+  $\Rightarrow\ g(z)=0$ 对 $\forall z\in\C$ 成立。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 3</div>
+<p>令 $\gamma$ 是 $\C$ 中的一个闭曲线，$a\notin\gamma$。证明：对 $n\ge2$，
+  \[
+    \int_\gamma\frac{1}{(z-a)^n}\,\mathrm dz=0.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $F=-\dfrac{1}{n-1}\cdot\dfrac{1}{(z-a)^{n-1}}$，则 $\gamma$ 是 $F$ 的原函数，
+  且单值，$F$ 在 $\C\setminus\{a\}$ 中解析，
+  \[
+    \Rightarrow\ \int_\gamma\frac{1}{(z-a)^n}\,\mathrm dz=F(z_1)-F(z_1)=0.
+  \]</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 4</div>
+<p>证明 $f$ 为 $\C\to\C$ 的连续且 $f$ 在 $\C\setminus[-1,1]$ 上解析，则 $f$ 是整函数。</p>
+</div>
+<p>在证明 Schwarz 反射时我们会顺带证明这个问题。</p>
+<div class="math-env is-def"><div class="math-env-head">问题 5</div>
+<p>证明：若 $f:G\to\C$ 解析，$\gamma\subseteq G$ 可求长，则 $\sigma=f\circ\gamma$ 可求长。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>$\gamma$ 可求长 $\Rightarrow$ $\gamma$ 连续，且
+  \[
+    V(\gamma)=\sup_{a=t_0&lt;\cdots&lt;t_m=b}\sum_{i=1}^{m}|\gamma(t_i)-\gamma(t_{i-1})|&lt;\infty ,
+  \]
+  且 $\gamma([a,b])$ 紧，则 $\gamma([a,b])$ 有一个紧邻域 $K$。
+  又 $f$ 解析 $\Rightarrow$ $f$ 在 $K$ 中 Lipschitz 连续，故存在 $K$ 的一个开覆盖 $U$，
+  且 $f$ 在 $K$ 中连续 $\Rightarrow$ $|f|$ 在 $K$ 中有最大值 $M$。</p>
+<p>则对 $z,w$ 在某个开集内 $|f(z)-f(w)|&lt;M|z-w|$。
+  则对一个足够小的分割 $a=s_0&lt;\cdots&lt;s_N=b$，
+  有
+  \[
+    |f(\gamma(s_k))-f(\gamma(s_{k-1}))|&lt;M\cdot|\gamma(s_k)-\gamma(s_{k-1})| .
+  \]
+  \[
+    \Rightarrow\ \sum_{k=1}^{N}|f(\gamma(s_k))-f(\gamma(s_{k-1}))|
+    \le M\cdot\sum_{k=1}^{N}|\gamma(s_k)-\gamma(s_{k-1})|
+  \]
+  \[
+    \Rightarrow\ V(f\circ\gamma)\le M\cdot V(\gamma)&lt;\infty .
+  \]</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 6</div>
+<p>假设 $f:G\to\C$ 解析且是一一的，则 $f'(z)\ne0$ 对 $\forall z\in G$ 成立。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>利用反证法：考虑 $f'(z_0)=0$ 与 $f(z_0)=a$。
+  则 $f(z)-a$ 也是解析且一一的，记为 $g(z)$。
+  则 $g(z_0)=0$，$g'(z_0)=0$。
+  则 $g(z)$ 在 $z_0$ 处 Taylor 展开一次项为 $0$。
+  $\Rightarrow$ $z_0$ 为二重零点。与 $g$ 在 $z_0$ 附近一一矛盾！</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 7</div>
+<p>令 $f$ 在 $G=\{z:0&lt;|z-a|&lt;r\}$ 中解析，除了一列 pole $\{a_n\}$，$a_n\to a$。
+  证明：$\forall w\in\C$，有一个 $\{z_n\}\subseteq G$，$a=\lim z_n$，$w=\lim f(z_n)$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>利用反证法。若不存在这样的序列，则 $\exists\varepsilon&gt;0,\delta&gt;0$，
+  $\forall|z-a|&lt;\delta$ 有 $|f(z)-w|&gt;\varepsilon$。
+  则考虑 $h(z)=\dfrac{1}{f(z)-w}$，$0&lt;|z-a|&lt;\delta$，则 $h(z)$ 在 $B(a,\delta)$ 中解析
+  且 $|h|&lt;\dfrac{1}{\varepsilon}$。</p>
+<p>其中定义 $h(a_n)=0$，则由 $h(z)$ 在 $B(a,\delta)-\{a\}$ 中有界
+  $\Rightarrow$ $a$ 为 $h$ 的一个可去奇点
+  $\Rightarrow$ $h$ 在 $B(a,\delta)$ 中解析，且 $h$ 的零点有一个聚点
+  $\Rightarrow$ $h$ 在 $B(a,\delta)$ 中为常数（即恒为 $0$），
+  与 $h(z)$ 在非极点处不为 $0$ 矛盾。
+  故原命题得证。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 8</div>
+<p>令 $\lambda&gt;1$，证明 $\lambda-z-e^{-z}=0$ 在右半平面 $\{\Re z&gt;0\}$ 恰有一解且为实数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $f(z)=e^{-z}+z-\lambda=(z-\lambda)+e^{-z}$，$g(z)=\lambda-z$。
+  考虑一个半圆 $D:|z|=R$，考虑 $R$ 足够大。</p>
+<p>则 $f(z)+g(z)=e^{-z}$。对 $z$ 在虚轴，$|z-\lambda|&gt;1&gt;e^{-z}=1$；
+  对 $z=R\cos\theta+iR\sin\theta$，$e^{-z}&lt;1&lt;|z-\lambda|$。</p>
+<p>则由 Rouché's thm，$f(z)$ 零点数与 $g(z)$ 相同（两者均无 pole）
+  $\Rightarrow$ $z_f=z_g=1$。根为实数则由对称性易证。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 9</div>
+<p>（计算题绝不是我喜欢的类型。）计算下列积分：</p>
+<ol>
+<p>\renewcommand{\labelenumi}{\alph{enumi}).}</p>
+<li>
+$\displaystyle\int_\gamma\frac{e^z-e^{-z}}{z^n}\,\mathrm dz$，$n$ 为自然数，$\gamma(t)=e^{it}$；
+</li>
+<li>
+$\displaystyle\int_\gamma\frac{\mathrm dz}{z^2+1}$，$\gamma(t)=2e^{it}$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>a).</strong> 令 $f(z)=e^z-e^{-z}$，则
+  $$\begin{aligned}
+\int_\gamma\frac{e^z-e^{-z}}{z^n}\,\mathrm dz
+    &amp;=\frac{2\pi i}{(n-1)!}f^{(n-1)}(0)
+     =\frac{2\pi i}{(n-1)!}\bigl(e^0-(-1)^{n-1}e^0\bigr)\\
+    &amp;=\begin{cases}
+      0, &amp; n\text{ 为奇},\\[4pt]
+      \dfrac{4\pi i}{(n-1)!}, &amp; n\text{ 为偶}.
+    \end{cases}
+\end{aligned}$$</p>
+<p><strong>b).</strong> 写为部分分式
+  \[
+    \frac{1}{z^2+1}=\Bigl(\frac{1}{z-i}-\frac{1}{z+i}\Bigr)\cdot\frac{1}{2i}.
+  \]
+  因 $\displaystyle\int_\gamma\frac{1}{z-i}\,\mathrm dz=\int_\gamma\frac{1}{z+i}\,\mathrm dz=2\pi i$，故原积分为 $0$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 10</div>
+<p>证明：
+  \[
+    \int_{-\infty}^{\infty}\frac{x^2}{1+x^4}\,\mathrm dx=\frac{\pi}{\sqrt2}.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $f(z)=\dfrac{z^2}{1+z^4}$，有 $4$ 个 pole $e^{i\theta}$，$\theta=\dfrac{\pi}{4},\dfrac{3\pi}{4},\dfrac{5\pi}{4},\dfrac{7\pi}{4}$，且这些 pole 都是单阶的。</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-exercises.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>记 $a_1=e^{\frac{\pi}{4}i}$，$a_2=e^{\frac{3\pi}{4}i}$。
+  则
+  \[
+    \operatorname{Res}(f;a_1)=\lim_{z\to a_1}a_1^2\bigl(a_1-a_2\bigr)^{-1}\bigl(a_1-a_3\bigr)^{-1}\bigl(a_1-a_4\bigr)^{-1}=\frac{1}{4}e^{-\frac{\pi}{4}i},
+  \]
+  同理 $\operatorname{Res}(f;a_2)=\dfrac{1}{4}e^{-\frac{3\pi}{4}i}$。</p>
+<p>考虑半径为 $N$ 的上半圆围道 $\Gamma$，
+  \[
+    \frac{1}{2\pi i}\int_\Gamma f(z)\,\mathrm dz
+    =\frac{1}{4}\bigl(e^{-\frac{\pi}{4}i}+e^{-\frac{3\pi}{4}i}\bigr)
+    =-\frac{i}{2\sqrt2},
+  \]
+  \[
+    \Rightarrow\quad
+    \int_{-N}^{N}f(x)\,\mathrm dx
+    =\frac{\sqrt2}{2}\pi-iN^3\int_0^\pi\frac{e^{3it}}{1+N^4e^{4it}}\,\mathrm dt.
+  \]
+  后者模长 $\le\dfrac{\pi N^3}{N^4-1}\to 0$（$N\to\infty$），故原积分为 $\dfrac{\sqrt2}{2}\pi$。</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 11</div>
+<p>（这些狗篮子计算真的很烦。）证明：
+  \[
+    \int_0^\pi\frac{\mathrm d\theta}{a+\cos\theta}=\frac{\pi}{\sqrt{a^2-1}}\qquad(a&gt;1).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>$\cos\theta=\dfrac{e^{i\theta}+e^{-i\theta}}{2}$，设 $z=e^{i\theta}$，则 $\cos\theta=\dfrac{z+z^{-1}}{2}$，$\mathrm dz=iz\,\mathrm d\theta$。
+  记 $\gamma$ 为单位圆周，则
+  $$\begin{aligned}
+\int_0^\pi\frac{\mathrm d\theta}{a+\cos\theta}
+    &amp;=\frac12\int_0^{2\pi}\frac{\mathrm d\theta}{a+\cos\theta}
+     =\frac12\int_\gamma\frac{1}{iz}\cdot\frac{2z}{z^2+2az+1}\,\mathrm dz\\
+    &amp;=-i\int_\gamma\frac{1}{z^2+2az+1}\,\mathrm dz.
+\end{aligned}$$
+  分母的零点（pole）为
+  \[
+    \frac{-2a\pm\sqrt{4a^2-4}}{2}=-a\pm\sqrt{a^2-1}.
+  \]
+  其中 $a_1=-a+\sqrt{a^2-1}$ 为单位圆内唯一的 pole，且阶数为 $1$（记另一根为 $a_2=-a-\sqrt{a^2-1}$）。于是
+  \[
+    \operatorname{Res}(f;a_1)=\frac{1}{a_1-a_2}=\frac{1}{2\sqrt{a^2-1}}
+  \]
+  \[
+    \Rightarrow\quad\int_\gamma\frac{1}{z^2+2az+1}\,\mathrm dz=\frac{\pi i}{\sqrt{a^2-1}}
+    \quad\Rightarrow\quad\text{原积分为 }\frac{\pi}{\sqrt{a^2-1}}.
+  \]</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 12</div>
+<p>证明：
+  \[
+    \int_0^\infty\frac{\log x}{1+x^2}\,\mathrm dx=0.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>考虑 $G=\bigl\{z\in\C:z\ne0,\ -\frac{\pi}{2}&lt;\arg z&lt;\frac{3\pi}{2}\bigr\}$（我们想要定义域包含实轴）。</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-exercises.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>令 $\gamma$ 为由半径为 $r$ 的上半圆、$[r,R]$、半径为 $R$ 的上半圆、$[-R,-r]$ 构成的闭曲线。
+  则
+  $$\begin{aligned}
+\int_\gamma\frac{\log z}{1+z^2}\,\mathrm dz
+    &amp;=\int_r^R\frac{\log x}{1+x^2}\,\mathrm dx
+     +iR\int_0^\pi\frac{\log R+i\theta}{1+R^2e^{2i\theta}}e^{i\theta}\,\mathrm d\theta\\
+    &amp;\quad+\int_{-R}^{-r}\frac{\log|x|+\pi i}{1+x^2}\,\mathrm dx
+     +ir\int_\pi^0\frac{\log r+i\theta}{1+r^2e^{2i\theta}}e^{i\theta}\,\mathrm d\theta\\
+    &amp;=\frac{\pi^2 i}{2}.
+\end{aligned}$$
+  而 $\displaystyle\int_0^\infty\frac{\mathrm dx}{1+x^2}=\frac{\pi}{2}$，故取实部并令 $r\to0^+$、$R\to\infty$ 得
+  $$\begin{aligned}
+\int_0^\infty\frac{\log x}{1+x^2}\,\mathrm dx
+    &amp;=\frac12\lim_{r\to0^+}\operatorname{Re}\!\left(ir\int_0^\pi\frac{\log r+i\theta}{1+r^2e^{2i\theta}}e^{i\theta}\,\mathrm d\theta\right)\\
+    &amp;\quad-\frac12\lim_{R\to\infty}\operatorname{Re}\!\left(iR\int_0^\pi\frac{\log R+i\theta}{1+R^2e^{2i\theta}}e^{i\theta}\,\mathrm d\theta\right)
+     =0.
+\end{aligned}$$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">问题 13</div>
+<p>证明：
+  \[
+    \int_0^\infty\frac{x^{-c}}{1+x}\,\mathrm dx=\frac{\pi}{\sin\pi c}\qquad(0&lt;c&lt;1).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>困难在于 $0$ 附近无法对 $z^{-c}$ 进行一个合理的定义。
+  考虑 $G=\{z:z\ne0,\ 0&lt;\arg z&lt;2\pi\}$（也就是 $\C-[0,+\infty)$）。
+  对 $re^{i\theta}$ 定义 $\ell(re^{i\theta})=\log r+i\theta$（$0&lt;\theta&lt;2\pi$），并令
+  \[
+    f(z)=z^{-c}=\exp\bigl(-c\,\ell(z)\bigr).
+  \]</p>
+<div class="math-center">
+<div class="math-diagram-note">此处原稿包含 TikZ 示意图，<a href="complex-exercises.pdf" target="_blank" rel="noopener">点此查看 PDF 原图</a>。</div>
+</div>
+<p>考虑由 $L_1=[\sqrt{r^2-\delta^2}+i\delta,\,\sqrt{R^2-\delta^2}+i\delta]$、$\gamma_R$、$L_2=[\sqrt{R^2-\delta^2}-i\delta,\,\sqrt{r^2-\delta^2}-i\delta]$、$\gamma_r$ 构成的钥匙孔围道 $\gamma$（其中 $0&lt;r&lt;1&lt;R$，$0&lt;\delta&lt;r$）。
+  则
+  \[
+    \operatorname{Res}\!\left(\frac{f(z)}{1+z};-1\right)=e^{-i\pi c}
+    \quad\Rightarrow\quad
+    \int_\gamma\frac{f(z)}{1+z}\,\mathrm dz=2\pi i\,e^{-i\pi c}.
+  \]
+  对于 $L_1$，有
+  \[
+    \int_{L_1}\frac{f(z)}{1+z}\,\mathrm dz=\int_r^R\frac{f(t+i\delta)}{1+t+i\delta}\,\mathrm dt.
+  \]
+  记 $g(t,\delta)=\left|\dfrac{f(t+i\delta)}{1+t+i\delta}-\dfrac{t^{-c}}{1+t}\right|$。对 $\forall\varepsilon&gt;0$，$\exists\delta_0&gt;0$，当 $\delta&lt;\delta_0$ 时
+  \[
+    \int_r^R g(t,\delta)\,\mathrm dt\le\varepsilon.
+  \]
+  因此
+  $$\int_r^R\frac{t^{-c}}{1+t}\,\mathrm dt
+    =\lim_{\delta\to0^+}\int_{L_1}\frac{f(z)}{1+z}\,\mathrm dz.
+    \tag{2.14}$$
+  类似地，利用 $\ell(\bar z)=\overline{\ell(z)}+2\pi i$，可得
+  $$-e^{-2\pi ic}\int_r^R\frac{t^{-c}}{1+t}\,\mathrm dt
+    =\lim_{\delta\to0^+}\int_{L_2}\frac{f(z)}{1+z}\,\mathrm dz.
+    \tag{2.15}$$
+  因为围道积分 $\int_\gamma\frac{f(z)}{1+z}\,\mathrm dz=2\pi i\,e^{-i\pi c}$ 的值不依赖于 $\delta$，令 $\delta\to0^+$ 并结合 (2.14) 与 (2.15) 得
+  $$2\pi i\,e^{-i\pi c}-\bigl(1-e^{-2\pi ic}\bigr)\int_r^R\frac{t^{-c}}{1+t}\,\mathrm dt
+    =\lim_{\delta\to0^+}\left[\int_{\gamma_r}\frac{f(z)}{1+z}\,\mathrm dz+\int_{\gamma_R}\frac{f(z)}{1+z}\,\mathrm dz\right].
+    \tag{2.16}$$
+  现在若 $\rho&gt;0$ 且 $\rho\ne1$，记 $\gamma_\rho$ 为圆周 $|z|=\rho$ 上从 $\sqrt{\rho^2-\delta^2}+i\delta$ 到 $\sqrt{\rho^2-\delta^2}-i\delta$ 的圆弧，则
+  \[
+    \left|\int_{\gamma_\rho}\frac{f(z)}{1+z}\,\mathrm dz\right|\le\frac{\rho^{-c}}{|1-\rho|}\cdot 2\pi\rho.
+  \]
+  因为此估计与 $\delta$ 无关，由 (2.16) 得
+  \[
+    \left|2\pi i\,e^{-i\pi c}-\bigl(1-e^{-2\pi ic}\bigr)\int_r^R\frac{t^{-c}}{1+t}\,\mathrm dt\right|
+    \le\frac{r^{-c}}{|1-r|}\cdot 2\pi r+\frac{R^{-c}}{|1-R|}\cdot 2\pi R.
+  \]
+  由于 $0&lt;c&lt;1$，当 $r\to0^+$ 与 $R\to\infty$ 时右端趋于 $0$。于是
+  \[
+    2\pi i\,e^{-i\pi c}=\bigl(1-e^{-2\pi ic}\bigr)\int_0^\infty\frac{t^{-c}}{1+t}\,\mathrm dt,
+  \]
+  即
+  \[
+    \int_0^\infty\frac{t^{-c}}{1+t}\,\mathrm dt
+    =\frac{2\pi i\,e^{-i\pi c}}{1-e^{-2\pi ic}}
+    =\frac{2\pi i}{e^{\pi ic}-e^{-\pi ic}}
+    =\frac{\pi}{\sin\pi c}.
+  \]</p>
+<span class="qed">□</span></div>
+      </article>
+
+      <section class="comments" aria-label="留言"></section>
+    </div>
   </div>
-
-  <section class="note-thought" aria-label="随想"></section>
-
-  <div class="pdf-viewer" data-src="complex-exercises.pdf"></div>
-
-  <section class="comments" aria-label="留言"></section>
 </main>
 <script src="../../assets/comments.js" defer></script>
+<script src="../../assets/math-render.js" defer></script>
+<script src="../../assets/math-toc.js" defer></script>
 <script src="../../assets/nav.js" defer></script>
 <script src="../../assets/site.js" defer></script>
-<script src="../../assets/pdf-viewer.js" defer></script>
 </body>
 </html>

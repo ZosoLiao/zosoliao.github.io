@@ -25,23 +25,1789 @@
   </div>
 </header>
 
-<main class="reader">
-  <div class="reader-head">
-    <h1>数学分析下</h1>
-    <a class="btn" href="mathematical-analysis-2.pdf" download>下载 PDF</a>
+<main class="reader math-article has-sidebar">
+  <div class="math-layout">
+    <aside class="math-sidebar" aria-label="目录">
+<div class="math-sidebar-title">目录</div>
+<ul>
+<li class="toc-ch"><a href="#ch-star-0">前言</a></li>
+<li class="toc-ch"><a href="#ch-1">第 1 章 · 多元函数的积分学</a></li>
+<li class="toc-sec"><a href="#sec-1-1">1.1 二重 Riemann 积分</a></li>
+<li class="toc-sec"><a href="#sec-1-2">1.2 多重积分及其基本性质</a></li>
+<li class="toc-sec"><a href="#sec-1-3">1.3 重积分化为累次积分计算</a></li>
+<li class="toc-sec"><a href="#sec-1-4">1.4 重积分的变量替换</a></li>
+<li class="toc-sec"><a href="#sec-1-5">1.5 重积分的应用和推广</a></li>
+<li class="toc-ch"><a href="#ch-2">第 2 章 · 曲线积分与曲面积分</a></li>
+<li class="toc-sec"><a href="#sec-2-1">2.1 第一型曲线积分与有界变差函数</a></li>
+<li class="toc-sec"><a href="#sec-2-2">2.2 第二型曲线积分</a></li>
+<li class="toc-sec"><a href="#sec-2-3">2.3 第一型曲面积分</a></li>
+<li class="toc-sec"><a href="#sec-2-4">2.4 第二型曲面积分</a></li>
+<li class="toc-ch"><a href="#ch-3">第 3 章 · 微分形式简介</a></li>
+<li class="toc-sec"><a href="#sec-3-1">3.1 各类积分之间的联系</a></li>
+<li class="toc-sec"><a href="#sec-3-2">3.2 外代数和微分形式</a></li>
+<li class="toc-sec"><a href="#sec-3-3">3.3 拉回映射和外微分运算</a></li>
+<li class="toc-sec"><a href="#sec-3-4">3.4 Brouwer 不动点定理</a></li>
+<li class="toc-ch"><a href="#ch-4">第 4 章 · 场论初步</a></li>
+<li class="toc-sec"><a href="#sec-4-1">4.1 梯度场和保守场</a></li>
+<li class="toc-sec"><a href="#sec-4-2">4.2 散度和 Laplace 算子</a></li>
+<li class="toc-sec"><a href="#sec-4-3">4.3 旋度场</a></li>
+<li class="toc-ch"><a href="#ch-5">第 5 章 · 含参变量积分</a></li>
+<li class="toc-sec"><a href="#sec-5-1">5.1 含参变量常义积分及其性质</a></li>
+<li class="toc-sec"><a href="#sec-5-2">5.2 含参变量广义积分及其一致收敛性</a></li>
+<li class="toc-sec"><a href="#sec-5-3">5.3 含参变量广义积分的基本性质</a></li>
+<li class="toc-sec"><a href="#sec-5-4">5.4 Euler 积分</a></li>
+<li class="toc-ch"><a href="#ch-6">第 6 章 · Fourier 级数</a></li>
+<li class="toc-sec"><a href="#sec-6-1">6.1 三角级数与 Fourier 级数</a></li>
+<li class="toc-sec"><a href="#sec-6-2">6.2 Fourier 级数的收敛性</a></li>
+<li class="toc-sec"><a href="#sec-6-3">6.3 平方可积周期函数的 Fourier 级数</a></li>
+<li class="toc-sec"><a href="#sec-6-4">6.4 Fourier 变换</a></li>
+<li class="toc-sec"><a href="#sec-6-5">6.5 Fourier 级数的唯一性</a></li>
+</ul>
+</aside>
+    <div class="math-content">
+      <div class="reader-head">
+        <h1>数学分析下</h1>
+        <a class="btn" href="mathematical-analysis-2.pdf" download>下载 PDF</a>
+      </div>
+
+      <section class="note-thought" aria-label="随想">
+        <p>这是一篇完全由AI写的笔记，只是供我期末复习用。毕竟数学分析是门内容很多很混杂，同时教材也不太行的课</p>
+      </section>
+
+      <details class="math-toc math-toc-mobile">
+<summary>目录（点击展开）</summary>
+<ul>
+<li class="toc-ch"><a href="#ch-star-0">前言</a></li>
+<li class="toc-ch"><a href="#ch-1">第 1 章 · 多元函数的积分学</a></li>
+<li class="toc-sec"><a href="#sec-1-1">1.1 二重 Riemann 积分</a></li>
+<li class="toc-sec"><a href="#sec-1-2">1.2 多重积分及其基本性质</a></li>
+<li class="toc-sec"><a href="#sec-1-3">1.3 重积分化为累次积分计算</a></li>
+<li class="toc-sec"><a href="#sec-1-4">1.4 重积分的变量替换</a></li>
+<li class="toc-sec"><a href="#sec-1-5">1.5 重积分的应用和推广</a></li>
+<li class="toc-ch"><a href="#ch-2">第 2 章 · 曲线积分与曲面积分</a></li>
+<li class="toc-sec"><a href="#sec-2-1">2.1 第一型曲线积分与有界变差函数</a></li>
+<li class="toc-sec"><a href="#sec-2-2">2.2 第二型曲线积分</a></li>
+<li class="toc-sec"><a href="#sec-2-3">2.3 第一型曲面积分</a></li>
+<li class="toc-sec"><a href="#sec-2-4">2.4 第二型曲面积分</a></li>
+<li class="toc-ch"><a href="#ch-3">第 3 章 · 微分形式简介</a></li>
+<li class="toc-sec"><a href="#sec-3-1">3.1 各类积分之间的联系</a></li>
+<li class="toc-sec"><a href="#sec-3-2">3.2 外代数和微分形式</a></li>
+<li class="toc-sec"><a href="#sec-3-3">3.3 拉回映射和外微分运算</a></li>
+<li class="toc-sec"><a href="#sec-3-4">3.4 Brouwer 不动点定理</a></li>
+<li class="toc-ch"><a href="#ch-4">第 4 章 · 场论初步</a></li>
+<li class="toc-sec"><a href="#sec-4-1">4.1 梯度场和保守场</a></li>
+<li class="toc-sec"><a href="#sec-4-2">4.2 散度和 Laplace 算子</a></li>
+<li class="toc-sec"><a href="#sec-4-3">4.3 旋度场</a></li>
+<li class="toc-ch"><a href="#ch-5">第 5 章 · 含参变量积分</a></li>
+<li class="toc-sec"><a href="#sec-5-1">5.1 含参变量常义积分及其性质</a></li>
+<li class="toc-sec"><a href="#sec-5-2">5.2 含参变量广义积分及其一致收敛性</a></li>
+<li class="toc-sec"><a href="#sec-5-3">5.3 含参变量广义积分的基本性质</a></li>
+<li class="toc-sec"><a href="#sec-5-4">5.4 Euler 积分</a></li>
+<li class="toc-ch"><a href="#ch-6">第 6 章 · Fourier 级数</a></li>
+<li class="toc-sec"><a href="#sec-6-1">6.1 三角级数与 Fourier 级数</a></li>
+<li class="toc-sec"><a href="#sec-6-2">6.2 Fourier 级数的收敛性</a></li>
+<li class="toc-sec"><a href="#sec-6-3">6.3 平方可积周期函数的 Fourier 级数</a></li>
+<li class="toc-sec"><a href="#sec-6-4">6.4 Fourier 变换</a></li>
+<li class="toc-sec"><a href="#sec-6-5">6.5 Fourier 级数的唯一性</a></li>
+</ul>
+</details>
+
+      <article class="math-body">
+<p>
+</p>
+<h2 class="math-ch" id="ch-star-0">前言</h2>
+<p>本笔记依据“101计划”核心教材《数学分析（下册）》（梅加强、楼红卫、杨家忠编著，高等教育出版社，2025）整理编写。
+为便于对照原书查阅，章节编号保持与教材一致（<strong>第十六章至第二十一章</strong>），并着力重构了排版与逻辑层级：</p>
+<ul>
+<li>
+每章开头以<strong>阅读提示</strong>给出全章脉络与定理依赖关系，避免陷入冗长推导而迷失主线；
+</li>
+<li>
+严格区分<strong>定义、引理、命题、定理、推论、证明、注记、典型例题</strong>，并在关键处加入<strong>核心思路</strong>小结与对照表格；
+</li>
+<li>
+每节末尾（或相应位置）以<strong>习题精粹</strong>收录教材课后习题中具有理论价值或经典技巧的结论、不等式与反例，并附简明证明或关键步骤。
+</li>
+</ul>
+<p>\setcounter{chapter}{15}</p>
+<h2 class="math-ch" id="ch-1"><span class="ch-num">CHAPTER 1</span>多元函数的积分学</h2>
+<p>\begin{wenxintishi}
+本章将一元 Riemann 积分推广至 $\R^n$，整体逻辑分为五步：</p>
+<ol>
+<li>
+<strong>存在性（§ 16.1–§ 16.2）</strong>：先在闭矩形上用 Darboux 和刻画可积性，经 <strong>Lebesgue 定理</strong>（间断点集为零测集）彻底解决可积判别；再通过<strong>零延拓</strong>将积分推广到 Jordan 可测集（边界为零测集）。
+</li>
+<li>
+<strong>降维计算（§ 16.3）</strong>：用 <strong>Fubini 型累次积分定理</strong>把重积分化为逐次一元积分。
+</li>
+<li>
+<strong>坐标变换（§ 16.4）</strong>：先证线性/仿射变换的体积伸缩因子为 $|\det Q|$，再经局部线性化建立一般 $C^1$ 微分同胚的<strong>变量替换公式</strong>，并给出极、柱、球与 $n$ 维球坐标。
+</li>
+<li>
+<strong>广义化与应用（§ 16.5）</strong>：用 <strong>Jordan 穷竭</strong>定义无界区域与无界函数的广义重积分（注意：多元广义积分天然要求<strong>绝对收敛</strong>），重点掌握高斯积分、正定二次型高斯积分及幂函数收敛判别。
+</li>
+</ol>
+<p>\end{wenxintishi}</p>
+<h3 class="math-sec" id="sec-1-1"><span class="sec-num">1.1</span>二重 Riemann 积分</h3>
+<h4 class="math-subsec" id="sub-1-1-1"><span class="sec-num">1.1.1</span>定义与 Darboux 理论</h4>
+<p>设 $R = [a,b] \times [c,d] \subset \R^2$ 为闭矩形。取 $[a,b]$ 的分划 $P_1: a = x_0 &lt; x_1 &lt; \dots &lt; x_m = b$ 与 $[c,d]$ 的分划 $P_2: c = y_0 &lt; y_1 &lt; \dots &lt; y_n = d$，称 $P = P_1 \times P_2$ 为 $R$ 的一个<strong>矩形分割</strong>，它将 $R$ 分成 $mn$ 个小闭矩形 $R_{ij} = [x_{i-1},x_i]\times[y_{j-1},y_j]$，面积记为 $\Delta\sigma_{ij} = \Delta x_i\Delta y_j$。分割的<strong>模</strong>定义为
+\[
+  \|P\| = \max_{i,j} \operatorname{diam}(R_{ij}) = \max_{i,j}\sqrt{(\Delta x_i)^2 + (\Delta y_j)^2}.
+\]</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.1<span class="env-title">（二重 Riemann 积分）</span></div>
+<p>设 $f: R \to \R$。若存在常数 $I \in \R$，使得对任意 $\varepsilon &gt; 0$，存在 $\delta &gt; 0$，只要 $\|P\| &lt; \delta$，对任意选点 $\xi_{ij} \in R_{ij}$ 都有
+  \[
+    \left| \sum_{i=1}^m \sum_{j=1}^n f(\xi_{ij})\,\Delta\sigma_{ij} - I \right| &lt; \varepsilon,
+  \]
+  则称 $f$ 在 $R$ 上 <strong>Riemann 可积</strong>，记作 $f \in \mathcal{R}(R)$，称 $I = \iint_R f(x,y)\dd x\dd y$ 为 $f$ 在 $R$ 上的二重积分。</p>
+</div>
+<p>与一元情形相同，可积函数必在 $R$ 上<strong>有界</strong>。对有界函数 $f: R \to \R$，在每个子矩形 $R_{ij}$ 上记
+\[
+  M_{ij} = \sup_{R_{ij}} f, \qquad m_{ij} = \inf_{R_{ij}} f, \qquad \omega_{ij} = M_{ij} - m_{ij} \quad (\text{振幅}),
+\]
+定义 <strong>Darboux 上和与下和</strong>：
+\[
+  S(P) = \sum_{i,j} M_{ij}\Delta\sigma_{ij}, \qquad s(P) = \sum_{i,j} m_{ij}\Delta\sigma_{ij},
+\]
+以及<strong>上积分与下积分</strong>：
+\[
+  S(f) = \inf_P S(P), \qquad s(f) = \sup_P s(P).
+\]
+加细分割时上和不增、下和不减；对任意两个分割 $P, P'$，考虑共同加细 $P \cup P'$ 可知 $s(P) \le S(P')$，从而总有 $s(f) \le S(f)$。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.2<span class="env-title">（Darboux 定理）</span></div>
+<p>设 $f$ 在闭矩形 $R$ 上有界，则
+  \[
+    \lim_{\|P\|\to 0} S(P) = S(f), \qquad \lim_{\|P\|\to 0} s(P) = s(f).
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>仅证上和（下和同理）。设 $|f| \le M$。任给 $\varepsilon &gt; 0$，取分割 $P_0$ 使 $S(P_0) &lt; S(f) + \varepsilon/2$。设 $P_0$ 含 $k$ 条内部网格线，每条长度不超过 $L = \max\{b-a, d-c\}$。对任意分割 $P$，将 $P$ 的小矩形分为两类：</p>
+<ol>
+<li>
+完全落在 $P_0$ 某个子矩形内部的：其对 $S(P)$ 的总贡献不超过 $S(P_0)$；
+</li>
+<li>
+与 $P_0$ 的内部网格线相交的：这些小矩形都落在 $P_0$ 网格线的 $\|P\|$-邻域内，总面积不超过 $2kL\|P\|$，每个点上 $M_{ij} \le M$，故对 $S(P) - S(P \cup P_0)$ 的贡献不超过 $4kML\|P\|$。
+</li>
+</ol>
+<p>因此 $S(f) \le S(P) \le S(P_0) + 4kML\|P\| &lt; S(f) + \varepsilon/2 + 4kML\|P\|$。取 $\delta = \frac{\varepsilon}{8kML}$ 即得。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.3<span class="env-title">（可积充要条件与 Riemann 判别法）</span></div>
+<p>设 $f$ 在闭矩形 $R$ 上有界，则以下四条等价：</p>
+<ol>
+<li>
+$f \in \mathcal{R}(R)$；
+</li>
+<li>
+$S(f) = s(f)$；
+</li>
+<li>
+$\forall\varepsilon &gt; 0$，$\exists$ 分割 $P$ 使 $S(P) - s(P) = \sum_{i,j} \omega_{ij}\Delta\sigma_{ij} &lt; \varepsilon$；
+</li>
+<li>
+（<strong>Riemann 定理</strong>）$\forall\varepsilon &gt; 0, \eta &gt; 0$，$\exists$ 分割 $P$，使得振幅 $\omega_{ij} \ge \varepsilon$ 的子矩形的总面积 $&lt; \eta$。
+</li>
+</ol>
+</div>
+<p>特别地，由闭矩形上连续函数的一致连续性立得：$f \in C(R) \implies f \in \mathcal{R}(R)$。</p>
+<h4 class="math-subsec" id="sub-1-1-2"><span class="sec-num">1.1.2</span>零测集与 Lebesgue 可积判别定理</h4>
+<div class="math-env is-def"><div class="math-env-head">定义 1.4<span class="env-title">（Lebesgue 零测集）</span></div>
+<p>称集合 $E \subset \R^n$ 为<strong>（Lebesgue）零测集</strong>，若对任意 $\varepsilon &gt; 0$，存在<strong>至多可数</strong>个开矩形（或闭矩形）$\{I_k\}_{k=1}^\infty$ 覆盖 $E$，使得体积之和 $\sum_{k=1}^\infty \nu(I_k) &lt; \varepsilon$。</p>
+</div>
+<p>零测集对子集和<strong>可数并</strong>封闭：若 $E_1, E_2, \dots$ 均为零测集，对每个 $E_m$ 用总测度 $&lt; \varepsilon/2^m$ 的可数个矩形覆盖，取并即得 $\bigcup_{m=1}^\infty E_m$ 为零测集。</p>
+<p>对 $f: R \to \R$ 及 $x \in R$，定义 $f$ 在 $x$ 处的<strong>点振幅</strong>：
+\[
+  \omega_f(x) = \lim_{\delta \to 0^+} \Bigl(\sup_{y \in B_\delta(x)\cap R} f(y) - \inf_{y \in B_\delta(x)\cap R} f(y)\Bigr).
+\]
+显然 $f$ 在 $x$ 处连续 $\iff \omega_f(x) = 0$。记 $D_f = \{x \in R : \omega_f(x) &gt; 0\}$ 为 $f$ 的间断点集，且 $D_f = \bigcup_{k=1}^\infty D_{1/k}$，其中 $D_\varepsilon = \{x \in R : \omega_f(x) \ge \varepsilon\}$ 为<strong>闭集</strong>（从而在闭矩形 $R$ 中是紧集）。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.5<span class="env-title">（Lebesgue 定理）</span></div>
+<p>设 $f$ 在闭矩形 $R \subset \R^n$ 上有界，则
+  \[
+    f \in \mathcal{R}(R) \iff D_f \text{ 是零测集}.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>必要性（$\Rightarrow$）</strong>：只需证对任意 $\varepsilon &gt; 0$，$D_\varepsilon$ 是零测集（因 $D_f = \bigcup_{k=1}^\infty D_{1/k}$）。任取 $\eta &gt; 0$，由 Riemann 定理存在分割 $P$ 使 $\sum_{\omega_{ij} \ge \varepsilon} \nu(R_{ij}) &lt; \eta$。将 $D_\varepsilon$ 分成两部分：落在分割网格线边界上的点（有限条线段/超平面，显然零测），以及落在子矩形内部的点（该子矩形必满足 $\omega_{ij} \ge \varepsilon$）。故 $D_\varepsilon$ 可被总体积 $&lt; \eta + \eta$ 的矩形覆盖，从而为零测集。</p>
+<p><strong>充分性（$\Leftarrow$）</strong>：任取 $\varepsilon, \eta &gt; 0$。因 $D_\varepsilon \subset D_f$ 为紧的零测集，可用<strong>有限</strong>个开矩形 $U_1, \dots, U_k$ 覆盖 $D_\varepsilon$，且 $\sum_{r=1}^k \nu(U_r) &lt; \eta$。令 $K = R \setminus \bigcup_{r=1}^k U_r$，则 $K$ 是紧集且其上处处满足 $\omega_f(x) &lt; \varepsilon$。对每个 $x \in K$ 取开邻域 $V_x$ 使 $f$ 在 $V_x \cap R$ 上振幅 $&lt; \varepsilon$；由紧性（Lebesgue 数引理）存在 $\delta &gt; 0$，使 $R$ 中任何直径 $&lt; \delta$ 且与 $K$ 相交的子矩形上振幅 $&lt; \varepsilon$。取分割 $P$ 满足 $\|P\| &lt; \delta$ 且适当加密使与 $K$ 不交的子矩形都落入 $\bigcup_{r=1}^k U_r$ 内，于是振幅 $\ge \varepsilon$ 的子矩形必全部落在 $\bigcup_{r=1}^k U_r$ 内，其总体积 $&lt; \eta$。由 Riemann 定理知 $f \in \mathcal{R}(R)$。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">注 1.6</div>
+<p>Lebesgue 定理把所有“运算保持可积性”几乎变成一句话：若 $f, g \in \mathcal{R}(R)$，则 $D_{f+g}, D_{fg}, D_{|f|} \subset D_f \cup D_g$ 仍为零测集，且有界性显然保持，故 $f+g, fg, |f| \in \mathcal{R}(R)$。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.7<span class="env-title">（习题 16.1 精选）</span></div>
+<ol>
+<li>
+<strong>分离变量</strong>：若 $f \in \mathcal{R}([a,b])$，$g \in \mathcal{R}([c,d])$，则 $h(x,y) = f(x)g(y) \in \mathcal{R}([a,b]\times[c,d])$，且 $\iint_R f(x)g(y)\dd x\dd y = \bigl(\int_a^b f(x)\dd x\bigr)\bigl(\int_c^d g(y)\dd y\bigr)$。
+</li>
+<li>
+<strong>单调函数</strong>：若 $f(x,y)$ 在 $R=[a,b]\times[c,d]$ 上关于 $x$、关于 $y$ 均单调不减，则 $f \in \mathcal{R}(R)$。
+</li>
+<li>
+<strong>连续外复合</strong>：若 $\varphi \in \mathcal{R}(R)$ 且值域落在闭区间 $[m,M]$ 内，$f \in C([m,M])$，则 $f \circ \varphi \in \mathcal{R}(R)$。（注意：反过来外层仅可积、内层连续时未必可积！）
+</li>
+<li>
+<strong>差变量函数</strong>：若 $f \in \mathcal{R}([-a,a])$，则 $g(x,y) = f(x-y) \in \mathcal{R}([0,a]\times[0,a])$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(1) 构造矩形分割 $P = P_1 \times P_2$，Riemann 和直接因子分解，取极限即得。(2) 取 $n \times n$ 等分网格，按对角线 $i-j = c$ 分组求和，每条斜线上 $\sum (M_{ij}-m_{ij}) \le f(b,d)-f(a,c)$（相邻斜对角单调伸缩），共有 $2n-1$ 条斜线，故 $S(P)-s(P) \le \frac{(b-a)(d-c)}{n^2}(2n-1)[f(b,d)-f(a,c)] \to 0$。(3) 由 $f$ 连续知 $D_{f\circ\varphi} \subset D_\varphi$ 为零测集，且 $f\circ\varphi$ 有界，由 Lebesgue 定理即得。(4) 若 $f$ 间断点集 $D_f \subset [-a,a]$ 是一维零测集，则 $D_g \subset \{(x,y) : x-y \in D_f\}$ 可被总面积任意小的斜带覆盖，为二维零测集。 $\square$</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-1-2"><span class="sec-num">1.2</span>多重积分及其基本性质</h3>
+<p>将 § 16.1 的定义与 Lebesgue 定理原样推广至 $n$ 维闭矩形 $I = \prod_{k=1}^n [a_k, b_k]$ 后，我们进一步在一般的有界集合 $A \subset \R^n$ 上定义积分。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.8<span class="env-title">（Jordan 可测集与容积）</span></div>
+<p>设 $A \subset \R^n$ 有界，取包含 $A$ 的闭矩形 $I$，定义 $A$ 的特征函数 $\chi_A(x)$（$x \in A$ 时为 $1$，否则为 $0$）。若 $\chi_A \in \mathcal{R}(I)$，则称 $A$ 为 <strong>Jordan 可测集</strong>（或求积集），称
+  \[
+    \nu(A) = \int_I \chi_A(x)\dd x
+  \]
+  为 $A$ 的<strong>容积</strong>（$n=2$ 称面积，$n=3$ 称体积）。此定义与所取闭矩形 $I$ 无关。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.9<span class="env-title">（Jordan 可测的边界刻画）</span></div>
+<p>有界集 $A \subset \R^n$ 是 Jordan 可测的 $\iff$ 其边界 $\partial A$ 是零测集。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>$\chi_A$ 的间断点集恰好是 $\partial A$，直接应用 Lebesgue 定理即得。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">注 1.10</div>
+<p>注意 <strong>Jordan 零测集</strong>（即 $\nu(A)=0$）与 <strong>Lebesgue 零测集</strong>的区别：</p>
+<ul>
+<li>
+$A$ 是 Jordan 零测集 $\iff$ $\forall\varepsilon&gt;0$，存在<strong>有限</strong>个矩形覆盖 $A$ 且总体积 $&lt; \varepsilon$ $\iff$ 闭包 $\overline{A}$ 是 Lebesgue 零测集。
+</li>
+<li>
+反例：$\Q \cap [0,1]$ 是 Lebesgue 零测集，但 $\partial(\Q\cap[0,1])=[0,1]$ 非零测，故它<strong>不是</strong> Jordan 可测集。
+</li>
+<li>
+任何有界紧的 Lebesgue 零测集自动是 Jordan 零测集（有限覆盖定理）。
+</li>
+</ul>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 1.11<span class="env-title">（一般有界集上的重积分）</span></div>
+<p>设 $A \subset \R^n$ 为 Jordan 可测集，$f: A \to \R$ 有界。定义其<strong>零延拓</strong>
+  \[
+    f_A(x) = \begin{cases} f(x), &amp; x \in A, \\ 0, &amp; x \notin A. \end{cases}
+  \]
+  取包含 $A$ 的闭矩形 $I$，若 $f_A \in \mathcal{R}(I)$，则称 $f$ 在 $A$ 上可积，记作 $f \in \mathcal{R}(A)$，并定义 $\int_A f(x)\dd x = \int_I f_A(x)\dd x$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.12<span class="env-title">（Jordan 可测集上的 Lebesgue 判别法与基本性质）</span></div>
+<p>设 $A, B \subset \R^n$ 为 Jordan 可测集，$f, g \in \mathcal{R}(A)$：</p>
+<ol>
+<li>
+$f \in \mathcal{R}(A) \iff f$ 在 $A$ 上的间断点集 $D_f$ 是零测集（因 $D_{f_A} \subset D_f \cup \partial A$）；
+</li>
+<li>
+<strong>线性、保序与绝对值</strong>：$\alpha f + \beta g, |f|, fg \in \mathcal{R}(A)$；$\bigl|\int_A f\bigr| \le \int_A |f|$；
+</li>
+<li>
+<strong>容斥与区域可加性</strong>：$A\cup B, A\cap B, A\setminus B$ 仍 Jordan 可测，且 $\nu(A\cup B) = \nu(A) + \nu(B) - \nu(A\cap B)$。若 $\nu(A\cap B) = 0$，则 $\int_{A\cup B} f = \int_A f + \int_B f$；
+</li>
+<li>
+<strong>积分中值定理</strong>：若 $m \le f \le M$ 且 $g \ge 0$，则 $\exists\,\mu \in [m,M]$ 使 $\int_A fg = \mu\int_A g$；若 $A$ 连通且 $f \in C(A)$，则 $\exists\,\xi \in A$ 使 $\int_A fg = f(\xi)\int_A g$。
+</li>
+</ol>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.13<span class="env-title">（习题 16.2 精选）</span></div>
+<ol>
+<li>
+<strong>正函数积分严格为正</strong>：若 $A$ 为 Jordan 可测集且 $\nu(A) &gt; 0$，$f \in \mathcal{R}(A)$ 且在 $A$ 上处处 $f(x) &gt; 0$，则 $\int_A f(x)\dd x &gt; 0$。
+</li>
+<li>
+<strong>变分法基本引理（零积分判零）</strong>：若 $f \in C(D)$（$D$ 为开区域），且对任意紧支连续函数 $\varphi \in C_c(D)$（或任意包含在 $D$ 内的闭球 $B$）都有 $\int_D f\varphi = 0$，则 $f \equiv 0$。
+</li>
+<li>
+<strong>连续点的平均极限</strong>：若 $f \in \mathcal{R}(B_R(0))$ 且在原点 $0$ 连续，则
+    \[
+      \lim_{r\to 0^+} \frac{1}{\nu(B_r(0))} \int_{B_r(0)} f(x)\dd x = f(0).
+    \]
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(1) 因 $\nu(A) &gt; 0$ 而 $D_f \cup \partial A$ 为零测集，故 $A^\circ \setminus D_f$ 非空（非零测集不能被零测集覆盖）。取其中一点 $x_0$，则 $f$ 在 $x_0$ 连续且 $f(x_0) &gt; 0$，存在闭球 $B_\delta(x_0) \subset A$ 使其上 $f \ge f(x_0)/2 &gt; 0$，于是 $\int_A f \ge \frac{f(x_0)}{2}\nu(B_\delta(x_0)) &gt; 0$。
+  (2) 若 $\exists\,x_0 \in D$ 使 $f(x_0) &gt; 0$，由连续性在小球 $B_\delta(x_0) \subset D$ 上 $f &gt; 0$，取支集在 $B_\delta(x_0)$ 内的非负非零连续函数 $\varphi$ 即得矛盾。
+  (3) 任取 $\varepsilon &gt; 0$，取 $\delta &gt; 0$ 使 $\|x\| &lt; \delta$ 时 $|f(x)-f(0)| &lt; \varepsilon$，对 $0 &lt; r &lt; \delta$ 直接估值 $\bigl|\frac{1}{\nu(B_r)}\int_{B_r}(f(x)-f(0))\dd x\bigr| \le \varepsilon$。 $\square$</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-1-3"><span class="sec-num">1.3</span>重积分化为累次积分计算</h3>
+<p>设 $I = I_1 \times I_2 \subset \R^p \times \R^q$ 为闭矩形，$f: I \to \R$ 有界。固定 $x \in I_1$，令 $f_x(y) = f(x,y)$，记其关于 $y \in I_2$ 的下积分与上积分分别为
+\[
+  \underline{\Phi}(x) = \underline{\int_{I_2}} f(x,y)\dd y, \qquad \overline{\Phi}(x) = \overline{\int_{I_2}} f(x,y)\dd y.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.14<span class="env-title">（Fubini 型累次积分定理）</span></div>
+<p>若 $f \in \mathcal{R}(I_1 \times I_2)$，则 $\underline{\Phi}(x)$ 与 $\overline{\Phi}(x)$ 都在 $I_1$ 上可积，且
+  \[
+    \int_{I_1} \underline{\Phi}(x)\dd x = \int_{I_1} \overline{\Phi}(x)\dd x = \int_{I_1 \times I_2} f(x,y)\dd x\dd y.
+  \]
+  特别地，若对每个 $x \in I_1$（或除去一个 $I_1$ 中的零测集），切片积分 $\int_{I_2} f(x,y)\dd y$ 存在，则它作为 $x$ 的函数在 $I_1$ 上可积，且
+  \[
+    \int_{I_1\times I_2} f(x,y)\dd x\dd y = \int_{I_1} \dd x \int_{I_2} f(x,y)\dd y.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>取 $I_1$ 的分割 $P_1 = \{I_{1,i}\}$ 与 $I_2$ 的分割 $P_2 = \{I_{2,j}\}$，构成 $I$ 的分割 $P = P_1 \times P_2$。对任意 $x \in I_{1,i}$，在每个 $I_{2,j}$ 上都有
+  \[
+    \inf_{I_{1,i}\times I_{2,j}} f \le \inf_{y\in I_{2,j}} f(x,y) \le \sup_{y\in I_{2,j}} f(x,y) \le \sup_{I_{1,i}\times I_{2,j}} f.
+  \]
+  对 $j$ 求和得 $\sum_j m_{ij}\nu(I_{2,j}) \le \underline{\Phi}(x) \le \overline{\Phi}(x) \le \sum_j M_{ij}\nu(I_{2,j})$。再对 $x \in I_{1,i}$ 取下/上确界并对 $i$ 求和，立得
+  \[
+    s(f; P) \le s(\underline{\Phi}; P_1) \le S(\underline{\Phi}; P_1) \le S(\overline{\Phi}; P_1) \le S(f; P).
+  \]
+  因 $f \in \mathcal{R}(I)$，令 $S(f;P) - s(f;P) \to 0$ 即得 $\underline{\Phi}, \overline{\Phi} \in \mathcal{R}(I_1)$ 且积分均等于 $\int_I f$。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 1.15<span class="env-title">（投影法与切片法）</span></div>
+<p>设 $A \subset \R^p \times \R^q$ 为 Jordan 可测集，$A_1$ 为 $A$ 在 $\R^p$ 上的投影（假设 Jordan 可测），对每个 $x \in A_1$ 记截面 $A_x = \{y \in \R^q : (x,y) \in A\}$。若 $f \in \mathcal{R}(A)$ 且每个截面上的积分 $\int_{A_x} f(x,y)\dd y$ 存在，则
+  \[
+    \int_A f(x,y)\dd x\dd y = \int_{A_1} \dd x \int_{A_x} f(x,y)\dd y.
+  \]</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 1.16<span class="env-title">（$n$ 维单纯形的容积）</span></div>
+<p>设 $\Delta_n(a) = \{(x_1,\dots,x_n) \in \R^n : x_i \ge 0,\; \sum_{i=1}^n x_i \le a\}$（$a &gt; 0$）。用切片法按 $x_n \in [0,a]$ 切片，截面为 $\Delta_{n-1}(a-x_n)$，由归纳法：
+  \[
+    \nu(\Delta_n(a)) = \int_0^a \nu(\Delta_{n-1}(a-x_n))\dd x_n = \int_0^a \frac{(a-t)^{n-1}}{(n-1)!}\dd t = \frac{a^n}{n!}.
+  \]</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.17<span class="env-title">（习题 16.3 精选）</span></div>
+<ol>
+<li>
+<strong>Cauchy–Schwarz 不等式的重积分证法</strong>：对 $f,g \in \mathcal{R}([a,b])$，展开非负二重积分
+    \[
+      0 \le \iint_{[a,b]^2} \bigl(f(x)g(y) - f(y)g(x)\bigr)^2 \dd x\dd y = 2\Bigl(\int_a^b f^2\Bigr)\Bigl(\int_a^b g^2\Bigr) - 2\Bigl(\int_a^b fg\Bigr)^2.
+    \]
+</li>
+<li>
+<strong>Dirichlet 换序公式</strong>：若 $f \in C([a,b])$，则
+    \[
+      \int_a^b \dd x \int_a^x f(y)\dd y = \int_a^b (b-y)f(y)\dd y.
+    \]
+</li>
+<li>
+<strong>对称单纯形积分</strong>：若 $f \in C([a,b])$，则
+    \[
+      \int_a^b f(x_1)\dd x_1 \int_a^{x_1} f(x_2)\dd x_2 \cdots \int_a^{x_{n-1}} f(x_n)\dd x_n = \frac{1}{n!}\Bigl(\int_a^b f(x)\dd x\Bigr)^n.
+    \]
+    （提示：$[a,b]^n$ 按坐标全序 $x_{\sigma(1)} \ge \dots \ge x_{\sigma(n)}$ 拆成 $n!$ 个全等区域，由对称性每个区域积分相等。）
+</li>
+<li>
+<strong>反例警示</strong>：两个累次积分都存在且相等，<strong>不能</strong>推出二重积分存在；反之二重积分存在时，某条切片上的一元积分也可能不存在（但这样的切片最多构成零测集）。
+</li>
+<li>
+<strong>曲边梯形的 Jordan 可测性</strong>：设 $f: [a,b] \to [0,\infty)$ 有界，记 $A_f = \{(x,y) : a \le x \le b,\; 0 \le y \le f(x)\}$，则 $A_f$ 为 Jordan 可测集 $\iff f \in \mathcal{R}([a,b])$，且此时 $\nu(A_f) = \int_a^b f(x)\dd x$。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-1-4"><span class="sec-num">1.4</span>重积分的变量替换</h3>
+<h4 class="math-subsec" id="sub-1-4-1"><span class="sec-num">1.4.1</span>仿射变换与球体容积</h4>
+<div class="math-env is-thm"><div class="math-env-head">引理 1.18<span class="env-title">（线性变换的体积伸缩）</span></div>
+<p>设 $Q \in GL(n,\R)$ 为可逆 $n \times n$ 矩阵，$f \in \mathcal{R}(\R^n)$ 具有紧支集，则
+  \[
+    \int_{\R^n} f(Qx)\dd x = \frac{1}{|\det Q|}\int_{\R^n} f(y)\dd y.
+  \]
+  特别地，对任意 Jordan 可测集 $S \subset \R^n$ 及仿射变换 $\varphi(x) = Qx + b$，有 $\nu(\varphi(S)) = |\det Q|\,\nu(S)$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>每个可逆矩阵都可分解为有限个初等矩阵的乘积（交换两行、某行乘非零常数 $c$、某行加另一行的倍数），故只需对三类初等矩阵验证：</p>
+<ul>
+<li>
+交换坐标：由 Fubini 定理积分不变，且 $|\det| = 1$；
+</li>
+<li>
+单坐标伸缩 $x_k \mapsto c x_k$：按 $x_k$ 累次积分用一元换元，得因子 $1/|c| = 1/|\det|$；
+</li>
+<li>
+错切 $x_1 \mapsto x_1 + c x_2$：固定 $x_2,\dots,x_n$ 先对 $x_1$ 积分，利用平移不变性积分不变，且 $|\det| = 1$。
+</li>
+</ul>
+<p>由复合及 $\det(AB) = \det A\det B$ 即证。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">例 1.19<span class="env-title">（$n$ 维单位球体容积 $\omega_n$）</span></div>
+<p>记 $B^n(r) = \{x \in \R^n : \|x\| \le r\}$，由伸缩性 $\nu(B^n(r)) = \omega_n r^n$，其中 $\omega_n = \nu(B^n(1))$。用极坐标切 $(x_1, x_2)$ 平面：
+  \[
+    \omega_n = \iint_{x_1^2+x_2^2 \le 1} \nu\bigl(B^{n-2}(\sqrt{1-x_1^2-x_2^2})\bigr)\dd x_1\dd x_2 = \omega_{n-2}\int_0^{2\pi}\dd\theta\int_0^1 (1-r^2)^{\frac{n-2}{2}} r\dd r = \frac{2\pi}{n}\omega_{n-2}.
+  \]
+  结合 $\omega_1 = 2, \omega_2 = \pi$，递推得
+  \[
+    \omega_{2k} = \frac{\pi^k}{k!}, \qquad \omega_{2k-1} = \frac{2^k\pi^{k-1}}{(2k-1)!!}, \qquad \text{统一记作 } \omega_n = \frac{\pi^{n/2}}{\Gamma(n/2+1)}.
+  \]</p>
+</div>
+<h4 class="math-subsec" id="sub-1-4-2"><span class="sec-num">1.4.2</span>一般 $C^1$ 微分同胚的变量替换公式</h4>
+<div class="math-env is-thm"><div class="math-env-head">定理 1.20<span class="env-title">（重积分变量替换定理）</span></div>
+<p>设 $U, V \subset \R^n$ 为开集，$\varphi: U \to V$ 为 $C^1$ 微分同胚（即 $\varphi \in C^1(U,V)$ 为双射且 $\det J\varphi(x) \neq 0$）。若 $S \subset U$ 是紧的 Jordan 可测集（或更一般地，$\overline{S} \subset U$ 为 Jordan 可测集），$f \in \mathcal{R}(\varphi(S))$，则
+  \[
+    \int_{\varphi(S)} f(y)\dd y = \int_S f(\varphi(x))\,|\det J\varphi(x)|\dd x.
+  \]</p>
+</div>
+<p>\begin{keyidea}[变量替换定理的证明骨架]</p>
+<ol>
+<li>
+<strong>局部线性化上界</strong>：对小立方体 $C$（中心 $a$），令 $L = J\varphi(a)$，考虑 $\psi(x) = L^{-1}(\varphi(x)-\varphi(a))$，则 $J\psi(a) = I$。当 $C$ 充分小时，$\psi(C)$ 落在放大 $(1+\varepsilon)$ 倍的立方体中，故由仿射变换引理：
+    \[
+      \nu(\varphi(C)) = |\det L|\,\nu(\psi(C)) \le (1+\varepsilon)^n |\det J\varphi(a)|\,\nu(C).
+    \]
+</li>
+<li>
+<strong>单侧积分不等式</strong>：先设 $f \ge 0$ 且连续（或用上和逼近），将 $S$ 剖分为极细的小立方体 $C_i$，对每一块应用上述上界并求和，令网格趋于 $0$ 得
+    \[
+      \int_{\varphi(S)} f(y)\dd y \le \int_S f(\varphi(x))\,|\det J\varphi(x)|\dd x.
+    \]
+</li>
+<li>
+<strong>逆映射对称性</strong>：对 $\varphi^{-1}: \varphi(U) \to U$ 及函数 $g(x) = f(\varphi(x))|\det J\varphi(x)|$ 再次应用上述单侧不等式，利用 $|\det J(\varphi^{-1})(y)| = |\det J\varphi(\varphi^{-1}(y))|^{-1}$ 即得反向不等式，从而等号成立！
+</li>
+</ol>
+<p>\end{keyidea}</p>
+<div class="math-env is-def"><div class="math-env-head">注 1.21<span class="env-title">（边界退化的实用放宽）</span></div>
+<p>在实际计算（如极坐标 $r=0$ 或球坐标 $\theta = 0,\pi$）中，变换在某个<strong>零测集</strong> $Z$ 上可能不是单射或 $\det J\varphi = 0$。由于零测集不影响重积分值，只要 $\varphi$ 在 $S \setminus Z$ 上是 $C^1$ 微分同胚且 $Z, \varphi(Z)$ 均为零测集，变量替换公式依然成立。</p>
+</div>
+<h4 class="math-subsec" id="sub-1-4-3"><span class="sec-num">1.4.3</span>常用坐标系速查</h4>
+<div class="math-center">
+<p>\renewcommand{\arraystretch}{1.25}
+\resizebox{\textwidth}{!}{</p>
+<table class="math-table"><tr><td><strong>坐标系</strong></td><td><strong>变换公式</strong></td><td><strong>Jacobi 行列式 $|\det J\varphi|$</strong></td></tr><tr><td>极坐标 ($\R^2$)</td><td>$x = r\cos\theta,\; y = r\sin\theta$</td><td>$r$</td></tr><tr><td>柱面坐标 ($\R^3$)</td><td>$x = r\cos\theta,\; y = r\sin\theta,\; z = z$</td><td>$r$</td></tr><tr><td>球面坐标 ($\R^3$)</td><td>$x = r\sin\theta\cos\phi,\; y = r\sin\theta\sin\phi,\; z = r\cos\theta$</td><td>$r^2\sin\theta$</td></tr><tr><td>$n$ 维球坐标 ($\R^n$)</td><td>$x_1 = r\cos\theta_1,\; x_k = r\sin\theta_1\cdots\sin\theta_{k-1}\cos\theta_k,\;\dots$</td><td>$r^{n-1}\sin^{n-2}\theta_1\cdots\sin\theta_{n-2}$</td></tr></table>
+<p>}</p>
+</div>
+<p>其中 $n$ 维球坐标中 $\theta_1,\dots,\theta_{n-2} \in [0,\pi]$，$\theta_{n-1} \in [0,2\pi]$，角度部分的积分为
+\[
+  \int \sin^{n-2}\theta_1\cdots\sin\theta_{n-2}\dd\theta_1\cdots\dd\theta_{n-1} = n\omega_n = \frac{2\pi^{n/2}}{\Gamma(n/2)},
+\]
+恰好是 $n$ 维单位球面 $S^{n-1}$ 的 $(n-1)$ 维面积！因此对径向函数 $f(\|x\|)$ 有极其实用的<strong>球壳积分公式</strong>：
+\[
+  \int_{B^n(R)} f(\|x\|)\dd x = n\omega_n \int_0^R f(r)\,r^{n-1}\dd r.
+\]</p>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.22<span class="env-title">（习题 16.4 精选）</span></div>
+<ol>
+<li>
+<strong>$C^1$ 映射保零测集</strong>：若 $\varphi \in C^1(U, \R^n)$ 且 $Z \subset U$ 是零测集，则 $\varphi(Z)$ 也是零测集。（证法：将 $U$ 写成可数个紧立方体之并，在每个紧块上 $\varphi$ 是 Lipschitz 的，边长放大不超过 $L$ 倍，体积放大不超过 $L^n$ 倍。）
+</li>
+<li>
+<strong>正交旋转降维</strong>：设 $a = (a_1,\dots,a_n) \neq 0$，$f \in C([-\|a\|,\|a\|])$，则
+    \[
+      \int_{B^n(1)} f(a\cdot x)\dd x = \omega_{n-1}\int_{-1}^1 f(\|a\|u)\,(1-u^2)^{\frac{n-1}{2}}\dd u.
+    \]
+    （提示：取正交矩阵 $Q$ 使 $Qe_1 = a/\|a\|$，作正交变换 $x = Qy$，则 $a\cdot x = \|a\|y_1$ 且 $|\det Q| = 1$。）
+</li>
+<li>
+<strong>列正交矩阵与 $n$ 维球坐标</strong>：若矩阵 $A = (v_1, \dots, v_n)$ 的列向量两两正交，则 $|\det A| = \prod_{i=1}^n \|v_i\|$（因 $A^\mathrm{T}A = \operatorname{diag}(\|v_1\|^2,\dots,\|v_n\|^2)$）。直接计算球坐标的偏导向量长度即立得 $|\det J\varphi| = r^{n-1}\sin^{n-2}\theta_1\cdots\sin\theta_{n-2}$。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-1-5"><span class="sec-num">1.5</span>重积分的应用和推广</h3>
+<h4 class="math-subsec" id="sub-1-5-1"><span class="sec-num">1.5.1</span>Jordan 穷竭与广义重积分</h4>
+<p>称 $A \subset \R^n$ 为<strong>容许集</strong>，若其边界 $\partial A$ 为零测集。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 1.23<span class="env-title">（Jordan 穷竭与广义重积分）</span></div>
+<p>设 $A \subset \R^n$ 为容许集。称一列 Jordan 可测集 $\{D_k\}_{k=1}^\infty$ 为 $A$ 的一个 <strong>Jordan 穷竭</strong>，若：</p>
+<ol>
+<li>
+$D_1 \subset D_2 \subset \dots \subset A$ 且 $\bigcup_{k=1}^\infty D_k = A$（或除去零测集）；
+</li>
+<li>
+对 $A$ 的任意有界子集 $K$（在瑕积分情形为远离瑕点的紧子集），存在 $N$ 使 $K \subset D_N$。
+</li>
+</ol>
+<p>若 $f \ge 0$ 在每个 $D_k$ 上可积，定义 $\int_A f = \sup_k \int_{D_k} f = \lim_{k\to\infty}\int_{D_k} f \in [0,+\infty]$（此值与穷竭 $\{D_k\}$ 的选取无关）。对一般变号函数 $f$，记 $f^+ = \max\{f,0\}$，$f^- = \max\{-f,0\}$；当且仅当 $\int_A |f| &lt; +\infty$（即 $\int_A f^+ &lt; \infty$ 且 $\int_A f^- &lt; \infty$）时，称广义重积分<strong>收敛</strong>，并定义
+  \[
+    \int_A f(x)\dd x = \int_A f^+(x)\dd x - \int_A f^-(x)\dd x.
+  \]</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">注 1.24<span class="env-title">（多元与一元广义积分的本质区别）</span></div>
+<p>一元广义积分允许“条件收敛”（如 $\int_0^\infty \frac{\sin x}{x}\dd x$），因为实轴上只有向 $+\infty$ 一种标准穷竭 $[0, R]$。而高维空间中穷竭形状千变万化，若 $\int_A |f| = +\infty$，则不同穷竭的极限可能不同甚至不存在！因此高维广义重积分<strong>收敛等价于绝对收敛</strong>。</p>
+</div>
+<h4 class="math-subsec" id="sub-1-5-2"><span class="sec-num">1.5.2</span>幂函数判别法与高斯积分</h4>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.25<span class="env-title">（幂函数收敛基准）</span></div>
+<ol>
+<li>
+<strong>无穷远型</strong>：$\int_{\|x\|\ge 1} \|x\|^{-p}\dd x$ 收敛 $\iff p &gt; n$；
+</li>
+<li>
+<strong>原点瑕积分</strong>：$\int_{0 &lt; \|x\| \le 1} \|x\|^{-p}\dd x$ 收敛 $\iff p &lt; n$。
+</li>
+</ol>
+<p>（由球壳公式化为 $n\omega_n \int r^{n-1-p}\dd r$ 立得。）</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 1.26<span class="env-title">（高斯积分与正定二次型高斯积分）</span></div>
+<ol>
+<li>
+<strong>标准高斯积分</strong>：用正方形 $[-R,R]^2$ 与圆盘 $B_R$ 两种穷竭比较，因被积函数 $\ee^{-(x^2+y^2)} &gt; 0$，得
+    \[
+      \Bigl(\int_{-\infty}^\infty \ee^{-x^2}\dd x\Bigr)^2 = \iint_{\R^2} \ee^{-(x^2+y^2)}\dd x\dd y = 2\pi \int_0^\infty r\ee^{-r^2}\dd r = \pi \implies \int_{-\infty}^\infty \ee^{-x^2}\dd x = \sqrt{\pi}.
+    \]
+    进而在 $\R^n$ 中 $\int_{\R^n}\ee^{-\|x\|^2}\dd x = \pi^{n/2}$；另一方面用 $n$ 维球壳公式得 $n\omega_n \int_0^\infty r^{n-1}\ee^{-r^2}\dd r = \frac{n\omega_n}{2}\Gamma(n/2) = \omega_n\Gamma(n/2+1)$，由此直接导出 $\omega_n = \frac{\pi^{n/2}}{\Gamma(n/2+1)}$！
+</li>
+<li>
+<strong>正定二次型</strong>：设 $P$ 为 $n$ 阶实对称正定矩阵，存在正交阵 $Q$ 使 $Q^\mathrm{T}PQ = \operatorname{diag}(\lambda_1,\dots,\lambda_n)$（$\lambda_i &gt; 0$）。作替换 $x = Qy$ 得
+    \[
+      \int_{\R^n} \ee^{-x^\mathrm{T}Px}\dd x = \prod_{i=1}^n \int_{-\infty}^\infty \ee^{-\lambda_i y_i^2}\dd y_i = \prod_{i=1}^n \sqrt{\frac{\pi}{\lambda_i}} = \frac{\pi^{n/2}}{\sqrt{\det P}}.
+    \]
+</li>
+</ol>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 1.27<span class="env-title">（Newton 球壳引力定理）</span></div>
+<p>均匀球壳对壳外质点的万有引力等同于全部质量集中在球心，对壳内任意质点的引力恒为零。证明核心是取球坐标以质点所在射线为极轴，令 $u = \sqrt{r^2 + a^2 - 2ar\cos\theta}$ 换元积分。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 1.28<span class="env-title">（习题 16.5 精选：含线性项的高斯积分）</span></div>
+<p>设 $A$ 为 $n$ 阶实对称正定矩阵，$b \in \R^n$，则
+  \[
+    \int_{\R^n} \ee^{-x^\mathrm{T}Ax + b\cdot x}\dd x = \frac{\pi^{n/2}}{\sqrt{\det A}}\,\ee^{\frac{1}{4}b^\mathrm{T}A^{-1}b}.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>配方：$x^\mathrm{T}Ax - b\cdot x = \bigl(x - \tfrac{1}{2}A^{-1}b\bigr)^\mathrm{T}A\bigl(x - \tfrac{1}{2}A^{-1}b\bigr) - \frac{1}{4}b^\mathrm{T}A^{-1}b$。作平移 $y = x - \frac{1}{2}A^{-1}b$ 即化为正定二次型高斯积分。 $\square$</p>
+<span class="qed">□</span></div>
+<h2 class="math-ch" id="ch-2"><span class="ch-num">CHAPTER 2</span>曲线积分与曲面积分</h2>
+<p>\begin{wenxintishi}
+本章将积分从 $\R^n$ 中的区域推广到低维几何对象（曲线与曲面），核心区分两类积分：</p>
+<ul>
+<li>
+<strong>第一型（对弧长/对面积）</strong>：被积对象是<strong>标量场</strong>，与参数定向<strong>无关</strong>，依赖几何度量（弧长元 $\dd s = \|\sigma'(t)\|\dd t$、面积元 $\dd\sigma = \sqrt{\det[(J\varphi)^\mathrm{T}J\varphi]}\dd u$）。
+</li>
+<li>
+<strong>第二型（对坐标/功与通量）</strong>：被积对象是<strong>向量场</strong>，依赖<strong>定向</strong>（反向变号），天然与第十八章的微分形式对接。
+</li>
+</ul>
+<p>此外，§ 17.1 引入的<strong>有界变差函数与 Jordan 分解定理</strong>也是第二十一章 Fourier 级数（Dirichlet–Jordan 判别法）的关键前置。
+\end{wenxintishi}</p>
+<h3 class="math-sec" id="sec-2-1"><span class="sec-num">2.1</span>第一型曲线积分与有界变差函数</h3>
+<h4 class="math-subsec" id="sub-2-1-1"><span class="sec-num">2.1.1</span>可求长曲线与有界变差函数</h4>
+<p>设 $\sigma: [\alpha,\beta] \to \R^n$ 是一条曲线。对 $[\alpha,\beta]$ 的任意分划 $P: \alpha = t_0 &lt; t_1 &lt; \dots &lt; t_k = \beta$，定义内接折线长
+\[
+  L(\sigma; P) = \sum_{i=1}^k \|\sigma(t_i) - \sigma(t_{i-1})\|.
+\]
+若 $L(\sigma) := \sup_P L(\sigma; P) &lt; +\infty$，则称 $\sigma$ 为<strong>可求长曲线</strong>，$L(\sigma)$ 为其<strong>弧长</strong>。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.1<span class="env-title">（有界变差函数）</span></div>
+<p>设 $f: [\alpha,\beta] \to \R$。称
+  \[
+    V_\alpha^\beta(f) = \sup_P \sum_{i=1}^k |f(t_i) - f(t_{i-1})|
+  \]
+  为 $f$ 在 $[\alpha,\beta]$ 上的<strong>全变差</strong>。若 $V_\alpha^\beta(f) &lt; +\infty$，则称 $f$ 为 $[\alpha,\beta]$ 上的<strong>有界变差函数</strong>，记作 $f \in BV([\alpha,\beta])$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 2.2<span class="env-title">（Jordan 刻画与 Jordan 分解定理）</span></div>
+<ol>
+<li>
+曲线 $\sigma = (\sigma_1,\dots,\sigma_n): [\alpha,\beta] \to \R^n$ 可求长 $\iff$ 每个分量 $\sigma_j \in BV([\alpha,\beta])$。
+</li>
+<li>
+<strong>全变差可加性</strong>：对任意 $\gamma \in (\alpha,\beta)$，$V_\alpha^\beta(f) = V_\alpha^\gamma(f) + V_\gamma^\beta(f)$。
+</li>
+<li>
+<strong>Jordan 分解定理</strong>：$f \in BV([\alpha,\beta]) \iff f$ 可表为两个单调不减函数之差。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(1) 由不等式 $|\sigma_j(t_i)-\sigma_j(t_{i-1})| \le \|\sigma(t_i)-\sigma(t_{i-1})\| \le \sum_{j=1}^n |\sigma_j(t_i)-\sigma_j(t_{i-1})|$ 立得。
+  (2) 将 $\gamma$ 加入任意分划只增不减，分别对 $[\alpha,\gamma]$ 与 $[\gamma,\beta]$ 取上确界即得。
+  (3) 充分性显然（单调函数全变差即端点差）。必要性：令 $v(t) = V_\alpha^t(f)$，则 $v(t)$ 单调不减；对 $t_1 &lt; t_2$，由可加性有
+  \[
+    (v(t_2) - f(t_2)) - (v(t_1) - f(t_1)) = V_{t_1}^{t_2}(f) - (f(t_2) - f(t_1)) \ge 0,
+  \]
+  故 $v(t) - f(t)$ 也单调不减，从而 $f(t) = v(t) - (v(t) - f(t))$。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.3<span class="env-title">（弧长函数与 $C^1$ 弧长公式）</span></div>
+<p>设 $\sigma: [\alpha,\beta] \to \R^n$ 连续且可求长，则弧长函数 $s(t) = L(\sigma|_{[\alpha,t]})$ 在 $[\alpha,\beta]$ 上连续且单调不减。若 $\sigma$ 分片 $C^1$，则
+  \[
+    L(\sigma) = \int_\alpha^\beta \|\sigma'(t)\|\dd t.
+  \]</p>
+</div>
+<h4 class="math-subsec" id="sub-2-1-2"><span class="sec-num">2.1.2</span>第一型曲线积分</h4>
+<div class="math-env is-def"><div class="math-env-head">定义 2.4<span class="env-title">（第一型曲线积分）</span></div>
+<p>设 $\sigma: [\alpha,\beta] \to \R^n$ 为分片 $C^1$ 曲线，$f$ 定义在 $\sigma([\alpha,\beta])$ 上，定义 $f$ 沿 $\sigma$ 的<strong>第一型曲线积分</strong>为
+  \[
+    \int_\sigma f\dd s = \int_\alpha^\beta f(\sigma(t))\,\|\sigma'(t)\|\dd t.
+  \]</p>
+</div>
+<p>若 $\tilde{\sigma} = \sigma \circ \phi$ 为任意分片 $C^1$ 重参数化（$\phi: [\tilde{\alpha},\tilde{\beta}] \to [\alpha,\beta]$ 单调满射），由一元换元公式，无论 $\phi$ 保向还是反向，都有 $\int_{\tilde{\sigma}} f\dd s = \int_\sigma f\dd s$。特别地，采用<strong>弧长参数</strong> $s \in [0, L]$ 时，$\|\sigma'(s)\| \equiv 1$。</p>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.5<span class="env-title">（习题 17.1 精选）</span></div>
+<ol>
+<li>
+<strong>连续可求长曲线的折线极限</strong>：若 $\sigma$ 连续且可求长，则 $\lim_{\|P\|\to 0} L(\sigma; P) = L(\sigma)$。（注：若不连续，极限可能不存在。）
+</li>
+<li>
+<strong>$C^1$ 函数的全变差</strong>：若 $f \in C^1([\alpha,\beta])$，则 $V_\alpha^\beta(f) = \int_\alpha^\beta |f'(t)|\dd t$。
+</li>
+<li>
+<strong>可求长曲线像为零测集</strong>：若 $n \ge 2$ 且 $\sigma: [\alpha,\beta] \to \R^n$ 连续可求长，则 $\sigma([\alpha,\beta])$ 是 $\R^n$ 中的零测集。（证法：将曲线按弧长等分为 $N$ 段，每段弧长 $L/N$，可被边长 $2L/N$ 的立方体覆盖，总体积 $N \cdot (2L/N)^n = 2^n L^n / N^{n-1} \to 0$。推论：填满正方形的 Peano 曲线必不可求长！）
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-2-2"><span class="sec-num">2.2</span>第二型曲线积分</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 2.6<span class="env-title">（第二型曲线积分）</span></div>
+<p>设 $\sigma: [\alpha,\beta] \to \R^n$ 为分片 $C^1$ 定向曲线，$F = (F_1,\dots,F_n)$ 为定义在 $\sigma$ 像上的向量场，定义 $F$ 沿 $\sigma$ 的<strong>第二型曲线积分</strong>（物理上即力场沿路径做的功）为
+  \[
+    \int_\sigma F \cdot \dd\vec{s} = \int_\sigma \sum_{i=1}^n F_i\dd x_i := \int_\alpha^\beta F(\sigma(t)) \cdot \sigma'(t)\dd t.
+  \]
+  若 $\sigma$ 为闭曲线，常记作 $\oint_\sigma F\cdot\dd\vec{s}$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.7<span class="env-title">（参数定向依赖性）</span></div>
+<p>设 $\phi: [\tilde{\alpha},\tilde{\beta}] \to [\alpha,\beta]$ 为 $C^1$ 单调双射，$\tilde{\sigma} = \sigma \circ \phi$：</p>
+<ul>
+<li>
+若 $\phi' &gt; 0$（保定向），则 $\int_{\tilde{\sigma}} F\cdot\dd\vec{s} = \int_\sigma F\cdot\dd\vec{s}$；
+</li>
+<li>
+若 $\phi' &lt; 0$（反定向，记作 $-\sigma$），则 $\int_{-\sigma} F\cdot\dd\vec{s} = -\int_\sigma F\cdot\dd\vec{s}$。
+</li>
+</ul>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 2.8<span class="env-title">（库仑静电场与势函数）</span></div>
+<p>对 $F(x) = \frac{c}{\|x\|^3}x$（$x \in \R^3\setminus\{0\}$），注意 $F = \nabla\bigl(-\frac{c}{\|x\|}\bigr)$。对任意连接 $p,q$ 且不经原点的分片 $C^1$ 曲线 $\sigma$，由微积分基本定理：
+  \[
+    \int_\sigma F\cdot\dd\vec{s} = \int_\alpha^\beta \frac{\dv}{\dv t}\Bigl(-\frac{c}{\|\sigma(t)\|}\Bigr)\dd t = \frac{c}{\|p\|} - \frac{c}{\|q\|},
+  \]
+  仅与端点有关，与路径无关。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.9<span class="env-title">（习题 17.2 精选：估值不等式）</span></div>
+<p>设 $F$ 在分片 $C^1$ 曲线 $\sigma$ 上连续，则
+  \[
+    \left|\int_\sigma F\cdot\dd\vec{s}\right| \le \int_\sigma \|F\|\dd s \le L(\sigma)\cdot \sup_{x\in\sigma}\|F(x)\|.
+  \]
+  （由 Cauchy–Schwarz 不等式 $|F(\sigma(t))\cdot\sigma'(t)| \le \|F(\sigma(t))\|\,\|\sigma'(t)\|$ 直接积分即得。）</p>
+</div>
+<h3 class="math-sec" id="sec-2-3"><span class="sec-num">2.3</span>第一型曲面积分</h3>
+<h4 class="math-subsec" id="sub-2-3-1"><span class="sec-num">2.3.1</span>曲面面积与 Gram 行列式</h4>
+<p>在 $\R^n$ 中，由线性无关向量 $v_1,\dots,v_m$ 张成的 $m$ 维平行多面体的 $m$ 维面积由 <strong>Gram 行列式</strong>给出：设 $A = (v_1,\dots,v_m) \in \R^{n\times m}$，则
+\[
+  \operatorname{Area}_m(v_1,\dots,v_m) = \sqrt{\det(A^\mathrm{T}A)} = \sqrt{\det(v_i \cdot v_j)_{1\le i,j\le m}}.
+\]
+（当 $m=2, n=3$ 时，Lagrange 恒等式给出 $\sqrt{\|v_1\|^2\|v_2\|^2 - (v_1\cdot v_2)^2} = \|v_1 \times v_2\|$。）</p>
+<div class="math-env is-def"><div class="math-env-head">定义 2.10<span class="env-title">（参数曲面面积与第一型曲面积分）</span></div>
+<p>设 $\Omega \subset \R^m$ 为有界 Jordan 可测区域，$\varphi: \overline{\Omega} \to \R^n$（$m &lt; n$）为 $C^1$ 嵌入（单射且 $J\varphi$ 满秩），记 $\Sigma = \varphi(\Omega)$。定义 $\Sigma$ 的 $m$ 维面积及标量函数 $f$ 在 $\Sigma$ 上的<strong>第一型曲面积分</strong>为
+  \[
+    \int_\Sigma f\dd\sigma := \int_\Omega f(\varphi(u))\sqrt{\det\bigl[(J\varphi(u))^\mathrm{T}J\varphi(u)\bigr]}\dd u.
+  \]</p>
+</div>
+<p>\begin{keyidea}[三维曲面面积元的三种常用形式]</p>
+<ol>
+<li>
+<strong>一般参数曲面</strong> $\varphi(u,v)$：记第一基本形式系数 $E = \|\varphi_u\|^2,\; F = \varphi_u\cdot\varphi_v,\; G = \|\varphi_v\|^2$，则
+    \[
+      \dd\sigma = \sqrt{EG - F^2}\dd u\dd v = \|\varphi_u \times \varphi_v\|\dd u\dd v.
+    \]
+</li>
+<li>
+<strong>显式图曲面</strong> $z = g(x,y)$（一般地，$\R^n$ 中超曲面 $x_n = g(x_1,\dots,x_{n-1})$）：
+    \[
+      \dd\sigma = \sqrt{1 + g_x^2 + g_y^2}\dd x\dd y \qquad \Bigl(\text{一般维数：}\sqrt{1 + \|\nabla g\|^2}\dd x_1\cdots\dd x_{n-1}\Bigr).
+    \]
+</li>
+<li>
+<strong>球面坐标</strong>（半径 $a$）：$\dd\sigma = a^2\sin\theta\dd\theta\dd\phi$。
+</li>
+</ol>
+<p>\end{keyidea}</p>
+<div class="math-env is-def"><div class="math-env-head">注 2.11<span class="env-title">（Schwarz 灯笼警示）</span></div>
+<p>与曲线不同，曲面面积<strong>不能</strong>简单定义为“所有内接多面体表面积的上确界”：对有限高度的圆柱面，适当地沿纵横加密内接三角面片（Schwarz 灯笼），内接多面体面积可趋于 $+\infty$！因此必须用切平面（一阶导数）来定义曲面面积。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 2.12<span class="env-title">（习题 17.3 精选）</span></div>
+<ol>
+<li>
+<strong>参数无关性</strong>：若 $\tilde{\varphi} = \varphi \circ \psi$（$\psi$ 为 $C^1$ 微分同胚），由链式法则 $J\tilde{\varphi} = J\varphi\cdot J\psi$，从而 $\sqrt{\det[(J\tilde{\varphi})^\mathrm{T}J\tilde{\varphi}]} = \sqrt{\det[(J\varphi)^\mathrm{T}J\varphi]}\,|\det J\psi|$，配合重积分变量替换知第一型曲面积分与参数选取无关。
+</li>
+<li>
+<strong>$n$ 维球面面积</strong>：半径为 $a$ 的球面 $S^{n-1}(a) \subset \R^n$ 的 $(n-1)$ 维面积为 $n\omega_n a^{n-1} = \frac{2\pi^{n/2}}{\Gamma(n/2)}a^{n-1}$。
+</li>
+<li>
+<strong>球面 Poisson 公式</strong>：对单位球面 $S^2$、非零向量 $(\alpha,\beta,\gamma)$ 与连续函数 $f$，有
+    \[
+      \iint_{S^2} f(\alpha x + \beta y + \gamma z)\dd\sigma = 2\pi \int_{-1}^1 f\bigl(u\sqrt{\alpha^2+\beta^2+\gamma^2}\bigr)\dd u.
+    \]
+    （提示：作正交旋转使 $(\alpha,\beta,\gamma)$ 沿 $z$ 轴，再令 $u = \cos\theta$。）
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-2-4"><span class="sec-num">2.4</span>第二型曲面积分</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 2.13<span class="env-title">（定向曲面与第二型曲面积分（通量））</span></div>
+<p>设 $\Sigma \subset \R^3$ 为光滑可定向曲面，给定连续单位法向量场 $n = (n_1, n_2, n_3)$（即选定曲面的一侧）。向量场 $X = (P, Q, R)$ 穿过 $\Sigma$ 的<strong>第二型曲面积分</strong>（通量）定义为
+  \[
+    \iint_\Sigma X \cdot n\dd\sigma = \iint_\Sigma P\dd y\wedge\dd z + Q\dd z\wedge\dd x + R\dd x\wedge\dd y.
+  \]</p>
+</div>
+<p>若 $\varphi: \Omega \to \Sigma$ 是与所选法向量 $n$ <strong>相容</strong>的 $C^1$ 参数化（即 $\varphi_u \times \varphi_v$ 与 $n$ 同向），则 $n\dd\sigma = (\varphi_u \times \varphi_v)\dd u\dd v$，写成分量即为
+\[
+  \iint_\Sigma X\cdot n\dd\sigma = \iint_\Omega \left(
+    P\frac{\partial(y,z)}{\partial(u,v)} + Q\frac{\partial(z,x)}{\partial(u,v)} + R\frac{\partial(x,y)}{\partial(u,v)}
+  \right)\dd u\dd v.
+\]
+若参数化与 $n$ 反向，则上式前加负号。类似地，对于 $\R^n$ 中带单位法向量场 $n$ 的可定向 $(n-1)$ 维超曲面 $\Sigma$，向量场 $X$ 的第二型曲面积分定义为 $\int_\Sigma X\cdot n\dd\sigma$，这是下一章散度定理的直接对象。</p>
+<h2 class="math-ch" id="ch-3"><span class="ch-num">CHAPTER 3</span>微分形式简介</h2>
+<p>\begin{wenxintishi}
+本章是多元微积分的高潮，主线从“经典三大公式”走向“现代微分形式”：</p>
+<ol>
+<li>
+<strong>经典积分公式（§ 18.1）</strong>：利用<strong>单位分解</strong>把一般 $C^1$ 边界区域化归到半空间，建立统一的<strong>$n$ 维散度定理</strong>，由此直接导出 <strong>Green 公式</strong>、<strong>Gauss 公式</strong>，再由参数拉回证明 <strong>Stokes 公式</strong>。
+</li>
+<li>
+<strong>外代数与微分形式（§ 18.2–§ 18.3）</strong>：引入外积 $\wedge$、拉回 $\varphi^*$ 与外微分算子 $\dv$（核心性质 $\dv^2 = 0$ 与 $\dv(\varphi^*\omega) = \varphi^*\dv\omega$），把微积分基本定理、Green、Gauss、Stokes 全部统一为一条公式：
+  \[
+    \int_D \dv\omega = \int_{\partial D} \omega.
+  \]
+</li>
+<li>
+<strong>拓扑应用（§ 18.4）</strong>：用微分形式版 Gauss–Green 公式和立体角闭形式 $\Theta_0$ 给出 <strong>Brouwer 不动点定理</strong>的分析证明（并延伸至习题中的 Hadamard 全局逆映射定理）。
+</li>
+</ol>
+<p>\end{wenxintishi}</p>
+<h3 class="math-sec" id="sec-3-1"><span class="sec-num">3.1</span>各类积分之间的联系</h3>
+<h4 class="math-subsec" id="sub-3-1-1"><span class="sec-num">3.1.1</span>散度、单位分解与散度定理</h4>
+<p>设 $X = (f_1,\dots,f_n)$ 为开集 $U \subset \R^n$ 上的 $C^1$ 向量场。定义 $X$ 在 $p_0 \in U$ 处的<strong>散度</strong>（物理上即单位体积的净通量源强）：
+\[
+  \divg X(p_0) := \lim_{r \to 0^+} \frac{1}{\nu(B_r(p_0))} \int_{\partial B_r(p_0)} X \cdot n\dd\sigma.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 3.1<span class="env-title">（散度的坐标公式）</span></div>
+<p>$\divg X = \tr(JX) = \sum_{i=1}^n \frac{\partial f_i}{\partial x_i}$。</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 3.2<span class="env-title">（$C^k$ 边界区域）</span></div>
+<p>称有界开集 $\Omega \subset \R^n$ 具有 $C^k$ 边界，若对每个边界点 $p \in \partial\Omega$，存在 $p$ 的开邻域 $U_p$ 与 $C^k$ 微分同胚 $\varphi: U_p \to V \subset \R^n$，使得 $\varphi(U_p \cap \Omega) = V \cap \R^n_+$ 且 $\varphi(U_p \cap \partial\Omega) = V \cap \{y_n = 0\}$（其中 $\R^n_+ = \{y_n &gt; 0\}$）。边界点 $p$ 处指向 $\Omega$ 外部的单位法向量记作 $n(p)$。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">引理 3.3<span class="env-title">（光滑单位分解）</span></div>
+<p>设 $K \subset \R^n$ 为紧集，$\{U_1,\dots,U_m\}$ 为 $K$ 的有限开覆盖，则存在 $C^\infty$ 函数 $\rho_1,\dots,\rho_m: \R^n \to [0,1]$，使得：</p>
+<ol>
+<li>
+$\supp(\rho_j) \subset U_j$（紧支集）；
+</li>
+<li>
+对每个 $x \in K$，有 $\sum_{j=1}^m \rho_j(x) = 1$。
+</li>
+</ol>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.4<span class="env-title">（$n$ 维散度定理 / Gauss–Green 公式）</span></div>
+<p>设 $\Omega \subset \R^n$ 是具有 $C^1$（或分片 $C^1$）边界的有界区域，向量场 $X \in C^1(\overline{\Omega}, \R^n)$，则
+  \[
+    \int_\Omega \divg X\dd x = \int_{\partial\Omega} X \cdot n\dd\sigma,
+  \]
+  其中 $n$ 为 $\partial\Omega$ 上的单位<strong>外</strong>法向量场。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>第一步（半空间紧支情形）</strong>：若 $\Omega = \R^n_+$（或立方体）且 $X$ 具有紧支集，直接用 Fubini 定理对每个分量 $\frac{\partial f_i}{\partial x_i}$ 积分：对 $i &lt; n$，两端在支集外为 $0$，积分为 $0$；对 $i = n$，
+  \[
+    \int_{\R^n_+} \frac{\partial f_n}{\partial x_n}\dd x = \int_{\R^{n-1}} \Bigl(\int_0^\infty \frac{\partial f_n}{\partial x_n}\dd x_n\Bigr)\dd x' = -\int_{\R^{n-1}} f_n(x', 0)\dd x' = \int_{\partial\R^n_+} X\cdot(-e_n)\dd\sigma,
+  \]
+  而 $-e_n$ 恰好是 $\R^n_+$ 的单位外法向量。</p>
+<p><strong>第二步（一般区域：单位分解化归）</strong>：用有限个开集 $U_0 \subset\subset \Omega$ 及边界坐标卡 $U_1,\dots,U_m$ 覆盖紧集 $\overline{\Omega}$，取从属于该覆盖的 $C^\infty$ 单位分解 $\{\rho_j\}_{j=0}^m$，令 $X_j = \rho_j X$。因 $\sum_j X_j = X$ 且散度与通量均线性，只需对每个 $X_j$ 证明。</p>
+<ul>
+<li>
+对 $j = 0$：$\supp(X_0) \subset\subset \Omega$，在包含 $\Omega$ 的大立方体上用 Fubini 定理立得 $\int_\Omega \divg X_0 = 0 = \int_{\partial\Omega} X_0\cdot n\dd\sigma$。
+</li>
+<li>
+对 $j \ge 1$：在边界坐标卡 $U_j$ 中，用局部图形坐标（将 $\partial\Omega \cap U_j$ 写为 $x_n = g(x')$ 经拉直变换化到半空间），利用散度与通量在拉直变换下的等式（或直接对每个分量作 Fubini 积分），即化归为第一步，累加即得原定理。
+</li>
+</ul>
+<p>$\square$</p>
+<span class="qed">□</span></div>
+<h4 class="math-subsec" id="sub-3-1-2"><span class="sec-num">3.1.2</span>三大经典积分公式</h4>
+<div class="math-env is-thm"><div class="math-env-head">推论 3.5<span class="env-title">（Green 公式（$n=2$））</span></div>
+<p>设 $D \subset \R^2$ 为有界区域，$\partial D$ 取<strong>正向</strong>（沿边界行进时区域 $D$ 在左侧），$P, Q \in C^1(\overline{D})$，则
+  \[
+    \iint_D \left(\frac{\partial Q}{\partial x} - \frac{\partial P}{\partial y}\right)\dd x\dd y = \oint_{\partial D} P\dd x + Q\dd y.
+  \]
+  （证法：在二维散度定理中取向量场 $X = (Q, -P)$，此时外法向量 $n = (y', -x')$，故 $X\cdot n\dd s = P\dd x + Q\dd y$。）</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">推论 3.6<span class="env-title">（Gauss 公式（$n=3$））</span></div>
+<p>设 $\Omega \subset \R^3$ 为有界区域，$n$ 为 $\partial\Omega$ 的单位外法向量，$P, Q, R \in C^1(\overline{\Omega})$，则
+  \[
+    \iiint_\Omega \left(\frac{\partial P}{\partial x} + \frac{\partial Q}{\partial y} + \frac{\partial R}{\partial z}\right)\dd x\dd y\dd z = \iint_{\partial\Omega} P\dd y\wedge\dd z + Q\dd z\wedge\dd x + R\dd x\wedge\dd y.
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.7<span class="env-title">（Stokes 公式）</span></div>
+<p>设 $\Sigma \subset \R^3$ 是带单位法向量 $n$ 的定向光滑曲面，边界 $\partial\Sigma$ 取<strong>右手诱导定向</strong>（右手大拇指指向 $n$，四指环绕方向为 $\partial\Sigma$ 正向），向量场 $X = (P, Q, R) \in C^1$，则
+  \[
+    \iint_\Sigma (\rot X) \cdot n\dd\sigma = \oint_{\partial\Sigma} P\dd x + Q\dd y + R\dd z,
+  \]
+  其中 $\rot X = \nabla \times X = \bigl(R_y - Q_z,\; P_z - R_x,\; Q_x - P_y\bigr)$ 为 $X$ 的<strong>旋度</strong>。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>对单张参数曲面 $\varphi: \overline{D} \to \Sigma$（$D \subset \R^2$，且 $\varphi_u \times \varphi_v$ 与 $n$ 同向），直接计算沿 $\partial\Sigma = \varphi(\partial D)$ 的曲线积分，拉回到 $\partial D$ 上：
+  \[
+    \oint_{\partial\Sigma} P\dd x + Q\dd y + R\dd z = \oint_{\partial D} \bigl(X(\varphi)\cdot\varphi_u\bigr)\dd u + \bigl(X(\varphi)\cdot\varphi_v\bigr)\dd v.
+  \]
+  对右侧在平面区域 $D$ 上应用 Green 公式，利用二阶混合偏导相等消去 $\varphi_{uv}$ 项，整理后恰好等于 $\iint_D (\rot X)(\varphi)\cdot(\varphi_u\times\varphi_v)\dd u\dd v = \iint_\Sigma (\rot X)\cdot n\dd\sigma$。一般曲面通过单位分解或剖分粘贴即得。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">例 3.8<span class="env-title">（点电荷的电通量）</span></div>
+<p>三维空间中位于原点的点电荷 $q$ 产生电场 $E(x) = \kappa q \frac{x}{\|x\|^3}$。在 $\R^3\setminus\{0\}$ 中直接计算得 $\divg E \equiv 0$。若封闭曲面 $\partial\Omega$ 包含原点，挖去小球 $B_\varepsilon(0)$ 后在 $\Omega\setminus B_\varepsilon(0)$ 上用 Gauss 公式：
+  \[
+    \iint_{\partial\Omega} E\cdot n\dd\sigma = \iint_{\partial B_\varepsilon(0)} E\cdot n\dd\sigma = \kappa q \frac{1}{\varepsilon^2} \cdot 4\pi\varepsilon^2 = 4\pi\kappa q.
+  \]
+  若原点在 $\overline{\Omega}$ 之外，则通量为 $0$。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.9<span class="env-title">（习题 18.1 精选）</span></div>
+<ol>
+<li>
+<strong>$C^\infty$ 鼓包函数</strong>：函数 $\eta(t) = \exp\bigl(\frac{1}{(t-a)(b-t)}\bigr)$（$t \in (a,b)$）并在区间外取 $0$，是支集为 $[a,b]$ 的非负 $C^\infty$ 函数（这是构造单位分解的基础）。
+</li>
+<li>
+<strong>Green 第一、第二恒等式</strong>：设 $u, v \in C^2(\overline{\Omega})$，$\frac{\partial u}{\partial n} = \nabla u\cdot n$ 为外法向导数，则
+    $$\begin{aligned}
+\int_\Omega (u\Delta v + \nabla u\cdot\nabla v)\dd x &amp;= \int_{\partial\Omega} u\frac{\partial v}{\partial n}\dd\sigma \qquad (\text{Green 第一公式}), \\
+      \int_\Omega (u\Delta v - v\Delta u)\dd x &amp;= \int_{\partial\Omega} \left(u\frac{\partial v}{\partial n} - v\frac{\partial u}{\partial n}\right)\dd\sigma \qquad (\text{Green 第二公式}).
+\end{aligned}$$
+    （证法：在散度定理中取 $X = u\nabla v$，由 $\divg(u\nabla v) = \nabla u\cdot\nabla v + u\Delta v$ 得第一公式；交换 $u,v$ 相减即得第二公式。）
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-3-2"><span class="sec-num">3.2</span>外代数和微分形式</h3>
+<h4 class="math-subsec" id="sub-3-2-1"><span class="sec-num">3.2.1</span>外代数 $\Lambda^* V^*$</h4>
+<p>设 $V$ 为 $n$ 维实线性空间，$V^*$ 为其对偶空间（线性泛函空间）。称多重线性映射 $\Theta: \underbrace{V \times \cdots \times V}_{q\text{ 个}} \to \R$ 为<strong>反对称 $q$ 次型</strong>（或 $q$-余向量），若交换任意两个自变量时符号变反。全体反对称 $q$ 次型构成向量空间 $\Lambda^q V^*$（约定 $\Lambda^0 V^* = \R$，$\Lambda^1 V^* = V^*$；当 $q &gt; n$ 时 $\Lambda^q V^* = \{0\}$）。</p>
+<p>对 $\Theta^1 \in \Lambda^p V^*$，$\Theta^2 \in \Lambda^q V^*$，定义其<strong>外积</strong> $\Theta^1 \wedge \Theta^2 \in \Lambda^{p+q} V^*$ 为反对称化张量积：
+\[
+  (\Theta^1 \wedge \Theta^2)(v_1,\dots,v_{p+q}) = \frac{1}{p!q!}\sum_{\sigma \in S_{p+q}} \operatorname{sgn}(\sigma)\,\Theta^1(v_{\sigma(1)},\dots,v_{\sigma(p)})\,\Theta^2(v_{\sigma(p+1)},\dots,v_{\sigma(p+q)}).
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.10<span class="env-title">（外积的基本代数性质）</span></div>
+<ol>
+<li>
+<strong>双线性与结合律</strong>：$(\Theta^1\wedge\Theta^2)\wedge\Theta^3 = \Theta^1\wedge(\Theta^2\wedge\Theta^3)$；
+</li>
+<li>
+<strong>分次反交换律</strong>：$\Theta^1 \wedge \Theta^2 = (-1)^{pq}\Theta^2 \wedge \Theta^1$（特别地，若 $p$ 为奇数，则 $\Theta^1 \wedge \Theta^1 = 0$）；
+</li>
+<li>
+<strong>行列式公式</strong>：若 $\phi_1,\dots,\phi_q \in V^*$，则
+    \[
+      (\phi_1 \wedge \cdots \wedge \phi_q)(v_1,\dots,v_q) = \det\bigl(\phi_i(v_j)\bigr)_{1\le i,j\le q};
+    \]
+</li>
+<li>
+<strong>基与维数</strong>：若 $\{\phi^1,\dots,\phi^n\}$ 是 $V^*$ 的基，则 $\{\phi^{i_1}\wedge\cdots\wedge\phi^{i_q} : 1 \le i_1 &lt; \dots &lt; i_q \le n\}$ 构成 $\Lambda^q V^*$ 的一组基，故 $\dim\Lambda^q V^* = \binom{n}{q}$。
+</li>
+</ol>
+</div>
+<h4 class="math-subsec" id="sub-3-2-2"><span class="sec-num">3.2.2</span>微分形式</h4>
+<p>在开集 $U \subset \R^n$ 中，记坐标函数 $x_1,\dots,x_n$ 的微分为 $\dv x_1,\dots,\dv x_n$，它们在每一点 $p \in U$ 构成切空间 $T_p\R^n \cong \R^n$ 的对偶基。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 3.11<span class="env-title">（$q$ 次微分形式）</span></div>
+<p>开集 $U \subset \R^n$ 上的一个<strong>$q$ 次微分形式</strong>（简称 $q$-形式）是映射 $\omega: U \to \Lambda^q(\R^n)^*$，均可唯一地写成
+  \[
+    \omega = \sum_{1 \le i_1 &lt; \dots &lt; i_q \le n} \omega_{i_1\dots i_q}(x)\,\dv x_{i_1} \wedge \cdots \wedge \dv x_{i_q} = \sum_I \omega_I(x)\,\dv x_I,
+  \]
+  其中系数 $\omega_I$ 为 $U$ 上的函数。若每个 $\omega_I \in C^k(U)$，则称 $\omega$ 为 $C^k$ 的 $q$-形式，全体记作 $\Omega^q(U)$（$0$-形式即普通函数）。</p>
+</div>
+<p>特别地，若 $\varphi = (\varphi_1,\dots,\varphi_n): U \to V$ 为 $C^1$ 映射，由 $\dv\varphi_i = \sum_{j=1}^n \frac{\partial\varphi_i}{\partial x_j}\dv x_j$ 及行列式公式立得<strong>体积形式变换律</strong>：
+\[
+  \dv\varphi_1 \wedge \cdots \wedge \dv\varphi_n = (\det J\varphi)\,\dv x_1 \wedge \cdots \wedge \dv x_n.
+\]
+若定义 $n$-形式 $\omega = f(x)\,\dv x_1\wedge\cdots\wedge\dv x_n$ 在 $S$ 上的积分为 $\int_S \omega = \int_S f(x)\dd x$，则对<strong>保定向</strong>微分同胚（$\det J\varphi &gt; 0$），变量替换公式呈现完美的<strong>形式不变性</strong>：$\int_{\varphi(S)} \omega = \int_S \varphi^*\omega$。</p>
+<p>\exsection</p>
+<div class="math-env is-def"><div class="math-env-head">例 3.12<span class="env-title">（习题 18.2 精选：不可分解的 $2$-形式）</span></div>
+<p>在 $\R^4$ 中，考虑 $2$-形式 $\omega = \dv x_1\wedge\dv x_2 + \dv x_3\wedge\dv x_4$。它<strong>不能</strong>写成两个 $1$-形式的外积 $\alpha\wedge\beta$。
+  <em>证法</em>：若 $\omega = \alpha\wedge\beta$，则 $\omega\wedge\omega = \alpha\wedge\beta\wedge\alpha\wedge\beta = 0$；但直接计算得 $\omega\wedge\omega = 2\,\dv x_1\wedge\dv x_2\wedge\dv x_3\wedge\dv x_4 \neq 0$，矛盾。</p>
+</div>
+<h3 class="math-sec" id="sec-3-3"><span class="sec-num">3.3</span>拉回映射和外微分运算</h3>
+<h4 class="math-subsec" id="sub-3-3-1"><span class="sec-num">3.3.1</span>拉回映射 $\varphi^*$</h4>
+<p>设 $\varphi: U \subset \R^m \to V \subset \R^n$ 为 $C^1$ 映射。对 $V$ 上的 $q$-形式 $\omega$，定义它在 $U$ 上的<strong>拉回</strong> $\varphi^*\omega \in \Omega^q(U)$：
+\[
+  (\varphi^*\omega)_x(v_1,\dots,v_q) := \omega_{\varphi(x)}\bigl(J\varphi(x)v_1,\dots,J\varphi(x)v_q\bigr).
+\]
+在坐标下，拉回操作极其直观——只需把 $y = \varphi(x)$ 与 $\dv y_j = \sum_{k=1}^m \frac{\partial\varphi_j}{\partial x_k}\dv x_k$ 直接代入即可！它满足三条核心代数律：</p>
+<ol>
+<li>
+$\varphi^*(\dv f) = \dv(f \circ \varphi)$；
+</li>
+<li>
+$\varphi^*(\omega \wedge \eta) = (\varphi^*\omega) \wedge (\varphi^*\eta)$；
+</li>
+<li>
+$(\psi \circ \varphi)^* = \varphi^* \circ \psi^*$（反变函子性）。
+</li>
+</ol>
+<h4 class="math-subsec" id="sub-3-3-2"><span class="sec-num">3.3.2</span>外微分算子 $\dv$ 与 de Rham 上同调</h4>
+<div class="math-env is-def"><div class="math-env-head">定义 3.13<span class="env-title">（外微分算子）</span></div>
+<p>对 $C^1$ 的 $q$-形式 $\omega = \sum_I \omega_I\,\dv x_I$，定义其<strong>外微分</strong>为 $(q+1)$-形式：
+  \[
+    \dv\omega := \sum_I (\dv\omega_I) \wedge \dv x_I = \sum_I \sum_{j=1}^n \frac{\partial\omega_I}{\partial x_j}\,\dv x_j \wedge \dv x_I.
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.14<span class="env-title">（外微分的四大基本性质）</span></div>
+<p>设 $\omega \in \Omega^p(U)$，$\eta \in \Omega^q(U)$，$\varphi: W \to U$ 为 $C^2$ 映射，则：</p>
+<ol>
+<li>
+<strong>线性性</strong>：$\dv(\alpha\omega + \beta\eta) = \alpha\,\dv\omega + \beta\,\dv\eta$；
+</li>
+<li>
+<strong>分次 Leibniz 律</strong>：$\dv(\omega \wedge \eta) = \dv\omega \wedge \eta + (-1)^p \omega \wedge \dv\eta$；
+</li>
+<li>
+<strong>Poincaré 恒等式</strong>：若 $\omega$ 为 $C^2$，则 $\dv(\dv\omega) = 0$（本质上是二阶混合偏导相等与 $\dv x_i\wedge\dv x_j = -\dv x_j\wedge\dv x_i$ 对称反对称抵消！）；
+</li>
+<li>
+<strong>与拉回交换</strong>：$\dv(\varphi^*\omega) = \varphi^*(\dv\omega)$。
+</li>
+</ol>
+</div>
+<div class="math-center">
+<p>\renewcommand{\arraystretch}{1.25}
+\resizebox{\textwidth}{!}{</p>
+<table class="math-table"><tr><td><strong>经典公式</strong></td><td><strong>形式次数</strong></td><td><strong>微分形式 $\omega$</strong></td><td><strong>外微分 $\dv\omega$</strong></td></tr><tr><td>微积分基本定理</td><td>$0$-形式</td><td>$f$</td><td>$f'(x)\dv x$</td></tr><tr><td>Green 公式 ($\R^2$)</td><td>$1$-形式</td><td>$P\dv x + Q\dv y$</td><td>$(Q_x - P_y)\dv x\wedge\dv y$</td></tr><tr><td>Stokes 公式 ($\R^3$)</td><td>$1$-形式</td><td>$P\dv x + Q\dv y + R\dv z$</td><td>$(\rot X)\cdot\dd\vec{\sigma}$</td></tr><tr><td>Gauss 公式 ($\R^3$)</td><td>$2$-形式</td><td>$P\dv y\wedge\dv z + Q\dv z\wedge\dv x + R\dv x\wedge\dv y$</td><td>$(\divg X)\dv x\wedge\dv y\wedge\dv z$</td></tr></table>
+<p>}</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">定义 3.15<span class="env-title">（闭形式、恰当形式与 de Rham 上同调）</span></div>
+<p>称 $\omega \in \Omega^q(U)$ 为<strong>闭形式</strong>，若 $\dv\omega = 0$（全体记作 $Z^q(U)$）；称为<strong>恰当形式</strong>，若存在 $\eta \in \Omega^{q-1}(U)$ 使 $\omega = \dv\eta$（全体记作 $B^q(U)$）。
+  由 $\dv^2 = 0$ 知 $B^q(U) \subset Z^q(U)$，商空间
+  \[
+    H^q_{\mathrm{dR}}(U) := Z^q(U) / B^q(U)
+  \]
+  称为 $U$ 的第 $q$ 个 <strong>de Rham 上同调群</strong>，它刻画了区域 $U$ 的拓扑“洞”结构。</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 3.16<span class="env-title">（闭而不恰当的经典反例）</span></div>
+<p>在穿孔平面 $U = \R^2\setminus\{0\}$ 上，角度 $1$-形式 $\omega = \frac{-y\dv x + x\dv y}{x^2+y^2}$ 满足 $\dv\omega = 0$（闭形式），但沿单位圆周的积分 $\oint_{S^1} \omega = 2\pi \neq 0$，故它不可能是任何全局函数的微分 $\dv f$（否则闭路积分必为 $0$）。因此 $H^1_{\mathrm{dR}}(\R^2\setminus\{0\}) \neq \{0\}$。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.17<span class="env-title">（习题 18.3 精选：辛形式与辛变换）</span></div>
+<p>在 $\R^{2n}$ 上定义标准<strong>辛形式</strong> $\omega = \sum_{i=1}^n \dv x_i \wedge \dv x_{n+i}$。则其 $n$ 次外幂为
+  \[
+    \omega^n = \underbrace{\omega\wedge\cdots\wedge\omega}_{n\text{ 个}} = n!\,\dv x_1\wedge\dv x_{n+1}\wedge\cdots\wedge\dv x_n\wedge\dv x_{2n} = (-1)^{\frac{n(n-1)}{2}}n!\,\dv x_1\wedge\cdots\wedge\dv x_{2n}.
+  \]
+  <strong>推论</strong>：若线性变换（或光滑映射）$\varphi$ 保持辛形式（$\varphi^*\omega = \omega$），则 $\varphi^*(\omega^n) = \omega^n$，从而必有 $\det J\varphi \equiv +1$（辛变换自动保体积且保定向！）。</p>
+</div>
+<h3 class="math-sec" id="sec-3-4"><span class="sec-num">3.4</span>Brouwer 不动点定理</h3>
+<h4 class="math-subsec" id="sub-3-4-1"><span class="sec-num">3.4.1</span>微分形式版 Gauss–Green 公式</h4>
+<p>对 $C^1$ 边界有界区域 $\Omega \subset \R^n$ 及 $C^1$ 的 $(n-1)$-形式 $\eta = \sum_{i=1}^n (-1)^{i-1} f_i\,\dv x_1\wedge\cdots\wedge\widehat{\dv x_i}\wedge\cdots\wedge\dv x_n$（其中 $\widehat{\dv x_i}$ 表示略去该项），直接计算得 $\dv\eta = \bigl(\sum_{i=1}^n \frac{\partial f_i}{\partial x_i}\bigr)\dv x_1\wedge\cdots\wedge\dv x_n$，且在 $\partial\Omega$ 上诱导定向积分恰为 $\int_{\partial\Omega} X\cdot n\dd\sigma$。因此散度定理可等价写为：</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.18<span class="env-title">（微分形式版 Gauss–Green 公式）</span></div>
+<p>设 $\Omega \subset \R^n$ 为具有 $C^1$ 边界的有界区域，$\eta \in \Omega^{n-1}(\overline{\Omega})$ 为 $C^1$ 形式，则
+  \[
+    \int_\Omega \dv\eta = \int_{\partial\Omega} \eta.
+  \]</p>
+</div>
+<h4 class="math-subsec" id="sub-3-4-2"><span class="sec-num">3.4.2</span>Brouwer 不动点定理的微分形式证明</h4>
+<div class="math-env is-thm"><div class="math-env-head">引理 3.19<span class="env-title">（无零点映射的边界障碍）</span></div>
+<p>设 $B^n = \{x \in \R^n : \|x\| \le 1\}$，$f: B^n \to \R^n$ 为 $C^2$ 映射。若在边界 $\partial B^n = S^{n-1}$ 上恒有 $f(x) = x$，则 $f$ 在 $B^n$ 内必有零点（即存在 $x_0 \in B^n$ 使 $f(x_0) = 0$）。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>反证法：假设 $f$ 在 $B^n$ 上处处非零。在 $\R^n\setminus\{0\}$ 上构造<strong>立体角 $(n-1)$-形式</strong>：
+  \[
+    \Theta_0(y) := \frac{1}{\|y\|^n}\sum_{i=1}^n (-1)^{i-1} y_i\,\dv y_1\wedge\cdots\wedge\widehat{\dv y_i}\wedge\cdots\wedge\dv y_n.
+  \]
+  直接求外微分，利用 $\sum_{i=1}^n \frac{\partial}{\partial y_i}\bigl(\frac{y_i}{\|y\|^n}\bigr) = \frac{n}{\|y\|^n} - \frac{n\|y\|^2}{\|y\|^{n+2}} = 0$，得 $\dv\Theta_0 = 0$（闭形式！）。
+  由于 $f(B^n) \subset \R^n\setminus\{0\}$，可对 $\Theta_0$ 作拉回 $f^*\Theta_0 \in \Omega^{n-1}(B^n)$。一方面，由 $\dv$ 与拉回交换及 Gauss–Green 公式：
+  \[
+    \int_{\partial B^n} f^*\Theta_0 = \int_{B^n} \dv(f^*\Theta_0) = \int_{B^n} f^*(\dv\Theta_0) = 0.
+  \]
+  另一方面，因 $f|_{\partial B^n} = \mathrm{id}$，故在 $\partial B^n = S^{n-1}$ 上 $f^*\Theta_0 = \Theta_0$，于是
+  \[
+    \int_{\partial B^n} f^*\Theta_0 = \int_{S^{n-1}} \Theta_0 = \int_{S^{n-1}} \frac{y}{\|y\|^n}\cdot y\dd\sigma = \operatorname{Area}(S^{n-1}) = n\omega_n &gt; 0,
+  \]
+  矛盾！故 $f$ 必有零点。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 3.20<span class="env-title">（Brouwer 不动点定理）</span></div>
+<p>任意连续映射 $g: B^n \to B^n$ 必至少有一个不动点 $x_0 \in B^n$（即 $g(x_0) = x_0$）。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p><strong>第一步（先证 $g \in C^2$ 情形）</strong>：若 $g$ 无不动点，可定义从 $g(x)$ 射向 $x$ 并交于球面 $S^{n-1}$ 的连续回缩映射 $r: B^n \to S^{n-1}$；或者更直接地，构造 $f(x) = x - g(x)$ 在边界上满足 $f(x)\cdot x = 1 - g(x)\cdot x \ge 0$（当 $g$ 映入内部 $(1-\delta)B^n$ 时严格 $&gt; 0$，此时经同伦 $h_t(x) = (1-t)x + t f(x)$ 同样导出矛盾；教材采用的是先由 $g$ 无不动点构造保边界的 $C^2$ 映射 $f(x) = r(x)$ 映入 $S^{n-1}$，其处处非零且 $f|_{S^{n-1}} = \mathrm{id}$，直接与上述引理矛盾！）。</p>
+<p><strong>第二步（一般连续情形：Weierstrass 多项式逼近）</strong>：设 $g \in C(B^n, B^n)$。对每个 $k \ge 1$，令 $g_k(x) = \bigl(1-\frac{1}{k}\bigr)g(x)$，其值域落在严格内球中。由 Weierstrass 逼近定理取多项式映射 $p_k$ 满足 $\|p_k - g_k\|_\infty &lt; \frac{1}{k}$，则 $p_k(B^n) \subset B^n$ 且 $p_k \in C^\infty$。由第一步，每个 $p_k$ 有不动点 $x_k \in B^n$。由 $B^n$ 紧性取收敛子列 $x_{k_j} \to x_0 \in B^n$，在 $p_{k_j}(x_{k_j}) = x_{k_j}$ 两边令 $j\to\infty$ 即得 $g(x_0) = x_0$。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">例 3.21<span class="env-title">（Perron–Frobenius 定理弱版）</span></div>
+<p>设 $A$ 为元素全为正数的 $n \times n$ 矩阵，则 $A$ 必有正特征值及全为正分量的特征向量。
+  <em>证法</em>：在标准单纯形 $\Delta = \{x \in \R^n : x_i \ge 0,\; \sum x_i = 1\}$（同胚于 $B^{n-1}$）上定义连续映射 $g(x) = \frac{Ax}{\|Ax\|_1} \in \Delta$。由 Brouwer 不动点定理存在 $x_0 \in \Delta$ 使 $Ax_0 = \|Ax_0\|_1 x_0$，且因 $A &gt; 0$，必有 $x_0$ 分量全正。</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 3.22<span class="env-title">（习题 18.4 精选：强制满射定理与 Hadamard 全局逆映射定理）</span></div>
+<ol>
+<li>
+<strong>强制性满射定理</strong>：设 $\rho: \R^n \to \R^n$ 连续且满足强制条件 $\lim_{\|x\|\to\infty} \frac{\rho(x)\cdot x}{\|x\|} = +\infty$，则 $\rho$ 是满射。（提示：对任意 $y \in \R^n$，取大球 $B_R$ 使边界上 $(\rho(x)-y)\cdot x &gt; 0$，由立体角闭形式或 Brouwer 定理知 $\rho(x)-y$ 在 $B_R$ 内必有零点。）
+</li>
+<li>
+<strong>Hadamard 全局逆映射定理</strong>：设 $\varphi \in C^1(\R^n, \R^n)$ 处处满足 $\det J\varphi(x) \neq 0$，且当 $\|x\| \to \infty$ 时 $\|\varphi(x)\| \to \infty$（固有映射），则 $\varphi$ 是 $\R^n$ 到自身的全局 $C^1$ 微分同胚！
+</li>
+</ol>
+</div>
+<h2 class="math-ch" id="ch-4"><span class="ch-num">CHAPTER 4</span>场论初步</h2>
+<p>\begin{wenxintishi}
+本章将前两章的微积分工具应用于物理学与偏微分方程中最核心的三大微分算子：<strong>梯度 $\nabla$、散度 $\divg$、旋度 $\rot$</strong>，并建立两个关键专题：</p>
+<ol>
+<li>
+<strong>保守场与单连通性（§ 19.1）</strong>：理清“有势场 $\iff$ 路径无关 $\iff$ 闭路积分为零”的等价链，以及在单连通区域中“无旋 $\implies$ 保守”（即 $H^1_{\mathrm{dR}}(D) = \{0\}$）。
+</li>
+<li>
+<strong>调和函数与正交曲线坐标（§ 19.2–§ 19.3）</strong>：用 Gauss 公式推导调和函数的<strong>平均值公式</strong>与 <strong>Liouville 定理</strong>；掌握用 Lamé 系数统一计算任意正交曲线坐标系（极、柱、球坐标）下的 $\nabla, \divg, \Delta, \rot$。
+</li>
+</ol>
+<p>\end{wenxintishi}</p>
+<h3 class="math-sec" id="sec-4-1"><span class="sec-num">4.1</span>梯度场和保守场</h3>
+<p>设 $D \subset \R^n$ 为开区域，$X = (F_1,\dots,F_n): D \to \R^n$ 为连续向量场。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 4.1<span class="env-title">（有势场与保守场）</span></div>
+<ul>
+<li>
+若存在 $f \in C^1(D)$ 使 $X = \nabla f$，则称 $X$ 为<strong>梯度场</strong>（或<strong>有势场</strong>），$f$ 为其<strong>势函数</strong>；
+</li>
+<li>
+若对 $D$ 内任意相同起终点的分片 $C^1$ 曲线 $\sigma_1, \sigma_2$ 均有 $\int_{\sigma_1} X\cdot\dd\vec{s} = \int_{\sigma_2} X\cdot\dd\vec{s}$（等价地，沿任意闭曲线 $\oint_\sigma X\cdot\dd\vec{s} = 0$），则称 $X$ 为<strong>保守场</strong>。
+</li>
+</ul>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 4.2<span class="env-title">（保守场等价刻画与单连通判别）</span></div>
+<ol>
+<li>
+对开区域 $D \subset \R^n$ 上的连续向量场 $X$：<strong>$X$ 是有势场 $\iff$ $X$ 是保守场</strong>。
+</li>
+<li>
+（必要条件）若 $X \in C^1(D)$ 为保守场，则必满足对称条件 $\frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i}$（等价于对偶 $1$-形式 $X^\flat = \sum F_i\dv x_i$ 是闭形式，三维中即 $\rot X = 0$）。
+</li>
+<li>
+（充分条件）若 $D \subset \R^n$ 为<strong>单连通区域</strong>（任意闭曲线可在 $D$ 内连续收缩为一点），且 $X \in C^1(D)$ 满足 $\frac{\partial F_i}{\partial x_j} = \frac{\partial F_j}{\partial x_i}$，则 $X$ 必为保守场（从而是有势场）。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(1) $\Rightarrow$ 由微积分基本定理立得。$\Leftarrow$ 固定 $p_0 \in D$，定义 $f(x) = \int_{p_0}^x X\cdot\dd\vec{s}$（路径无关故良定义）；沿坐标轴方向取直线段求差商即得 $\frac{\partial f}{\partial x_i}(x) = F_i(x)$。
+  (3) 设 $\gamma$ 为 $D$ 中分片 $C^1$ 闭曲线。因 $D$ 单连通，$\gamma$ 在 $D$ 内可同伦收缩为一点；用分片双线性同伦（映射 $[0,1]^2 \to D$）把闭曲线拉回正方形边界，应用 Green 公式（或 Stokes 公式），由 $\dv X^\flat = 0$ 立得 $\oint_\gamma X\cdot\dd\vec{s} = 0$。 $\square$</p>
+<span class="qed">□</span></div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 4.3<span class="env-title">（习题 19.1 精选：梯度的几何定义）</span></div>
+<p>若 $f \in C^1(U)$，则对任意 $p_0 \in U$，
+  \[
+    \nabla f(p_0) = \lim_{r \to 0^+} \frac{1}{\nu(B_r(p_0))} \int_{\partial B_r(p_0)} f(x)\,n(x)\dd\sigma.
+  \]
+  （证法：对每个坐标基向量 $e_i$，对向量场 $f e_i$ 应用散度定理得 $\int_{\partial B_r} f n_i\dd\sigma = \int_{B_r} \frac{\partial f}{\partial x_i}\dd x$，除以 $\nu(B_r)$ 令 $r\to 0^+$ 即得。）</p>
+</div>
+<h3 class="math-sec" id="sec-4-2"><span class="sec-num">4.2</span>散度和 Laplace 算子</h3>
+<h4 class="math-subsec" id="sub-4-2-1"><span class="sec-num">4.2.1</span>调和函数、平均值公式与 Liouville 定理</h4>
+<p>对 $u \in C^2(D)$，定义 <strong>Laplace 算子</strong> $\Delta u := \divg(\nabla u) = \sum_{i=1}^n \frac{\partial^2 u}{\partial x_i^2}$。满足 $\Delta u = 0$ 的 $C^2$ 函数称为<strong>调和函数</strong>。</p>
+<div class="math-env is-def"><div class="math-env-head">例 4.4<span class="env-title">（Laplace 方程的基本解）</span></div>
+<p>径向函数 $u(x) = \phi(r)$（$r = \|x\| &gt; 0$）满足 $\Delta u = \phi''(r) + \frac{n-1}{r}\phi'(r) = 0$，解得径向调和函数：
+  \[
+    \phi(r) = \begin{cases} c_1 \ln r + c_2, &amp; n = 2, \\ c_1 r^{2-n} + c_2, &amp; n \ge 3. \end{cases}
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 4.5<span class="env-title">（调和函数的平均值公式）</span></div>
+<p>设 $u \in C^2(D)$ 为调和函数，闭球 $\overline{B_R(x_0)} \subset D$，则 $u(x_0)$ 等于 $u$ 在球面和球体上的平均值：
+  \[
+    u(x_0) = \frac{1}{n\omega_n R^{n-1}} \int_{\partial B_R(x_0)} u(x)\dd\sigma = \frac{1}{\omega_n R^n} \int_{B_R(x_0)} u(x)\dd x.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令 $\Phi(r) = \frac{1}{n\omega_n} \int_{S^{n-1}} u(x_0 + r\xi)\dd\sigma(\xi)$（$0 &lt; r \le R$）。对 $r$ 求导并应用散度定理：
+  \[
+    \Phi'(r) = \frac{1}{n\omega_n}\int_{S^{n-1}} \nabla u(x_0+r\xi)\cdot\xi\dd\sigma(\xi) = \frac{1}{n\omega_n r^{n-1}}\int_{\partial B_r(x_0)} \frac{\partial u}{\partial n}\dd\sigma = \frac{1}{n\omega_n r^{n-1}}\int_{B_r(x_0)} \Delta u\dd x = 0.
+  \]
+  故 $\Phi(r)$ 为常数，令 $r \to 0^+$ 得 $\Phi(R) = \lim_{r\to 0^+}\Phi(r) = u(x_0)$，此即球面平均值公式。两边乘 $n\omega_n r^{n-1}$ 对 $r \in [0, R]$ 积分即得球体平均值公式。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">推论 4.6<span class="env-title">（Liouville 定理）</span></div>
+<p>若 $u \in C^2(\R^n)$ 是全空间上的<strong>有界</strong>（甚至仅单侧有界，如非负）调和函数，则 $u$ 必为常数。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>不妨设 $u \ge 0$（一般有界情形加常数即可）。任取 $x, y \in \R^n$，记 $d = \|x-y\|$，对充分大的 $R &gt; d$，注意 $B_R(x) \subset B_{R+d}(y)$。由非负性与球体平均值公式：
+  \[
+    u(x) = \frac{1}{\omega_n R^n}\int_{B_R(x)} u \le \frac{1}{\omega_n R^n}\int_{B_{R+d}(y)} u = \left(\frac{R+d}{R}\right)^n u(y).
+  \]
+  令 $R \to \infty$ 得 $u(x) \le u(y)$；由对称性 $u(y) \le u(x)$，故 $u(x) = u(y)$。 $\square$</p>
+<span class="qed">□</span></div>
+<h4 class="math-subsec" id="sub-4-2-2"><span class="sec-num">4.2.2</span>正交曲线坐标系中的梯度、散度与 Laplace 算子</h4>
+<p>设 $x = \varphi(u_1,\dots,u_n)$ 为光滑坐标变换，若切向量 $\varphi_{u_1},\dots,\varphi_{u_n}$ 处处两两正交，则称为<strong>正交曲线坐标系</strong>。定义 <strong>Lamé 系数</strong>：
+\[
+  h_j = \left\|\frac{\partial\varphi}{\partial u_j}\right\| &gt; 0, \qquad e_j = \frac{1}{h_j}\frac{\partial\varphi}{\partial u_j} \quad (\text{单位正交标架}),
+\]
+体积元为 $\dd V = h_1\cdots h_n\dd u_1\cdots\dd u_n$。设向量场在正交标架下分解为 $X = \sum_{j=1}^n X_j e_j$，利用散度与梯度的几何积分定义在无穷小曲线长方体上计算，立得通用公式：
+$$\begin{aligned}
+\nabla f &amp;= \sum_{j=1}^n \frac{1}{h_j}\frac{\partial f}{\partial u_j}\,e_j, \\
+  \divg X &amp;= \frac{1}{h_1\cdots h_n}\sum_{j=1}^n \frac{\partial}{\partial u_j}\Bigl(\frac{h_1\cdots h_n}{h_j}\,X_j\Bigr), \\
+  \Delta f &amp;= \frac{1}{h_1\cdots h_n}\sum_{j=1}^n \frac{\partial}{\partial u_j}\Bigl(\frac{h_1\cdots h_n}{h_j^2}\,\frac{\partial f}{\partial u_j}\Bigr).
+\end{aligned}$$</p>
+<div class="math-center">
+<p>\renewcommand{\arraystretch}{1.35}
+\resizebox{\textwidth}{!}{</p>
+<table class="math-table"><tr><td><strong>坐标系</strong></td><td><strong>Lamé 系数</strong></td><td><strong>Laplace 算子 $\Delta f$</strong></td></tr><tr><td>极坐标 $(r,\theta)$</td><td>$h_r=1,\; h_\theta=r$</td><td>$f_{rr} + \frac{1}{r}f_r + \frac{1}{r^2}f_{\theta\theta}$</td></tr><tr><td>柱坐标 $(r,\theta,z)$</td><td>$h_r=1,\; h_\theta=r,\; h_z=1$</td><td>$f_{rr} + \frac{1}{r}f_r + \frac{1}{r^2}f_{\theta\theta} + f_{zz}$</td></tr><tr><td>球坐标 $(r,\theta,\phi)$</td><td>$h_r=1,\; h_\theta=r,\; h_\phi=r\sin\theta$</td><td>$\frac{1}{r^2}\partial_r(r^2 f_r) + \frac{1}{r^2\sin\theta}\partial_\theta(\sin\theta f_\theta) + \frac{1}{r^2\sin^2\theta}f_{\phi\phi}$</td></tr></table>
+<p>}</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 4.7<span class="env-title">（习题 19.2 精选）</span></div>
+<ol>
+<li>
+<strong>调和函数边值唯一性（Dirichlet 问题）</strong>：若 $u_1, u_2 \in C^2(\overline{\Omega})$ 在有界区域 $\Omega$ 内调和且在 $\partial\Omega$ 上相等，则 $u_1 \equiv u_2$。（证法：令 $w = u_1 - u_2$，在 Green 第一公式中取 $u=v=w$，得 $\int_\Omega \|\nabla w\|^2\dd x = 0$，故 $w$ 为常数且边界为 $0$，即 $w \equiv 0$。）
+</li>
+<li>
+<strong>调和函数极值原理</strong>：非常数调和函数在连通开区域 $D$ 内部不能取到局部极大或极小值（直接由球体平均值公式推出：若内部取极大值，则极大值点集既开又闭）。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-4-3"><span class="sec-num">4.3</span>旋度场</h3>
+<p>在 $\R^3$ 中，设 $X = (P, Q, R) \in C^1(U)$，其<strong>旋度</strong>定义为
+\[
+  \rot X = \nabla \times X = \begin{vmatrix} \mathbf{i} &amp; \mathbf{j} &amp; \mathbf{k} \\ \partial_x &amp; \partial_y &amp; \partial_z \\ P &amp; Q &amp; R \end{vmatrix} = (R_y - Q_z,\; P_z - R_x,\; Q_x - P_y).
+\]
+由 Stokes 公式，对过 $p_0$ 且以单位向量 $n$ 为法向的小圆盘 $D_r$，旋度沿 $n$ 的分量等于单位面积的<strong>环流量密度</strong>：
+\[
+  \rot X(p_0) \cdot n = \lim_{r \to 0^+} \frac{1}{\pi r^2} \oint_{\partial D_r} X \cdot \dd\vec{s}.
+\]
+在三维右手正交曲线坐标系 $(u_1, u_2, u_3)$（Lamé 系数 $h_1, h_2, h_3$）中，旋度公式为
+\[
+  \rot X = \frac{1}{h_1 h_2 h_3} \begin{vmatrix} h_1 e_1 &amp; h_2 e_2 &amp; h_3 e_3 \\ \partial_{u_1} &amp; \partial_{u_2} &amp; \partial_{u_3} \\ h_1 X_1 &amp; h_2 X_2 &amp; h_3 X_3 \end{vmatrix}.
+\]</p>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 4.8<span class="env-title">（习题 19.3 精选：向量微积分核心恒等式）</span></div>
+<p>对充分光滑的标量场 $f$ 与向量场 $X, Y$：</p>
+<ol>
+<li>
+$\rot(\nabla f) = 0$，$\divg(\rot X) = 0$（二者本质上均为外微分的 $\dv^2 = 0$！）；
+</li>
+<li>
+$\rot(f X) = \nabla f \times X + f\,\rot X$；
+</li>
+<li>
+$\divg(X \times Y) = Y\cdot\rot X - X\cdot\rot Y$；
+</li>
+<li>
+$\rot(\rot X) = \nabla(\divg X) - \Delta X$；
+</li>
+<li>
+<strong>无源场存在向量势</strong>：在三维凸区域（如长方体）中，若 $\divg X = 0$，则存在向量场 $A$ 使 $X = \rot A$（对应 $H^2_{\mathrm{dR}}(\text{凸域}) = \{0\}$）。
+</li>
+</ol>
+</div>
+<h2 class="math-ch" id="ch-5"><span class="ch-num">CHAPTER 5</span>含参变量积分</h2>
+<p>\begin{wenxintishi}
+本章研究由积分定义的函数 $F(\alpha) = \int_I f(x,\alpha)\dd x$ 的分析性质（极限换序、连续性、可微性、积分换序），是整本教材中最富分析技巧的一章：</p>
+<ol>
+<li>
+<strong>常义含参积分（§ 20.1）</strong>：本教材独树一帜地先在 Riemann 积分框架下证明 <strong>Arzelà 有界收敛定理</strong>，从而得到比传统教材弱得多的条件（甚至仅需有界与逐点极限即可交换极限/求导/积分！）。
+</li>
+<li>
+<strong>广义含参积分（§ 20.2–§ 20.3）</strong>：建立一致收敛判别法（Weierstrass、Abel、Dirichlet）与 <strong>Riemann 版控制收敛定理</strong>，并用它们干净地计算四大经典积分（Frullani、Dirichlet、Poisson 对数、Fresnel）。
+</li>
+<li>
+<strong>Euler 积分（§ 20.4）</strong>：系统展开 $\Gamma$ 函数、$B$ 函数与双 $\Gamma$ 函数 $\psi(x)$，重点掌握 <strong>Stirling 公式</strong>、<strong>Bohr–Mollerup 唯一性定理</strong>、<strong>Gauss 叠乘公式</strong>与 <strong>Euler 余元公式</strong>。
+</li>
+</ol>
+<p>\end{wenxintishi}</p>
+<h3 class="math-sec" id="sec-5-1"><span class="sec-num">5.1</span>含参变量常义积分及其性质</h3>
+<h4 class="math-subsec" id="sub-5-1-1"><span class="sec-num">5.1.1</span>Arzelà 有界收敛定理</h4>
+<div class="math-env is-thm"><div class="math-env-head">引理 5.1<span class="env-title">（开集覆盖引理）</span></div>
+<p>设 $\{U_n\}_{n=1}^\infty$ 是闭区间 $[a,b]$ 中的一列开集，若每个 $U_n$ 中有限个不交开区间的总长度上确界均 $\ge \delta &gt; 0$，则存在某点 $x_0 \in [a,b]$ 属于无穷多个 $U_n$（即 $\limsup_{n\to\infty} U_n \neq \emptyset$）。</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.2<span class="env-title">（Arzelà 有界收敛定理）</span></div>
+<p>设 $f_n, f \in \mathcal{R}([a,b])$（$n=1,2,\dots$）。若：</p>
+<ol>
+<li>
+$\{f_n\}$ <strong>一致有界</strong>：存在 $M &gt; 0$ 使 $|f_n(x)| \le M$（$\forall n \ge 1,\; \forall x \in [a,b]$）；
+</li>
+<li>
+$f_n(x) \to f(x)$ 对每个 $x \in [a,b]$ 逐点收敛，
+</li>
+</ol>
+<p>则
+  \[
+    \lim_{n\to\infty} \int_a^b f_n(x)\dd x = \int_a^b f(x)\dd x.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>令 $g_n = |f_n - f| \in \mathcal{R}([a,b])$，则 $0 \le g_n \le 2M$ 且 $g_n \to 0$ 逐点收敛；只需证 $\int_a^b g_n \to 0$。反证：若不然，取子列使 $\int_a^b g_n \ge 2\varepsilon &gt; 0$。记 $E_n = \{x \in [a,b] : g_n(x) &gt; \frac{\varepsilon}{b-a}\}$，由 $g_n \in \mathcal{R}([a,b])$，存在开集 $U_n$ 覆盖 $E_n$（或通过小振幅子区间构造 $U_n$ 使 $U_n \subset E_n$ 的闭子集之和 $\ge \frac{\varepsilon}{2M}$）。应用开集覆盖引理，存在 $x_0 \in [a,b]$ 落在无穷多个 $E_n$ 中，即 $g_n(x_0) &gt; \frac{\varepsilon}{b-a}$ 对无穷多个 $n$ 成立，与 $g_n(x_0) \to 0$ 矛盾！ $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">注 5.3</div>
+<p>Arzelà 定理是 Lebesgue 控制收敛定理在 Riemann 积分中的绝佳替代品——它不需要一致收敛，只需要<strong>一致有界 + 逐点收敛 + 极限函数本身 Riemann 可积</strong>。</p>
+</div>
+<h4 class="math-subsec" id="sub-5-1-2"><span class="sec-num">5.1.2</span>连续性、可微性与纯累次积分换序</h4>
+<p>设 $f(x,\alpha)$ 定义在 $[a,b] \times I$ 上，对每个 $\alpha \in I$ 关于 $x$ 在 $[a,b]$ 上可积，记 $F(\alpha) = \int_a^b f(x,\alpha)\dd x$。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.4<span class="env-title">（常义含参积分的分析性质）</span></div>
+<ol>
+<li>
+<strong>连续性</strong>：若 $f$ 在 $[a,b]\times I$ 上有界，且对每个固定 $x \in [a,b]$，$f(x,\cdot)$ 在 $\alpha_0$ 处连续（经典特例：$f \in C([a,b]\times[c,d])$），则 $F(\alpha)$ 在 $\alpha_0$ 处连续。
+</li>
+<li>
+<strong>可微性（Leibniz 积分号下求导）</strong>：若偏导 $f_\alpha(x,\alpha)$ 存在、有界，且对每个 $\alpha$ 关于 $x$ 可积（经典特例：$f, f_\alpha \in C([a,b]\times[c,d])$），则 $F$ 可微且
+    \[
+      F'(\alpha) = \int_a^b \frac{\partial f}{\partial \alpha}(x,\alpha)\dd x.
+    \]
+    （若积分上下限也依赖 $\alpha$：$G(\alpha) = \int_{u(\alpha)}^{v(\alpha)} f(x,\alpha)\dd x$，则 $G'(\alpha) = \int_{u(\alpha)}^{v(\alpha)} f_\alpha(x,\alpha)\dd x + f(v(\alpha),\alpha)v'(\alpha) - f(u(\alpha),\alpha)u'(\alpha)$。）
+</li>
+<li>
+<strong>纯累次积分换序定理（教材亮点）</strong>：若 $f(x,y)$ 在 $[a,b]\times[c,d]$ 上<strong>有界</strong>，且对每个固定 $x$ 关于 $y$ 可积、对每个固定 $y$ 关于 $x$ 可积（<strong>无需</strong>假设 $f$ 二重可积！），则两个累次积分均存在且相等：
+    \[
+      \int_a^b \dd x \int_c^d f(x,y)\dd y = \int_c^d \dd y \int_a^b f(x,y)\dd x.
+    \]
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(1) 由 Heine 归结原理，取任意 $\alpha_n \to \alpha_0$，对 $f_n(x) = f(x,\alpha_n)$ 直接用 Arzelà 定理。
+  (2) 考察差商 $\frac{f(x,\alpha_0+h_n)-f(x,\alpha_0)}{h_n} = f_\alpha(x, \alpha_0 + \theta_n h_n)$，由 $f_\alpha$ 一致有界且逐点收敛于 $f_\alpha(x,\alpha_0)$，用 Arzelà 定理即得。
+  (3) 任取 $[c,d]$ 的一列模趋于 $0$ 的分划 $P_n$，构造关于 $x$ 的 Riemann 和函数 $S_n(x) = \sum_j f(x, \eta_j)\Delta y_j$。则 $S_n \in \mathcal{R}([a,b])$ 一致有界且逐点收敛于 $\int_c^d f(x,y)\dd y$。应用 Arzelà 定理交换极限与 $\int_a^b \dd x$（需结合下/上积分验证极限函数可积性），即得换序等式。 $\square$</p>
+<span class="qed">□</span></div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 5.5<span class="env-title">（习题 20.1 精选）</span></div>
+<ol>
+<li>
+<strong>Riemann 版 Fatou 引理</strong>：若 $f_n, f \in \mathcal{R}([a,b])$ 且 $f_n \ge 0$、$f_n(x) \to f(x)$ 逐点收敛，则 $\int_a^b f \le \liminf_{n\to\infty} \int_a^b f_n$。（证法：对任意 $M &gt; 0$，令 $g_n = \min\{f_n, M\} \to \min\{f, M\}$，用 Arzelà 定理得 $\int_a^b \min\{f,M\} = \lim \int_a^b g_n \le \liminf \int_a^b f_n$，再令 $M \to \infty$。）
+</li>
+<li>
+<strong>经典定积分</strong>：$I(a) = \int_0^1 \frac{\ln(1+ax)}{1+x^2}\dd x$，求导化简或利用 $x = \tan\theta$ 得 $\int_0^1 \frac{\ln(1+x)}{1+x^2}\dd x = \frac{\pi}{8}\ln 2$。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-5-2"><span class="sec-num">5.2</span>含参变量广义积分及其一致收敛性</h3>
+<div class="math-env is-def"><div class="math-env-head">定义 5.6<span class="env-title">（一致收敛与内闭一致收敛）</span></div>
+<p>设无穷积分 $F(\alpha) = \int_a^{+\infty} f(x,\alpha)\dd x$ 对每个 $\alpha \in I$ 收敛。</p>
+<ul>
+<li>
+若 $\forall\varepsilon &gt; 0$，$\exists\,A_0 &gt; a$，使得对任意 $A \ge A_0$ 和<strong>所有</strong> $\alpha \in I$ 均有 $\left|\int_A^{+\infty} f(x,\alpha)\dd x\right| &lt; \varepsilon$，则称该积分在 $I$ 上<strong>一致收敛</strong>；
+</li>
+<li>
+若在 $I$ 的每一个紧子集（闭区间）$K \subset I$ 上一致收敛，则称在 $I$ 上<strong>内闭一致收敛</strong>。
+</li>
+</ul>
+<p>（对瑕积分 $\int_a^b f(x,\alpha)\dd x$，如 $b$ 为瑕点，将 $A \to +\infty$ 换为 $b-\delta \to b^-$ 即可。）</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.7<span class="env-title">（一致收敛三大判别法）</span></div>
+<ol>
+<li>
+<strong>Cauchy 准则</strong>：$\int_a^{+\infty} f(x,\alpha)\dd x$ 在 $I$ 上一致收敛 $\iff$ $\forall\varepsilon &gt; 0$，$\exists\,A_0 &gt; a$ 使对任意 $A_2 &gt; A_1 \ge A_0$ 及所有 $\alpha \in I$，有 $\left|\int_{A_1}^{A_2} f(x,\alpha)\dd x\right| &lt; \varepsilon$。
+</li>
+<li>
+<strong>Weierstrass 优函数判别法（M 判别法）</strong>：若 $|f(x,\alpha)| \le M(x)$（$\forall \alpha \in I$）且 $\int_a^{+\infty} M(x)\dd x &lt; +\infty$，则 $\int_a^{+\infty} f(x,\alpha)\dd x$ 在 $I$ 上绝对且一致收敛。
+</li>
+<li>
+<strong>Abel 与 Dirichlet 判别法</strong>（针对乘积 $f(x,\alpha)g(x,\alpha)$）：
+<ul>
+<li>
+<strong>Dirichlet</strong>：$\int_a^A f(x,\alpha)\dd x$ 对 $(A,\alpha)$ 一致有界，且 $g(x,\alpha)$ 关于 $x$ 单调并关于 $\alpha$ 一致趋于 $0$（$x\to+\infty$）；
+</li>
+<li>
+<strong>Abel</strong>：$\int_a^{+\infty} f(x,\alpha)\dd x$ 关于 $\alpha$ 一致收敛，且 $g(x,\alpha)$ 关于 $x$ 单调并关于 $(x,\alpha)$ 一致有界。
+</li>
+</ul>
+满足任一条件，则 $\int_a^{+\infty} f(x,\alpha)g(x,\alpha)\dd x$ 在 $I$ 上一致收敛。（证明核心均为积分第二中值定理！）
+</li>
+</ol>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 5.8<span class="env-title">（习题 20.2 精选：Mellin 凸性一致收敛）</span></div>
+<p>若广义积分 $\int_0^{+\infty} t^\lambda f(t)\dd t$ 在端点 $\lambda = a$ 与 $\lambda = b$（$a &lt; b$）处都收敛，则它在闭区间 $[a, b]$ 上<strong>一致收敛</strong>！</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>拆成 $\int_0^1$ 与 $\int_1^{+\infty}$ 两段：在 $[1,+\infty)$ 上，$t^\lambda f(t) = \bigl(t^b f(t)\bigr)\cdot t^{\lambda-b}$，其中 $t^{\lambda-b} \in (0,1]$ 关于 $t$ 单调不增且一致有界，由 Abel 判别法一致收敛；在 $(0,1]$ 上，$t^\lambda f(t) = \bigl(t^a f(t)\bigr)\cdot t^{\lambda-a}$，同理由 Abel 判别法一致收敛。 $\square$</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-5-3"><span class="sec-num">5.3</span>含参变量广义积分的基本性质</h3>
+<h4 class="math-subsec" id="sub-5-3-1"><span class="sec-num">5.3.1</span>控制收敛定理与分析性质</h4>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.9<span class="env-title">（Riemann 版控制收敛定理）</span></div>
+<p>设 $f_n, f$ 在任意 $[a, A]$ 上 Riemann 可积，且 $f_n(x) \to f(x)$ 逐点收敛。若存在控制函数 $g(x) \ge 0$ 使 $|f_n(x)| \le g(x)$ 且 $\int_a^{+\infty} g(x)\dd x &lt; +\infty$，则
+  \[
+    \lim_{n\to\infty} \int_a^{+\infty} f_n(x)\dd x = \int_a^{+\infty} f(x)\dd x.
+  \]</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>任给 $\varepsilon &gt; 0$，取 $A &gt; a$ 使 $\int_A^{+\infty} g(x)\dd x &lt; \varepsilon/3$，则对所有 $n$ 有 $\left|\int_A^{+\infty} (f_n - f)\right| \le 2\int_A^{+\infty} g &lt; 2\varepsilon/3$。在有限区间 $[a, A]$ 上，若 $g$ 无界则先截断或直接对 $f_n$ 在远离瑕点的子区间用 Arzelà 有界收敛定理，得 $n$ 充分大时 $\left|\int_a^A (f_n - f)\right| &lt; \varepsilon/3$，相加即得。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.10<span class="env-title">（广义含参积分的连续性、可微性与积分换序）</span></div>
+<p>设 $f \in C([a,+\infty)\times I)$，$F(\alpha) = \int_a^{+\infty} f(x,\alpha)\dd x$：</p>
+<ol>
+<li>
+<strong>连续性</strong>：若 $\int_a^{+\infty} f(x,\alpha)\dd x$ 在 $I$ 上内闭一致收敛，则 $F \in C(I)$；
+</li>
+<li>
+<strong>可微性</strong>：若 $f_\alpha \in C([a,+\infty)\times I)$，$\int_a^{+\infty} f(x,\alpha)\dd x$ 至少在某点 $\alpha_0$ 收敛，且 $\int_a^{+\infty} f_\alpha(x,\alpha)\dd x$ 在 $I$ 上内闭一致收敛，则 $F \in C^1(I)$ 且 $F'(\alpha) = \int_a^{+\infty} f_\alpha(x,\alpha)\dd x$；
+</li>
+<li>
+<strong>与常义积分换序</strong>：若 $\int_a^{+\infty} f(x,\alpha)\dd x$ 在 $[c,d]$ 上一致收敛，则
+    \[
+      \int_c^d \dd\alpha \int_a^{+\infty} f(x,\alpha)\dd x = \int_a^{+\infty} \dd x \int_c^d f(x,\alpha)\dd\alpha.
+    \]
+</li>
+</ol>
+</div>
+<div class="math-env is-def"><div class="math-env-head">注 5.11<span class="env-title">（二次无穷积分不可随意换序）</span></div>
+<p>反例：$f(x,y) = \frac{x^2-y^2}{(x^2+y^2)^2}$ 在 $[1,+\infty)^2$ 上，两个累次无穷积分分别为 $\frac{\pi}{4}$ 和 $-\frac{\pi}{4}$！若要交换两个无穷积分，通常需借助非负性（Tonelli 型）或绝对收敛控制条件 $\int_a^\infty\dd x\int_c^\infty |f|\dd y &lt; \infty$。</p>
+</div>
+<h4 class="math-subsec" id="sub-5-3-2"><span class="sec-num">5.3.2</span>四大经典广义积分速览</h4>
+<div class="math-env is-def"><div class="math-env-head">例 5.12<span class="env-title">（四大经典积分）</span></div>
+<ol>
+<li>
+<strong>Frullani 型积分</strong>：对 $a, b &gt; -1$，
+    \[
+      \int_0^1 \frac{x^b - x^a}{\ln x}\dd x = \int_0^1 \Bigl(\int_a^b x^\alpha\dd\alpha\Bigr)\dd x = \int_a^b \Bigl(\int_0^1 x^\alpha\dd x\Bigr)\dd\alpha = \int_a^b \frac{\dd\alpha}{\alpha+1} = \ln\frac{b+1}{a+1}.
+    \]
+</li>
+<li>
+<strong>Dirichlet 积分</strong>：考虑 $F(\alpha) = \int_0^{+\infty} \ee^{-\alpha x}\frac{\sin x}{x}\dd x$（$\alpha \ge 0$）。对 $\alpha &gt; 0$ 积分号下求导得 $F'(\alpha) = -\int_0^\infty \ee^{-\alpha x}\sin x\dd x = -\frac{1}{1+\alpha^2}$，由 $\lim_{\alpha\to+\infty} F(\alpha) = 0$ 得 $F(\alpha) = \frac{\pi}{2} - \arctan\alpha$。再由 Dirichlet 判别法知 $F(\alpha)$ 在 $[0,+\infty)$ 一致收敛从而在 $\alpha = 0$ 右连续，令 $\alpha \to 0^+$ 得
+    \[
+      \int_0^{+\infty} \frac{\sin x}{x}\dd x = \frac{\pi}{2}.
+    \]
+</li>
+<li>
+<strong>Poisson 对数积分</strong>：对 $\alpha \in \R$，
+    \[
+      \int_0^\pi \ln(1 - 2\alpha\cos x + \alpha^2)\dd x = \begin{cases} 0, &amp; |\alpha| \le 1, \\ 2\pi\ln|\alpha|, &amp; |\alpha| &gt; 1. \end{cases}
+    \]
+    （巧法：利用 $I(\alpha) + I(-\alpha) = \int_0^\pi \ln(1 - 2\alpha^2\cos 2x + \alpha^4)\dd x = I(\alpha^2)$ 及 $I(\alpha) = I(-\alpha)$，得 $I(\alpha) = \frac{1}{2}I(\alpha^2) = \dots = 2^{-k}I(\alpha^{2^k}) \to 0$（$|\alpha| &lt; 1$）；$|\alpha| &gt; 1$ 时提出 $\alpha^2$ 化归！）
+</li>
+<li>
+<strong>Fresnel 积分</strong>：
+    \[
+      \int_0^{+\infty} \sin(x^2)\dd x = \int_0^{+\infty} \cos(x^2)\dd x = \frac{\sqrt{2\pi}}{4}.
+    \]
+    （证法：令 $t = x^2$ 后利用 $\frac{1}{\sqrt{t}} = \frac{2}{\sqrt{\pi}}\int_0^\infty \ee^{-tu^2}\dd u$ 换序计算。）
+</li>
+</ol>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 5.13<span class="env-title">（习题 20.3 精选：Hardy 不等式与 Lobachevsky 公式）</span></div>
+<ol>
+<li>
+<strong>Hardy 不等式</strong>：设 $p &gt; 1$，$f \ge 0$ 在 $(0,+\infty)$ 上满足 $\int_0^\infty f^p\dd x &lt; \infty$，记 $F(x) = \frac{1}{x}\int_0^x f(t)\dd t$，则
+    \[
+      \int_0^{+\infty} \bigl(F(x)\bigr)^p\dd x \le \left(\frac{p}{p-1}\right)^p \int_0^{+\infty} \bigl(f(x)\bigr)^p\dd x.
+    \]
+    （证法：作换元 $t = sx$ 得 $F(x) = \int_0^1 f(sx)\dd s$，再由积分型 Minkowski 不等式：
+    $\|F\|_p \le \int_0^1 \bigl(\int_0^\infty f(sx)^p\dd x\bigr)^{1/p}\dd s = \|f\|_p \int_0^1 s^{-1/p}\dd s = \frac{p}{p-1}\|f\|_p$！）
+</li>
+<li>
+<strong>一维 Sobolev–Hardy 型不等式</strong>：若 $f \in C^1([0,1])$ 且 $f(0) = 0$，则 $\int_0^1 \frac{|f(x)|^2}{x^2}\dd x \le 4\int_0^1 |f'(x)|^2\dd x$（即取 $p=2$ 的 Hardy 不等式作用于 $f'$）。
+</li>
+<li>
+<strong>Lobachevsky 积分公式</strong>：若 $f$ 为周期 $\pi$ 的偶函数（满足 $f(\pi-x) = f(x)$），则
+    \[
+      \int_0^{+\infty} \frac{\sin x}{x} f(x)\dd x = \int_0^{\pi/2} f(x)\dd x, \qquad \int_0^{+\infty} \left(\frac{\sin x}{x}\right)^2 f(x)\dd x = \int_0^{\pi/2} f(x)\dd x.
+    \]
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-5-4"><span class="sec-num">5.4</span>Euler 积分</h3>
+<h4 class="math-subsec" id="sub-5-4-1"><span class="sec-num">5.4.1</span>$\Gamma$ 函数与四大核心公式</h4>
+<p>对 $s &gt; 0$，定义 <strong>Gamma 函数</strong>（第二类 Euler 积分）：
+\[
+  \Gamma(s) := \int_0^{+\infty} t^{s-1}\ee^{-t}\dd t.
+\]
+$\Gamma(s)$ 在 $(0,+\infty)$ 上无穷次可微，且满足基本递推关系 $\Gamma(s+1) = s\Gamma(s)$，$\Gamma(n+1) = n!$，$\Gamma(1/2) = \sqrt{\pi}$。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 5.14<span class="env-title">（$\log$-凸性与渐近比值）</span></div>
+<ol>
+<li>
+$\ln\Gamma(s)$ 在 $(0,+\infty)$ 上严格凸（由 Hölder 不等式：$\Gamma(\theta s_1 + (1-\theta)s_2) \le \Gamma(s_1)^\theta \Gamma(s_2)^{1-\theta}$）；
+</li>
+<li>
+对任意 $s \in \R$，$\lim_{x\to+\infty} \frac{\Gamma(x+s)}{\Gamma(x)\,x^s} = 1$（由 $\log$-凸性夹逼：$0 \le s \le 1$ 时 $(x-1)^s \le \frac{\Gamma(x+s)}{\Gamma(x)} \le x^s$）。
+</li>
+</ol>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.15<span class="env-title">（Bohr–Mollerup 唯一性定理）</span></div>
+<p>若函数 $f: (0,+\infty) \to (0,+\infty)$ 满足：</p>
+<ol>
+<li>
+$f(1) = 1$；
+</li>
+<li>
+$f(x+1) = x f(x)$（$\forall x &gt; 0$）；
+</li>
+<li>
+$\ln f(x)$ 在 $(0,+\infty)$ 上是凸函数，
+</li>
+</ol>
+<p>则必有 $f(x) \equiv \Gamma(x)$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>由 (2) 与 $\log$-凸性，对任意 $x \in (0,1]$ 与正整数 $n$，考虑点 $n-1 &lt; n \le n+x \le n+1$ 上的斜率单调性：
+  \[
+    \ln\frac{f(n)}{f(n-1)} \le \frac{\ln f(n+x) - \ln f(n)}{x} \le \ln\frac{f(n+1)}{f(n)}.
+  \]
+  代入 $f(n) = (n-1)!$ 与 $f(n+x) = (n-1+x)\cdots(1+x)x f(x)$，两边同时夹逼并令 $n \to \infty$，立得 $f(x)$ 被唯一确定为 <strong>Euler 极限公式</strong>：
+  \[
+    f(x) = \lim_{n\to\infty} \frac{n!\,n^x}{x(x+1)\cdots(x+n)} = \Gamma(x).
+  \]
+  由递推关系即推广至全部 $x &gt; 0$。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 5.16<span class="env-title">（$\Gamma$ 函数三大支柱公式）</span></div>
+<ol>
+<li>
+<strong>Stirling 公式</strong>：
+    \[
+      \Gamma(s+1) \sim \sqrt{2\pi s}\left(\frac{s}{\ee}\right)^s \qquad (s \to +\infty).
+    \]
+    （<em>极简证法</em>：在 $\Gamma(s+1) = \int_0^\infty t^s \ee^{-t}\dd t$ 中作替换 $t = s + u\sqrt{s}$，整理得 $\frac{\Gamma(s+1)}{(s/\ee)^s\sqrt{s}} = \int_{-\sqrt{s}}^\infty \bigl(1 + \frac{u}{\sqrt{s}}\bigr)^s \ee^{-u\sqrt{s}}\dd u$。被积函数逐点收敛于 $\ee^{-u^2/2}$，且有可积控制函数，由控制收敛定理极限等于 $\int_{-\infty}^\infty \ee^{-u^2/2}\dd u = \sqrt{2\pi}$！）
+</li>
+<li>
+<strong>Gauss 叠乘公式与 Legendre 倍元公式</strong>：对任意正整数 $m$ 与 $s &gt; 0$，
+    \[
+      \Gamma(ms) = (2\pi)^{\frac{1-m}{2}} m^{ms-\frac{1}{2}} \prod_{k=0}^{m-1} \Gamma\!\left(s + \frac{k}{m}\right).
+    \]
+    （证法：验证等式右侧除以某个常数后满足 Bohr–Mollerup 定理的全部三个条件，再用 Stirling 公式定出常数！）取 $m=2$ 即得 <strong>Legendre 倍元公式</strong>：$\Gamma(2s) = \frac{2^{2s-1}}{\sqrt{\pi}}\Gamma(s)\Gamma(s+\frac{1}{2})$。
+</li>
+<li>
+<strong>Euler 余元公式</strong>：对 $0 &lt; s &lt; 1$（及解析延拓后所有 $s \notin \Z$），
+    \[
+      \Gamma(s)\Gamma(1-s) = \frac{\pi}{\sin(\pi s)}.
+    \]
+</li>
+</ol>
+</div>
+<h4 class="math-subsec" id="sub-5-4-2"><span class="sec-num">5.4.2</span>$B$ 函数与双 $\Gamma$ 函数 $\psi(x)$</h4>
+<p>对 $p, q &gt; 0$，定义 <strong>Beta 函数</strong>（第一类 Euler 积分）：
+\[
+  B(p, q) := \int_0^1 t^{p-1}(1-t)^{q-1}\dd t = 2\int_0^{\pi/2} \sin^{2p-1}\theta\cos^{2q-1}\theta\dd\theta = \int_0^{+\infty} \frac{u^{p-1}}{(1+u)^{p+q}}\dd u.
+\]
+它与 $\Gamma$ 函数的核心联系为：
+\[
+  B(p, q) = \frac{\Gamma(p)\Gamma(q)}{\Gamma(p+q)}.
+\]
+（证法：固定 $q$，验证 $f(p) = \frac{B(p,q)\Gamma(p+q)}{\Gamma(q)}$ 满足 Bohr–Mollerup 条件，或直接用二维极坐标计算 $\Gamma(p)\Gamma(q)$。）</p>
+<p>定义<strong>双 $\Gamma$ 函数</strong>（Digamma 函数）为 $\psi(x) := (\ln\Gamma(x))' = \frac{\Gamma'(x)}{\Gamma(x)}$，由 Euler 极限公式对数求导可得其级数展开与基本性质：</p>
+<ul>
+<li>
+$\psi(x+1) = \psi(x) + \frac{1}{x}$，$\psi(1) = -\gamma$（$\gamma \approx 0.5772$ 为 Euler 常数）；
+</li>
+<li>
+$\psi(x) = -\gamma - \frac{1}{x} + \sum_{n=1}^\infty \left(\frac{1}{n} - \frac{1}{x+n}\right)$；
+</li>
+<li>
+余元公式：$\psi(1-x) - \psi(x) = \pi\cot(\pi x)$。
+</li>
+</ul>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 5.17<span class="env-title">（习题 20.4 精选）</span></div>
+<ol>
+<li>
+<strong>正弦连乘与 $\Gamma$ 乘积</strong>：在 Gauss 叠乘公式中令 $s = 1/m$ 得 $\prod_{k=1}^{m-1} \Gamma\bigl(\frac{k}{m}\bigr) = \frac{(2\pi)^{\frac{m-1}{2}}}{\sqrt{m}}$；再将乘积平方并配对用余元公式，立得 $\prod_{k=1}^{m-1} \sin\frac{k\pi}{m} = \frac{m}{2^{m-1}}$。
+</li>
+<li>
+<strong>Raabe 积分</strong>：$\int_0^1 \ln\Gamma(x)\dd x = \frac{1}{2}\ln(2\pi)$。（证法：将积分写为黎曼和 $\lim_{m\to\infty}\frac{1}{m}\sum_{k=1}^{m-1}\ln\Gamma\bigl(\frac{k}{m}\bigr)$，直接代入上式取极限！）
+</li>
+</ol>
+</div>
+<h2 class="math-ch" id="ch-6"><span class="ch-num">CHAPTER 6</span>Fourier 级数</h2>
+<p>\begin{wenxintishi}
+本章是全书篇幅最大、理论最丰富的一章，围绕“周期函数的三角级数展开”与“非周期函数的 Fourier 变换”展开，分为五大板块：</p>
+<ol>
+<li>
+<strong>基本概念与函数空间（§ 21.1）</strong>：定义 $\Rp(I)$ 空间、Hölder/Minkowski 不等式、Fourier 系数与实/复形式展开。
+</li>
+<li>
+<strong>逐点收敛与一致收敛（§ 21.2）</strong>：核心武器是 <strong>Dirichlet 核</strong>、<strong>Riemann–Lebesgue 引理</strong>、<strong>局部性原理</strong>，由此导出 <strong>Dini–Lipschitz</strong> 与 <strong>Dirichlet–Jordan</strong> 判别法；再引入 <strong>Fejér 核</strong>（Cesàro 平均）证明 <strong>Fejér 定理</strong>与 <strong>Weierstrass 第二逼近定理</strong>，并精确刻画 <strong>Gibbs 现象</strong>。
+</li>
+<li>
+<strong>$L^2$ 理论与 Parseval 等式（§ 21.3）</strong>：用 Fejér 一致逼近证明三角系在 $\mathcal{R}^2[0,2\pi]$ 中的<strong>均方收敛与 Parseval 等式</strong>，应用于 Wirtinger 不等式与平面等周不等式，并辨析完备系与完全系。
+</li>
+<li>
+<strong>Fourier 变换（§ 21.4）</strong>：在 <strong>Schwartz 速降空间 $\mathscr{S}$</strong> 上建立优雅的对称理论：逆变换、卷积–乘积对偶、<strong>Plancherel 定理</strong>、<strong>Young 与 Hausdorff–Young 不等式</strong>，并用来证明 Weierstrass 无处可微函数。
+</li>
+<li>
+<strong>唯一性定理（§ 21.5）</strong>：以 <strong>Cantor–Lebesgue 定理</strong>、<strong>Cantor 引理</strong>与 <strong>Riemann 第一、第二定理</strong>为核心，证明三角级数处处收敛于 $0$（甚至仅除去可列闭集）必系数全零。
+</li>
+</ol>
+<p>\end{wenxintishi}</p>
+<h3 class="math-sec" id="sec-6-1"><span class="sec-num">6.1</span>三角级数与 Fourier 级数</h3>
+<h4 class="math-subsec" id="sub-6-1-1"><span class="sec-num">6.1.1</span>函数空间 $\Rp(I)$ 与基本不等式</h4>
+<p>为了在 Riemann 积分框架下兼容有瑕点的函数，教材引入如下记号：称函数 $f$ 属于 $\Rp([a,b])$（$1 \le p &lt; \infty$），若 $f$ 的瑕点集的<strong>二阶导集为空</strong>（即孤立瑕点或至多有有限个瑕点聚点），且广义积分 $\|f\|_p := \bigl(\int_a^b |f(x)|^p\dd x\bigr)^{1/p} &lt; +\infty$。类似地，记 $\Csharp^k(\R)$ 为 $2\pi$-周期的 $C^k$ 函数空间，$\Rsharp^p(\R)$ 为 $2\pi$-周期的 $\Rp([0,2\pi])$ 函数空间。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.1<span class="env-title">（积分型 Hölder 与 Minkowski 不等式）</span></div>
+<p>设 $p, q &gt; 1$ 且 $\frac{1}{p} + \frac{1}{q} = 1$，$f \in \mathcal{R}^p(I)$，$g \in \mathcal{R}^q(I)$，则
+  $$\begin{aligned}
+\int_I |f(x)g(x)|\dd x &amp;\le \|f\|_p\,\|g\|_q \qquad (\text{H\"older 不等式}), \\
+    \|f + g\|_p &amp;\le \|f\|_p + \|g\|_p \qquad (\text{Minkowski 不等式},\; 1 \le p &lt; \infty).
+\end{aligned}$$</p>
+</div>
+<h4 class="math-subsec" id="sub-6-1-2"><span class="sec-num">6.1.2</span>Fourier 级数的实形式与复形式</h4>
+<p>对 $f \in \Rsharp^1(\R)$（周期 $2\pi$），定义其 <strong>Fourier 系数</strong>：
+\[
+  a_n = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x)\cos nx\dd x \quad (n \ge 0), \qquad b_n = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x)\sin nx\dd x \quad (n \ge 1),
+\]
+称形式级数
+\[
+  f(x) \sim \frac{a_0}{2} + \sum_{n=1}^{\infty} (a_n\cos nx + b_n\sin nx)
+\]
+为 $f$ 的 <strong>Fourier 级数</strong>。用 Euler 公式可等价写为极其简洁的<strong>复形式</strong>：
+\[
+  f(x) \sim \sum_{n=-\infty}^{+\infty} c_n \ee^{\ii nx}, \qquad c_n = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(x)\ee^{-\ii nx}\dd x \quad (n \in \Z),
+\]
+换算关系为 $c_0 = \frac{a_0}{2}$，$c_n = \frac{a_n - \ii b_n}{2}$，$c_{-n} = \frac{a_n + \ii b_n}{2}$（$n \ge 1$）。
+若 $f$ 为偶函数，则 $b_n = 0$（纯余弦级数）；若 $f$ 为奇函数，则 $a_n = 0$（纯正弦级数）。对周期 $2T$ 的函数，只需作伸缩替换 $t = \frac{\pi}{T}x$。</p>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.2<span class="env-title">（习题 21.1 精选）</span></div>
+<ol>
+<li>
+<strong>光滑性与系数衰减</strong>：若 $f \in \Csharp^k(\R)$，反复分部积分得 $c_n(f^{(k)}) = (\ii n)^k c_n(f)$，结合 Riemann–Lebesgue 引理可知 $n^k a_n \to 0,\; n^k b_n \to 0$（即函数越光滑，Fourier 系数衰减越快！）。
+</li>
+<li>
+<strong>周期卷积的 Fourier 系数</strong>：定义 $(f * g)(x) = \frac{1}{2\pi}\int_{-\pi}^{\pi} f(x-y)g(y)\dd y$，则 $c_n(f * g) = c_n(f)\,c_n(g)$。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-6-2"><span class="sec-num">6.2</span>Fourier 级数的收敛性</h3>
+<h4 class="math-subsec" id="sub-6-2-1"><span class="sec-num">6.2.1</span>Dirichlet 核、Riemann–Lebesgue 引理与逐点收敛</h4>
+<p>Fourier 级数的第 $N$ 项部分和 $S_N(f; x) = \frac{a_0}{2} + \sum_{n=1}^N (a_n\cos nx + b_n\sin nx)$ 可表为与 <strong>Dirichlet 核</strong>的卷积：
+\[
+  S_N(f; x) = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x-t)\,D_N(t)\dd t = \frac{1}{\pi}\int_0^{\pi} \bigl(f(x+t)+f(x-t)\bigr)\,D_N(t)\dd t,
+\]
+其中
+\[
+  D_N(t) := \frac{1}{2} + \sum_{n=1}^N \cos nt = \frac{\sin\bigl((N+\frac{1}{2})t\bigr)}{2\sin\frac{t}{2}}, \qquad \frac{2}{\pi}\int_0^\pi D_N(t)\dd t = 1.
+\]</p>
+<div class="math-env is-thm"><div class="math-env-head">引理 6.3<span class="env-title">（Riemann–Lebesgue 引理）</span></div>
+<p>若 $f \in \mathcal{R}^1([a,b])$，则
+  \[
+    \lim_{\lambda \to \infty} \int_a^b f(x)\cos(\lambda x)\dd x = \lim_{\lambda \to \infty} \int_a^b f(x)\sin(\lambda x)\dd x = 0.
+  \]
+  推论：对任意 $f \in \Rsharp^1(\R)$，其 Fourier 系数必满足 $a_n \to 0,\; b_n \to 0$。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>先对阶梯函数验证（单个区间 $[\alpha,\beta]$ 上直接积分得 $\le 2/|\lambda| \to 0$）；一般 $f \in \mathcal{R}^1([a,b])$ 可在 $L^1$ 意义下用阶梯函数以任意精度 $\varepsilon$ 逼近，由三角不等式即得。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.4<span class="env-title">（Riemann 局部性原理）</span></div>
+<p>$S_N(f; x)$ 在点 $x$ 处的收敛性与极限值，<strong>仅取决于</strong> $f$ 在 $x$ 的任意小邻域 $(x-\delta, x+\delta)$ 上的取值！</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>对任意 $\delta \in (0,\pi)$，函数 $g(t) = \frac{f(x+t)+f(x-t)}{2\sin(t/2)}$ 在 $[\delta, \pi]$ 上属于 $\mathcal{R}^1$，由 Riemann–Lebesgue 引理，$\int_\delta^\pi \bigl(f(x+t)+f(x-t)\bigr)D_N(t)\dd t \to 0$，故极限只依赖 $[0,\delta]$ 上的积分。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.5<span class="env-title">（两大逐点收敛判别法）</span></div>
+<p>设 $f \in \Rsharp^1(\R)$，固定点 $x$，记 $\varphi_x(t) = f(x+t) + f(x-t) - 2s$：</p>
+<ol>
+<li>
+<strong>Dini 判别法</strong>：若存在 $\delta &gt; 0$ 使 $\int_0^\delta \frac{|\varphi_x(t)|}{t}\dd t &lt; +\infty$，则 $\lim_{N\to\infty} S_N(f; x) = s$。
+    （特别地，若 $f$ 在 $x$ 处满足左右 Hölder 条件或存在左右广义导数，则条件满足；当 $f$ 在 $x$ 处满足<strong>Dini–Lipschitz 条件</strong> $\omega(f; \delta)\ln\frac{1}{\delta} \to 0$ 时亦成立。）
+</li>
+<li>
+<strong>Dirichlet–Jordan 判别法</strong>：若 $f$ 在 $x$ 的某个邻域 $[x-\delta, x+\delta]$ 上是<strong>有界变差函数</strong>（特别地，分段单调），则 $f$ 在 $x$ 处存在左右极限 $f(x\pm 0)$，且
+    \[
+      \lim_{N\to\infty} S_N(f; x) = \frac{f(x+0) + f(x-0)}{2}.
+    \]
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>(1) $S_N(f; x) - s = \frac{1}{\pi}\int_0^\pi \frac{\varphi_x(t)}{2\sin(t/2)}\sin\bigl((N+\frac{1}{2})t\bigr)\dd t$。当 $\frac{\varphi_x(t)}{t} \in \mathcal{R}^1([0,\delta])$ 时，被积因子 $\frac{\varphi_x(t)}{2\sin(t/2)} \in \mathcal{R}^1([0,\pi])$，直接由 Riemann–Lebesgue 引理趋于 $0$。
+  (2) 由 Jordan 分解定理，不妨设 $f$ 在 $[x-\delta, x+\delta]$ 上单调不减，进而令 $g(t) = f(x+t)-f(x+0)$ 在 $[0,\delta]$ 上单调不减且 $g(0^+) = 0$。对任意 $\varepsilon &gt; 0$，取 $\eta \in (0,\delta)$ 使 $g(\eta) &lt; \varepsilon$；在 $[0,\eta]$ 上利用积分第二中值定理与 Dirichlet 积分 $\int_0^M \frac{\sin u}{u}\dd u$ 的一致有界性得 $\left|\int_0^\eta g(t)D_N(t)\dd t\right| \le C\varepsilon$；在 $[\eta,\pi]$ 上由 Riemann–Lebesgue 引理趋于 $0$，即证。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">注 6.6</div>
+<p>连续函数的 Fourier 级数<strong>未必</strong>逐点收敛（du Bois-Reymond 构造了反例），但 Carleson (1966) 证明了任何 $L^2$ 函数的 Fourier 级数几乎处处收敛（解决了著名的 Luzin 猜想）。</p>
+</div>
+<h4 class="math-subsec" id="sub-6-2-2"><span class="sec-num">6.2.2</span>Cesàro 平均、Fejér 定理与一致收敛</h4>
+<p>Dirichlet 核 $D_N(t)$ 的根本缺陷是它<strong>变号</strong>，且 $L^1$ 范数 $\frac{1}{\pi}\int_{-\pi}^\pi |D_N(t)|\dd t \sim \frac{4}{\pi^2}\ln N \to \infty$。对部分和取算术平均（<strong>Cesàro 和</strong>）$\sigma_N(f; x) := \frac{1}{N}\sum_{k=0}^{N-1} S_k(f; x)$，则得到非负的 <strong>Fejér 核</strong>：
+\[
+  \sigma_N(f; x) = \frac{1}{\pi}\int_{-\pi}^{\pi} f(x-t)\,K_N(t)\dd t, \qquad K_N(t) = \frac{1}{N}\sum_{k=0}^{N-1} D_k(t) = \frac{1}{2N}\left(\frac{\sin\frac{Nt}{2}}{\sin\frac{t}{2}}\right)^2 \ge 0.
+\]
+Fejér 核构成完美的<strong>恒等逼近核</strong>（良核）：(i) $K_N(t) \ge 0$；(ii) $\frac{1}{\pi}\int_{-\pi}^\pi K_N(t)\dd t = 1$；(iii) 对任意 $\delta &gt; 0$，$\sup_{\delta \le |t| \le \pi} K_N(t) \le \frac{1}{2N\sin^2(\delta/2)} \to 0$。</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.7<span class="env-title">（Fejér 定理与 Weierstrass 第二逼近定理）</span></div>
+<ol>
+<li>
+若 $f \in \Rsharp^1(\R)$ 在 $x$ 处存在左右极限，则 $\lim_{N\to\infty} \sigma_N(f; x) = \frac{f(x+0)+f(x-0)}{2}$。
+</li>
+<li>
+若 $f \in \Csharp(\R)$（连续周期函数），则 $\sigma_N(f; x)$ 在 $\R$ 上<strong>一致收敛</strong>于 $f(x)$！
+</li>
+<li>
+<strong>Weierstrass 第二逼近定理</strong>：任意 $2\pi$-周期连续函数均可被三角多项式在 $\R$ 上一致逼近。
+</li>
+</ol>
+</div>
+<div class="math-center">
+<p>\renewcommand{\arraystretch}{1.25}
+\resizebox{\textwidth}{!}{</p>
+<table class="math-table"><tr><td><strong>条件</strong></td><td><strong>收敛类型</strong></td><td><strong>结论 / 依据</strong></td></tr><tr><td>$f \in \Csharp(\R)$</td><td>逐点收敛</td><td>未必成立（du Bois-Reymond 反例）</td></tr><tr><td>$f \in \Csharp(\R)$</td><td>Cesàro 和 $\sigma_N$</td><td>一致收敛于 $f$（Fejér 定理）</td></tr><tr><td>$f \in \Csharp(\R)$ 且 $f \in BV$（或 Hölder 连续）</td><td>部分和 $S_N$</td><td>一致收敛于 $f$（定理 21.2.15–16）</td></tr><tr><td>$f \in \Rsharp^1(\R)$</td><td>逐项积分</td><td>对任意 $[a,b]$ 恒可逐项积分（定理 21.2.8）</td></tr><tr><td>$f \in \Csharp(\R)$ 且 $f' \in \Rsharp^1(\R)$</td><td>逐项求导</td><td>$f'$ 的 Fourier 级数即 $f$ 级数逐项求导</td></tr></table>
+<p>}</p>
+</div>
+<h4 class="math-subsec" id="sub-6-2-3"><span class="sec-num">6.2.3</span>Gibbs 现象与经典级数求和</h4>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.8<span class="env-title">（Gibbs 现象）</span></div>
+<p>设 $f \in \Rsharp^1(\R)$ 在 $x_0$ 处有第一类间断点（跳跃高度 $h = f(x_0+0) - f(x_0-0) \neq 0$），且在 $x_0$ 邻域内分段 $C^1$（或有界变差），则部分和 $S_N(f; x)$ 在 $x_0$ 两侧的极大/极小值点 $x_0 \pm \frac{\pi}{N}$ 处会出现<strong>过冲</strong>，且过冲量与跳跃高度 $h$ 之比趋于普适常数：
+  \[
+    \ell = \frac{1}{\pi}\int_0^\pi \frac{\sin x}{x}\dd x - \frac{1}{2} \approx 0.08949 \quad (\text{约 } 8.95\% \text{ 的过冲})!
+  \]</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 6.9<span class="env-title">（Basel 问题与经典展开）</span></div>
+<p>将 $f(x) = \frac{\pi - x}{2}$ 在 $(0, 2\pi)$ 上展开得 $\frac{\pi-x}{2} = \sum_{n=1}^\infty \frac{\sin nx}{n}$；逐项积分得 $x(\pi-x)$ 与 $x^2$ 的展开，代入 $x=0$ 或 $x=\pi$ 立得
+  \[
+    \sum_{n=1}^\infty \frac{1}{n^2} = \frac{\pi^2}{6}, \qquad \sum_{n=1}^\infty \frac{(-1)^{n-1}}{n^2} = \frac{\pi^2}{12}, \qquad \sum_{n=1}^\infty \frac{1}{n^4} = \frac{\pi^4}{90}.
+  \]</p>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.10<span class="env-title">（习题 21.2 精选）</span></div>
+<ol>
+<li>
+<strong>广义 Riemann–Lebesgue 引理</strong>：若 $f \in \mathcal{R}^1(\R)$，$g$ 是有界周期为 $T$ 的可积函数，则
+    \[
+      \lim_{p \to +\infty} \int_{\R} f(x)g(px)\dd x = \left(\frac{1}{T}\int_0^T g(t)\dd t\right)\int_{\R} f(x)\dd x.
+    \]
+</li>
+<li>
+<strong>有界变差函数的系数阶</strong>：若 $f \in BV([0,2\pi])$，则 $|a_n|, |b_n| \le \frac{V_0^{2\pi}(f)}{\pi n} = O(1/n)$；若 $f$ 同时连续，则 $na_n, nb_n \to 0$。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-6-3"><span class="sec-num">6.3</span>平方可积周期函数的 Fourier 级数</h3>
+<p>在 $\mathcal{R}^2([0,2\pi])$ 上定义内积 $\langle f, g \rangle = \frac{1}{2\pi}\int_0^{2\pi} f(x)\overline{g(x)}\dd x$ 及范数 $\|f\|_2 = \sqrt{\langle f, f \rangle}$。复指数系 $\{\ee^{\ii nx}\}_{n\in\Z}$ 构成<strong>标准正交系</strong>。</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.11<span class="env-title">（最佳均方逼近与 Bessel 不等式）</span></div>
+<p>对任意 $N$ 次三角多项式 $T_N(x) = \sum_{|n|\le N} \alpha_n \ee^{\ii nx}$，由正交展开（勾股定理）：
+  \[
+    \|f - T_N\|_2^2 = \|f\|_2^2 - \sum_{|n|\le N} |c_n|^2 + \sum_{|n|\le N} |\alpha_n - c_n|^2.
+  \]
+  故 $S_N(f)$ 是 $f$ 的唯一<strong>最佳均方逼近</strong>，且取 $\alpha_n = c_n$ 并令 $N\to\infty$ 得 <strong>Bessel 不等式</strong>：
+  \[
+    \sum_{n=-\infty}^{+\infty} |c_n|^2 = \frac{a_0^2}{4} + \frac{1}{2}\sum_{n=1}^{\infty} (a_n^2 + b_n^2) \le \frac{1}{2\pi}\int_0^{2\pi} |f(x)|^2\dd x.
+  \]</p>
+</div>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.12<span class="env-title">（均方收敛与 Parseval 等式）</span></div>
+<p>对任意 $f, g \in \Rsharp^2(\R)$：</p>
+<ol>
+<li>
+$\lim_{N\to\infty} \|f - S_N(f)\|_2 = 0$（均方收敛）；
+</li>
+<li>
+<strong>Parseval 等式</strong>：
+    \[
+      \frac{1}{2\pi}\int_0^{2\pi} |f(x)|^2\dd x = \sum_{n=-\infty}^{+\infty} |c_n|^2 = \frac{a_0^2}{4} + \frac{1}{2}\sum_{n=1}^{\infty}(a_n^2 + b_n^2);
+    \]
+</li>
+<li>
+<strong>广义 Parseval 等式</strong>：$\frac{1}{2\pi}\int_0^{2\pi} f(x)\overline{g(x)}\dd x = \sum_{n=-\infty}^{+\infty} c_n(f)\overline{c_n(g)}$。
+</li>
+</ol>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>任给 $\varepsilon &gt; 0$，先用周期连续函数 $h \in \Csharp(\R)$ 逼近 $f$ 使 $\|f - h\|_2 &lt; \varepsilon/2$；再由 Fejér 定理取三角多项式 $T_N$ 使 $\|h - T_N\|_\infty &lt; \varepsilon/2$，从而 $\|f - T_N\|_2 &lt; \varepsilon$。由最佳均方逼近性质，对所有 $m \ge N$ 均有 $\|f - S_m(f)\|_2 \le \|f - T_N\|_2 &lt; \varepsilon$，即证均方收敛与 Parseval 等式；广义版由极化恒等式立得。 $\square$</p>
+<span class="qed">□</span></div>
+<div class="math-env is-def"><div class="math-env-head">例 6.13<span class="env-title">（Wirtinger 不等式）</span></div>
+<p>若 $f \in \Csharp^1(\R)$ 且均值为零（$\int_0^{2\pi} f(x)\dd x = 0$，即 $c_0 = 0$），则
+  \[
+    \int_0^{2\pi} |f(x)|^2\dd x \le \int_0^{2\pi} |f'(x)|^2\dd x,
+  \]
+  等号成立当且仅当 $f(x) = a\cos x + b\sin x$。
+  <em>证法</em>：直接对 $f$ 与 $f'$ 用 Parseval 等式，因 $c_n(f') = \ii n c_n(f)$ 且 $c_0 = 0$，有 $\sum_{n\neq 0}|c_n|^2 \le \sum_{n\neq 0} n^2|c_n|^2$，一击即中！</p>
+</div>
+<div class="math-env is-def"><div class="math-env-head">注 6.14<span class="env-title">（完备系 vs.\ 完全系）</span></div>
+<p>在内积空间中，标准正交系 $\{e_n\}$ 称为<strong>完备系</strong>，若对每个 $f$ 均满足 Parseval 等式；称为<strong>完全系</strong>，若 $\langle f, e_n \rangle = 0$（$\forall n$）$\implies f = 0$。</p>
+<ul>
+<li>
+完备 $\implies$ 完全；在完备内积空间（Hilbert 空间）中二者等价；
+</li>
+<li>
+在<strong>不完备</strong>的内积空间 $\mathcal{R}^2([0,2\pi])$ 中，存在<strong>完全但不完备</strong>的正交系（教材例 21.3.4）。
+</li>
+</ul>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.15<span class="env-title">（习题 21.3 精选：平面等周不等式）</span></div>
+<p>周长为 $L$ 的平面简单闭 $C^1$ 曲线所围成的面积 $S$ 满足
+  \[
+    4\pi S \le L^2,
+  \]
+  等号成立当且仅当曲线为圆周。</p>
+</div>
+<div class="math-proof"><span class="math-proof-head">证明</span>
+<p>按弧长重标度取参数 $t = \frac{2\pi}{L}s \in [0,2\pi]$，使曲线 $(x(t), y(t))$ 满足 $(x'(t))^2 + (y'(t))^2 \equiv \bigl(\frac{L}{2\pi}\bigr)^2$。不妨平移使 $\int_0^{2\pi} x(t)\dd t = 0$。由 Green 公式及 Wirtinger 不等式：
+  \[
+    S = \int_0^{2\pi} x(t)y'(t)\dd t \le \frac{1}{2}\int_0^{2\pi} \bigl(x(t)^2 + y'(t)^2\bigr)\dd t \le \frac{1}{2}\int_0^{2\pi} \bigl(x'(t)^2 + y'(t)^2\bigr)\dd t = \frac{1}{2}\cdot 2\pi\left(\frac{L}{2\pi}\right)^2 = \frac{L^2}{4\pi}.
+  \]
+  等号成立要求 $x(t) = y'(t)$ 且 $x(t) = a\cos t + b\sin t$，恰为圆周！ $\square$</p>
+<span class="qed">□</span></div>
+<h3 class="math-sec" id="sec-6-4"><span class="sec-num">6.4</span>Fourier 变换</h3>
+<h4 class="math-subsec" id="sub-6-4-1"><span class="sec-num">6.4.1</span>Fourier 变换与 Schwartz 空间 $\mathscr{S}$</h4>
+<p>对 $f \in \mathcal{R}^1(\R)$，定义其 <strong>Fourier 变换</strong>（采用对称的 $2\pi$ 指数约定）：
+\[
+  \widehat{f}(x) := \int_{-\infty}^{+\infty} f(y)\,\ee^{-2\pi\ii xy}\dd y.
+\]
+显然 $\|\widehat{f}\|_\infty \le \|f\|_1$，且由 Riemann–Lebesgue 引理，$\widehat{f}$ 在 $\R$ 上连续并在无穷远处趋于 $0$（$\widehat{f} \in C_0(\R)$）。</p>
+<div class="math-env is-def"><div class="math-env-head">定义 6.16<span class="env-title">（Schwartz 速降函数空间 $\mathscr{S}$）</span></div>
+<p>称 $f \in C^\infty(\R)$ 为<strong>速降函数</strong>，记作 $f \in \mathscr{S}$，若对任意非负整数 $m, k$，均有
+  \[
+    \sup_{x \in \R} \left|x^m f^{(k)}(x)\right| &lt; +\infty.
+  \]
+  典型例子：高斯函数 $\ee^{-\pi x^2} \in \mathscr{S}$，且它满足绝妙的<strong>自对偶性</strong>：$\widehat{\ee^{-\pi x^2}}(x) = \ee^{-\pi x^2}$。</p>
+</div>
+<p>在 $\mathscr{S}$ 上，微分与乘多项式形成完美对偶：
+\[
+  \widehat{f'}(x) = (2\pi\ii x)\widehat{f}(x), \qquad (\widehat{f})'(x) = \widehat{(-2\pi\ii y f(y))}(x),
+\]
+由此立即推出<strong>Fourier 变换将 $\mathscr{S}$ 映入自身</strong>（$\mathcal{F}: \mathscr{S} \to \mathscr{S}$）。</p>
+<h4 class="math-subsec" id="sub-6-4-2"><span class="sec-num">6.4.2</span>逆变换、Plancherel 与 Young / Hausdorff–Young 不等式</h4>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.17<span class="env-title">（Fourier 逆变换、卷积对偶与 Plancherel 定理）</span></div>
+<p>设 $f, g \in \mathscr{S}$（部分结论可推广至 $\mathcal{R}^1 \cap \mathcal{R}^2$）：</p>
+<ol>
+<li>
+<strong>Fourier 逆变换公式</strong>：
+    \[
+      f(x) = \int_{-\infty}^{+\infty} \widehat{f}(y)\,\ee^{2\pi\ii xy}\dd y,
+    \]
+    故 $\mathcal{F}: \mathscr{S} \to \mathscr{S}$ 是线性同构，且 $\mathcal{F}^4 = \mathrm{id}$。
+</li>
+<li>
+<strong>卷积–乘积对偶</strong>：记 $(f*g)(x) = \int_{\R} f(x-y)g(y)\dd y$，则 $\widehat{f*g} = \widehat{f}\cdot\widehat{g}$。
+</li>
+<li>
+<strong>Plancherel 等式</strong>：$\int_{\R} f(x)\overline{g(x)}\dd x = \int_{\R} \widehat{f}(x)\overline{\widehat{g}(x)}\dd x$，特别地，
+    \[
+      \|\widehat{f}\|_2 = \|f\|_2 \qquad (\mathcal{F}\text{ 是 } L^2 \text{ 保距同构}).
+    \]
+</li>
+</ol>
+</div>
+<p>\begin{keyidea}[逆变换定理的“高斯核乘法”证明]
+  先由 Fubini 定理验证<strong>乘法公式</strong>：$\int_{\R} f(y)\widehat{g}(y)\dd y = \int_{\R} \widehat{f}(y)g(y)\dd y$。取高斯缩放函数 $g_\delta(y) = \ee^{-\pi\delta^2 y^2}\ee^{2\pi\ii xy}$，其 Fourier 变换为 $\widehat{g_\delta}(u) = \frac{1}{\delta}\ee^{-\pi(u-x)^2/\delta^2}$（高斯恒等逼近核！）。代入乘法公式并令 $\delta \to 0^+$，左边收敛于 $f(x)$，右边由控制收敛定理收敛于 $\int_{\R}\widehat{f}(y)\ee^{2\pi\ii xy}\dd y$！
+\end{keyidea}</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.18<span class="env-title">（Young 卷积不等式与 Hausdorff–Young 不等式）</span></div>
+<ol>
+<li>
+<strong>Young 不等式</strong>：若 $1 \le p, q, r \le \infty$ 满足 $\frac{1}{p} + \frac{1}{q} = 1 + \frac{1}{r}$，则 $\|f * g\|_r \le \|f\|_p\,\|g\|_q$。
+</li>
+<li>
+<strong>Hausdorff–Young 不等式</strong>：若 $1 \le p \le 2$ 且 $\frac{1}{p} + \frac{1}{q} = 1$，则 $\|\widehat{f}\|_q \le \|f\|_p$。（教材对 $p = 1, 2$ 及特例给出清晰推导，并在注记中联系内插理论。）
+</li>
+</ol>
+</div>
+<div class="math-env is-def"><div class="math-env-head">例 6.19<span class="env-title">（热传导方程与 Weierstrass 无处可微函数）</span></div>
+<ol>
+<li>
+<strong>$\R$ 上热传导方程</strong> $u_t = u_{xx},\; u(x,0) = f(x)$：对 $x$ 取 Fourier 变换化为常微分方程 $\widehat{u}_t = -4\pi^2\xi^2\widehat{u}$，解得 $\widehat{u}(\xi,t) = \widehat{f}(\xi)\ee^{-4\pi^2\xi^2 t}$，逆变换即得卷积解 $u(x,t) = (f * \Phi_t)(x)$，其中热核 $\Phi_t(x) = \frac{1}{\sqrt{4\pi t}}\ee^{-x^2/(4t)}$。
+</li>
+<li>
+<strong>Weierstrass 无处可微函数</strong>：$f(x) = \sum_{n=0}^\infty a^n \cos(b^n \pi x)$（$0 &lt; a &lt; 1,\; ab \ge 1$，经典条件 $b$ 为整数）。教材利用带紧支 Fourier 变换的 Schwartz 测试函数 $\psi$ 卷积，通过精确筛选单一频段 $b^k$ 优雅地证明了 $f$ 处处连续但无处可微（甚至可构造无处 Hölder 连续函数）！
+</li>
+</ol>
+</div>
+<p>\exsection</p>
+<div class="math-env is-thm"><div class="math-env-head">命题 6.20<span class="env-title">（习题 21.4 精选）</span></div>
+<ol>
+<li>
+<strong>一维 Sobolev 嵌入最优常数</strong>：若 $f \in \mathscr{S}$ 满足 $\int_{\R} \bigl(f(x)^2 + f'(x)^2\bigr)\dd x = 1$，则 $\|f\|_\infty &lt; \frac{\sqrt{2}}{2}$。（证法：由逆变换与 Cauchy–Schwarz：$|f(x)| \le \int_{\R} |\widehat{f}(\xi)|\dd\xi \le \bigl(\int (1+4\pi^2\xi^2)|\widehat{f}|^2\bigr)^{1/2}\bigl(\int \frac{\dd\xi}{1+4\pi^2\xi^2}\bigr)^{1/2} = 1\cdot\frac{1}{\sqrt{2}}$。）
+</li>
+<li>
+<strong>Laplace 型积分</strong>：由 $g(x) = \ee^{-|\alpha|\pi |x|}$ 的 Fourier 变换与逆变换立得 $\int_0^{+\infty} \frac{\cos(\alpha\pi x)}{1+x^2}\dd x = \frac{\pi}{2}\ee^{-|\alpha|\pi}$。
+</li>
+</ol>
+</div>
+<h3 class="math-sec" id="sec-6-5"><span class="sec-num">6.5</span>Fourier 级数的唯一性</h3>
+<p>\begin{keyidea}[唯一性问题的核心思路（Riemann–Cantor 方法）]
+  若一个<strong>一般三角级数</strong> $\frac{a_0}{2} + \sum_{n=1}^\infty (a_n\cos nx + b_n\sin nx)$（事先<strong>不假设</strong>它是某个函数的 Fourier 级数！）在 $\R$ 上处处收敛于 $0$，是否必有所有系数 $a_n = b_n = 0$？</p>
+<ol>
+<li>
+<strong>系数趋于 $0$（Cantor–Lebesgue 定理）</strong>：若三角级数在某个非空开区间（甚至正测集）上收敛，则 $a_n \to 0,\; b_n \to 0$。
+</li>
+<li>
+<strong>二次形式积分（Riemann 函数）</strong>：因为 $a_n, b_n \to 0$，级数逐项二次积分后得到的函数
+    \[
+      F(x) = \frac{a_0}{4}x^2 - \sum_{n=1}^{\infty} \frac{a_n\cos nx + b_n\sin nx}{n^2}
+    \]
+    在 $\R$ 上<strong>绝对且一致收敛</strong>，故 $F \in C(\R)$！
+</li>
+<li>
+<strong>Riemann 第一定理</strong>：定义二阶广义导数（Schwarz 导数）
+    \[
+      F^{[\prime\prime]}(x) := \lim_{h \to 0} \frac{F(x+h) + F(x-h) - 2F(x)}{h^2}.
+    \]
+    若三角级数在 $x$ 处收敛于 $s$，则必有 $F^{[\prime\prime]}(x) = s$！
+</li>
+<li>
+<strong>Schwarz 引理（广义凸性）</strong>：若连续函数 $F$ 在区间上处处满足 $F^{[\prime\prime]}(x) = 0$，则 $F(x) = cx + d$ 必为线性函数。
+</li>
+<li>
+<strong>收尾</strong>：因 $F(x) - \frac{a_0}{4}x^2$ 是 $2\pi$-周期函数，故 $F(x) = cx + d$ 强迫 $a_0 = 0,\; c = 0$，从而 $F(x) \equiv d$，再对 $F$ 取 Fourier 系数立得所有 $a_n = b_n = 0$！
+</li>
+</ol>
+<p>\end{keyidea}</p>
+<div class="math-env is-thm"><div class="math-env-head">定理 6.21<span class="env-title">（Cantor 唯一性定理及其推广）</span></div>
+<ol>
+<li>
+<strong>Cantor 定理</strong>：若三角级数 $\frac{a_0}{2} + \sum_{n=1}^\infty (a_n\cos nx + b_n\sin nx)$ 除去一个<strong>可列闭集</strong> $E$（实际上 Cantor 最初正是由此引入导集与集合论！）外处处收敛于 $0$，则 $a_n = b_n = 0$（$\forall n$）。
+    （关键补充工具：<strong>Riemann 第二定理</strong>表明当 $a_n, b_n \to 0$ 时，处处有 $\lim_{h\to 0}\frac{F(x+h)+F(x-h)-2F(x)}{h} = 0$，保证 $F$ 不会在例外点产生折角；再结合<strong>可列闭集必有孤立点</strong>对例外点作超限消去。）
+</li>
+<li>
+<strong>du Bois-Reymond–Vallée Poussin 定理</strong>：若三角级数处处收敛于函数 $f \in \mathcal{R}^1([0,2\pi])$，则该级数必然就是 $f$ 的 Fourier 级数！
+</li>
+</ol>
+</div>
+      </article>
+
+      <section class="comments" aria-label="留言"></section>
+    </div>
   </div>
-
-  <section class="note-thought" aria-label="随想">
-    <p>这是一篇完全由AI写的笔记，只是供我期末复习用。毕竟数学分析是门内容很多很混杂，同时教材也不太行的课</p>
-  </section>
-
-  <div class="pdf-viewer" data-src="mathematical-analysis-2.pdf"></div>
-
-  <section class="comments" aria-label="留言"></section>
 </main>
 <script src="../../assets/comments.js" defer></script>
+<script src="../../assets/math-render.js" defer></script>
+<script src="../../assets/math-toc.js" defer></script>
 <script src="../../assets/nav.js" defer></script>
 <script src="../../assets/site.js" defer></script>
-<script src="../../assets/pdf-viewer.js" defer></script>
 </body>
 </html>
