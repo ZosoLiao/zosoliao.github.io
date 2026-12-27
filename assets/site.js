@@ -86,17 +86,26 @@
     'assets/banner-sketch-5.webp'
   ];
 
+  function getLastSketch() {
+    try { return localStorage.getItem('lastBannerSketch') || ''; } catch (e) { return ''; }
+  }
+
+  function setLastSketch(url) {
+    try { localStorage.setItem('lastBannerSketch', url); } catch (e) {}
+  }
+
   function randomizeBannerArt(scope) {
     var root = scope || document;
     var imgs = root.querySelectorAll('.page-banner-art');
     if (!imgs.length) return;
     imgs.forEach(function (img) {
-      var prev = img.getAttribute('data-current-sketch') || '';
+      var prev = getLastSketch() || img.getAttribute('data-current-sketch') || '';
       var pool = BANNER_SKETCHES.filter(function (u) { return u !== prev; });
       if (!pool.length) pool = BANNER_SKETCHES;
       var pick = pool[Math.floor(Math.random() * pool.length)];
       img.setAttribute('data-current-sketch', pick);
       img.setAttribute('src', pick);
+      setLastSketch(pick);
     });
   }
 

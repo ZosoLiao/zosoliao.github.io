@@ -224,6 +224,38 @@ def convert_body(tex, pdf_name):
         tex,
         flags=re.S
     )
+    # Unwrap \resizebox{...}{...}{...} keeping its inner content (typically tabular)
+    def unwrap_resizebox(s):
+        out = []
+        i = 0
+        key = r'\resizebox'
+        while True:
+            idx = s.find(key, i)
+            if idx == -1:
+                out.append(s[i:])
+                break
+            out.append(s[i:idx])
+            j = idx + len(key)
+            while j < len(s) and s[j] in ' \t\n':
+                j += 1
+            _, j = extract_braced(s, j)
+            while j < len(s) and s[j] in ' \t\n':
+                j += 1
+            _, j = extract_braced(s, j)
+            while j < len(s) and s[j] in ' \t\n':
+                j += 1
+            inner, j = extract_braced(s, j)
+            if inner is not None:
+                out.append(inner)
+                i = j
+            else:
+                out.append(key)
+                i = idx + len(key)
+        return ''.join(out)
+    tex = unwrap_resizebox(tex)
+    # Expand \exsection macro used in 数学分析下
+    tex = re.sub(r'\\exsection\b', r'\\subsection*{习题精粹}', tex)
+
     tex = re.sub(
         r'\\begin\{tabular\}(.*?)\\end\{tabular\}',
         lambda m: stash_block(convert_tabular(m.group(1), math_store, pdf_name)),
@@ -235,6 +267,7 @@ def convert_body(tex, pdf_name):
     env_names = '|'.join(list(ENV_LABELS.keys()) + ['ProofX', 'proof', 'solution', 'enumerate', 'itemize', 'center'])
     token_re = re.compile(
         r'\\(chapter|section|subsection)\*?\s*\{'
+        r'|\\setcounter\{chapter\}\{(\d+)\}'
         rf'|\\begin\{{({env_names})\}}'
         rf'|\\end\{{({env_names})\}}'
         r'|\\item(?:\s*\[[^\]]*\])?'
@@ -317,13 +350,22 @@ def convert_body(tex, pdf_name):
                     toc.append(('sec', aid, title_html))
                     out.append(f'<h3 class="math-sec" id="{aid}">{title_html}</h3>')
             elif kind == 'subsection':
-                sub_num += 1
-                aid = f'sub-{ch_num}-{sec_num}-{sub_num}'
-                num = f'{ch_num}.{sec_num}.{sub_num}' if ch_num else f'{sec_num}.{sub_num}'
-                out.append(f'<h4 class="math-subsec" id="{aid}"><span class="sec-num">{num}</span>{title_html}</h4>')
+                if not starred:
+                    sub_num += 1
+                    aid = f'sub-{ch_num}-{sec_num}-{sub_num}'
+                    num = f'{ch_num}.{sec_num}.{sub_num}' if ch_num else f'{sec_num}.{sub_num}'
+                    out.append(f'<h4 class="math-subsec" id="{aid}"><span class="sec-num">{num}</span>{title_html}</h4>')
+                else:
+                    aid = f'sub-star-{ch_num}-{sec_num}-{len(out)}'
+                    out.append(f'<h4 class="math-subsec" id="{aid}">{title_html}</h4>')
 
-        elif m.group(2):  # \begin{env}
-            env = m.group(2)
+        elif m.group(2) is not None:  # \setcounter{chapter}{N}
+            ch_num = int(m.group(2))
+            sec_num = 0
+            sub_num = 0
+            env_num = 0
+        elif m.group(3):  # \begin{env}
+            env = m.group(3)
             # Optional [title] for theorem-like envs
             opt_title = None
             while pos < len(tex) and tex[pos] in ' \t':
@@ -373,7 +415,7 @@ def convert_body(tex, pdf_name):
             elif env == 'center':
                 out.append('<div class="math-center">')
 
-        elif m.group(3):  # \end{env}
+        elif m.group(4):  # \end{env}
             env = m.group(3)
             if env in ENV_LABELS:
                 out.append('</div>')
