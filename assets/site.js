@@ -78,6 +78,28 @@
     return Object.prototype.hasOwnProperty.call(TAB_ALIASES, key) ? TAB_ALIASES[key] : null;
   }
 
+  var BANNER_SKETCHES = [
+    'assets/banner-sketch-1.webp',
+    'assets/banner-sketch-2.webp',
+    'assets/banner-sketch-3.webp',
+    'assets/banner-sketch-4.webp',
+    'assets/banner-sketch-5.webp'
+  ];
+
+  function randomizeBannerArt(scope) {
+    var root = scope || document;
+    var imgs = root.querySelectorAll('.page-banner-art');
+    if (!imgs.length) return;
+    imgs.forEach(function (img) {
+      var prev = img.getAttribute('data-current-sketch') || '';
+      var pool = BANNER_SKETCHES.filter(function (u) { return u !== prev; });
+      if (!pool.length) pool = BANNER_SKETCHES;
+      var pick = pool[Math.floor(Math.random() * pool.length)];
+      img.setAttribute('data-current-sketch', pick);
+      img.setAttribute('src', pick);
+    });
+  }
+
   function applyActiveTab(shouldScroll) {
     var panels = document.querySelectorAll('.tab-panel[data-tab]');
     if (!panels.length) return;
@@ -86,6 +108,9 @@
     panels.forEach(function (panel) {
       var active = panel.getAttribute('data-tab') === tab;
       panel.hidden = !active;
+      if (active) {
+        randomizeBannerArt(panel);
+      }
     });
 
     if (TAB_TITLES[tab]) {

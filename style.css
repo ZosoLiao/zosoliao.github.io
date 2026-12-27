@@ -961,3 +961,64 @@ footer{
   from{opacity:0;transform:translateY(6px)}
   to{opacity:1;transform:none}
 }
+
+/* ---------- 内页横幅手绘小图 ---------- */
+.page-banner-inner{
+  justify-content:space-between;
+  align-items:flex-end;
+  position:relative;
+  overflow:hidden;
+  padding:46px 24px 0;
+  min-height:190px;
+}
+.page-banner-text{
+  display:flex;
+  align-items:baseline;
+  gap:14px;
+  padding-bottom:58px;
+  position:relative;
+  z-index:1;
+}
+.page-banner-art{
+  display:block;
+  height:186px;
+  width:auto;
+  max-width:46%;
+  object-fit:contain;
+  object-position:bottom right;
+  pointer-events:none;
+  user-select:none;
+  opacity:.92;
+  margin-left:auto;
+  flex:none;
+}
+[data-theme="dark"] .page-banner-art{
+  filter:invert(.92) brightness(1.05);
+  opacity:.88;
+}
+@media (max-width:560px){
+  .page-banner-inner{
+    padding:34px 18px 0;
+    min-height:142px;
+  }
+  .page-banner-text{
+    padding-bottom:40px;
+    gap:10px;
+  }
+  .page-banner-art{
+    height:132px;
+    max-width:44%;
+  }
+}
+@media (max-width:420px){
+  .page-banner-inner{
+    padding:28px 16px 0;
+    min-height:126px;
+  }
+  .page-banner-text{
+    padding-bottom:32px;
+  }
+  .page-banner-art{
+    height:112px;
+  }
+}
