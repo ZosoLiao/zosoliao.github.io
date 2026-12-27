@@ -416,7 +416,7 @@ def convert_body(tex, pdf_name):
                 out.append('<div class="math-center">')
 
         elif m.group(4):  # \end{env}
-            env = m.group(3)
+            env = m.group(4)
             if env in ENV_LABELS:
                 out.append('</div>')
             elif env in ('ProofX', 'proof', 'solution'):
